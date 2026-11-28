@@ -1,9 +1,47 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-11-28T18:33:31.038569+00:00",
+  "updated_at": "2026-11-28T23:01:47.671306+00:00",
   "total": 30,
   "sources_checked": 2,
   "articles": [
+    {
+      "id": "dc43a921d4fdb13b",
+      "title": "Atletico Madrid defeat Elche to move second in La Liga",
+      "summary": "Atletico Madrid beat Elche 3-2 to temporarily climb to second place in the Spanish La Liga standings.",
+      "category": "LaLiga",
+      "source": "Ajel",
+      "source_url": "https://english.ajel.sa/sports/z02qcwrgn",
+      "published_at": "2026-11-28T21:41:01.507000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-0MVu1qpH.png",
+      "language": "en",
+      "status": "source_only",
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Source: Ajel",
+        "url": "https://english.ajel.sa/sports/z02qcwrgn"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
+      "id": "c631eb321a549a22",
+      "title": "Pyramids Mesir kalahkan Maghreb Fès 2-0 di Liga Champions Afrika",
+      "summary": "Pyramids asal Mesir meraih kemenangan 2-0 atas Maghreb Fès dalam laga pembuka Grup D Liga Champions Afrika.",
+      "category": "UEFA Champions League",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/6vp9pnd06",
+      "published_at": "2026-11-28T19:19:11.889000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/HYPBZtrXYAA1AN0-crop-cg4fao4Y.jpg",
+      "language": "id",
+      "status": "source_only",
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/6vp9pnd06"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
     {
       "id": "0b7e810a2dd29d8b",
       "title": "Ronaldo Junior Cetak Dua Gol untuk Tim Junior Al Nassr, Rayakan dengan Gaya Sang Ayah",
@@ -190,44 +228,6 @@
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/bxa6xgrss"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
-    },
-    {
-      "id": "3fef1c5cc2e60099",
-      "title": "Susunan Pemain Paris Saint-Germain vs Roma di Liga Champions",
-      "summary": "Paris Saint-Germain menjamu Roma dalam laga pekan kelima fase grup Liga Champions Eropa yang segera dimulai.",
-      "category": "UEFA Champions League",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/bg6qpcifd",
-      "published_at": "2026-11-25T19:46:06.561000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-10/باريس-سان-جيرمان-V3QcT2oh.png",
-      "language": "id",
-      "status": "source_only",
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/bg6qpcifd"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
-    },
-    {
-      "id": "36180282c89bf38b",
-      "title": "Fermin Lopez Diskors Dua Laga, Barcelona Akan Ajukan Banding",
-      "summary": "Komite Kompetisi Federasi Sepak Bola Spanyol menjatuhkan sanksi dua pertandingan kepada Fermin Lopez usai kartu merah saat Barcelona menang 3-2 atas Villarreal.",
-      "category": "LaLiga",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/q3zch8uvl",
-      "published_at": "2026-11-25T18:05:53.771000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/لوبيز-xIqilzN4.jpg",
-      "language": "id",
-      "status": "source_only",
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/q3zch8uvl"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy"
