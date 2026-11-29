@@ -1,9 +1,47 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-11-29T04:12:44.958632+00:00",
+  "updated_at": "2026-11-29T12:22:03.813015+00:00",
   "total": 30,
   "sources_checked": 2,
   "articles": [
+    {
+      "id": "3f6901c53729150e",
+      "title": "Timnas U-17 Arab Saudi lanjutkan latihan jelang lawan Belgia",
+      "summary": "Timnas U-17 Arab Saudi terus menggelar latihan untuk persiapan menghadapi Belgia pada babak 32 besar Piala Dunia 2026 di Qatar.",
+      "category": "Tim Nasional",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/ue24qf9w1",
+      "published_at": "2026-11-29T04:51:14.092000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-_f5AeL3F.png",
+      "language": "id",
+      "status": "source_only",
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/ue24qf9w1"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
+      "id": "46c5c38355059470",
+      "title": "Saudi U-17 team continues training ahead of Belgium World Cup clash",
+      "summary": "Saudi Arabia’s U-17 football team stepped up preparations for their Round of 32 match against Belgium at the 2026 FIFA World Cup in Qatar.",
+      "category": "Sepak Bola Usia Muda",
+      "source": "Ajel",
+      "source_url": "https://english.ajel.sa/sports/qb8jx5xyv",
+      "published_at": "2026-11-29T04:51:13.652000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-_f5AeL3F.png",
+      "language": "en",
+      "status": "source_only",
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Source: Ajel",
+        "url": "https://english.ajel.sa/sports/qb8jx5xyv"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
     {
       "id": "dc43a921d4fdb13b",
       "title": "Atletico Madrid defeat Elche to move second in La Liga",
@@ -27,7 +65,7 @@
       "id": "c631eb321a549a22",
       "title": "Pyramids Mesir kalahkan Maghreb Fès 2-0 di Liga Champions Afrika",
       "summary": "Pyramids asal Mesir meraih kemenangan 2-0 atas Maghreb Fès dalam laga pembuka Grup D Liga Champions Afrika.",
-      "category": "UEFA Champions League",
+      "category": "CAF Champions League",
       "source": "Ajel",
       "source_url": "https://indonesian.ajel.sa/olahraga/6vp9pnd06",
       "published_at": "2026-11-28T19:19:11.889000+00:00",
@@ -119,25 +157,6 @@
       "license_source": "Ajel Wire Usage and Attribution Policy"
     },
     {
-      "id": "e7c813f0239e8e1b",
-      "title": "Saudi youth football team has potential for greater success, says analyst",
-      "summary": "Football analyst Hamad Al-Dubaikhi praised the Saudi youth team’s strong defensive and attacking performances, highlighting the coaching staff’s positive impact.",
-      "category": "Sepak Bola Usia Muda",
-      "source": "Ajel",
-      "source_url": "https://english.ajel.sa/sports/xqvuo8wdk",
-      "published_at": "2026-11-26T13:49:31.393000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-lJNCpscB.jpg",
-      "language": "en",
-      "status": "source_only",
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Source: Ajel",
-        "url": "https://english.ajel.sa/sports/xqvuo8wdk"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
-    },
-    {
       "id": "a5142a1290aa2432",
       "title": "AlUla kokoh di puncak Liga Yelo usai menang tiga gol tanpa balas",
       "summary": "AlUla memperkuat posisinya di puncak Liga Yelo setelah menaklukkan Al-Adalah 3-0 di Madinah dan menjaga rekor tak terkalahkan.",
@@ -152,44 +171,6 @@
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/s9j64lqmq"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
-    },
-    {
-      "id": "855820e31a9b8b4d",
-      "title": "Timnas Sepak Bola Pantai Arab Saudi Akhiri Kiprah di Piala Asia 2026",
-      "summary": "Timnas sepak bola pantai Arab Saudi mengakhiri partisipasinya di Piala Asia 2026 setelah kalah 0-6 dari Iran pada babak perempat final.",
-      "category": "Tim Nasional",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/tgh9ebvld",
-      "published_at": "2026-11-26T01:10:35.788000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/أخضر-الشاطئية-o4lZKpuj.png",
-      "language": "id",
-      "status": "source_only",
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/tgh9ebvld"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
-    },
-    {
-      "id": "c8ffea6b53286aa5",
-      "title": "Saudi beach soccer team exits 2026 AFC Asian Cup after Iran defeat",
-      "summary": "Saudi Arabia's beach soccer team ended its 2026 AFC Asian Cup run after a 6-0 quarterfinal loss to Iran, missing out on 2027 World Cup qualification.",
-      "category": "Berita Sepak Bola",
-      "source": "Ajel",
-      "source_url": "https://english.ajel.sa/sports/9qiphva77",
-      "published_at": "2026-11-26T01:10:34.757000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/أخضر-الشاطئية-o4lZKpuj.png",
-      "language": "en",
-      "status": "source_only",
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Source: Ajel",
-        "url": "https://english.ajel.sa/sports/9qiphva77"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy"
@@ -214,20 +195,20 @@
       "license_source": "Ajel Wire Usage and Attribution Policy"
     },
     {
-      "id": "7336c50dc5462720",
-      "title": "Dua Gol Gordon Antar Barcelona Kalahkan Sabah di Liga Champions",
-      "summary": "Barcelona meraih kemenangan mudah 4-1 atas tuan rumah Sabah, juara Azerbaijan, di Liga Champions Eropa, dengan Anthony Gordon mencetak dua gol.",
-      "category": "UEFA Champions League",
+      "id": "3fef1c5cc2e60099",
+      "title": "Susunan Pemain Paris Saint-Germain vs Roma di Liga Champions",
+      "summary": "Paris Saint-Germain menjamu Roma dalam laga pekan kelima fase grup Liga Champions Eropa yang segera dimulai.",
+      "category": "Serie A",
       "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/bxa6xgrss",
-      "published_at": "2026-11-25T20:43:56.705000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-09/برشلونة-33-Ckyc2WoX.jpg",
+      "source_url": "https://indonesian.ajel.sa/olahraga/bg6qpcifd",
+      "published_at": "2026-11-25T19:46:06.561000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-10/باريس-سان-جيرمان-V3QcT2oh.png",
       "language": "id",
       "status": "source_only",
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/bxa6xgrss"
+        "url": "https://indonesian.ajel.sa/olahraga/bg6qpcifd"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy"
@@ -437,6 +418,25 @@
         "brand": "صحيفة عاجل",
         "text": "Source: Ajel",
         "url": "https://english.ajel.sa/sports/gs2hzg7i8"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
+      "id": "f9dbf839c72ed459",
+      "title": "Jadwal Pertandingan Hari Ini: Duel Sengit di Asia, Mesir, dan Aljazair",
+      "summary": "Sejumlah laga seru akan tersaji hari ini di berbagai kompetisi Asia dan domestik, termasuk duel puncak Al Ahly vs Pyramids di Liga Mesir dan klasik Aljazair.",
+      "category": "Berita Sepak Bola",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/i1b3wvgav",
+      "published_at": "2026-11-23T10:35:02.730000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-tiQtqrTy.jpg",
+      "language": "id",
+      "status": "source_only",
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/i1b3wvgav"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy"
