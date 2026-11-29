@@ -1,6 +1,6 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-11-29T12:22:03.813015+00:00",
+  "updated_at": "2026-11-29T12:31:11.957561+00:00",
   "total": 30,
   "sources_checked": 2,
   "articles": [
@@ -103,7 +103,7 @@
       "id": "a5029fc2c764189c",
       "title": "Guardiola Tegaskan Tidak Akan Kembali Latih Barcelona",
       "summary": "Pelatih asal Spanyol Pep Guardiola menegaskan tidak akan kembali melatih Barcelona dan menyatakan masa baktinya di klub tersebut telah berakhir.",
-      "category": "LaLiga",
+      "category": "Berita Klub",
       "source": "Ajel",
       "source_url": "https://indonesian.ajel.sa/olahraga/mol3rqg86",
       "published_at": "2026-11-28T09:17:26.965000+00:00",
@@ -122,7 +122,7 @@
       "id": "a46d14629732768d",
       "title": "Ronaldo: Financial offer led to Barcelona exit for Inter Milan move",
       "summary": "Brazilian football legend Ronaldo says a lucrative offer from Inter Milan was the main reason he left Barcelona in 1997.",
-      "category": "LaLiga",
+      "category": "Berita Pemain",
       "source": "Ajel",
       "source_url": "https://english.ajel.sa/sports/i5e8o8yvl",
       "published_at": "2026-11-28T06:39:14.747000+00:00",
@@ -195,6 +195,25 @@
       "license_source": "Ajel Wire Usage and Attribution Policy"
     },
     {
+      "id": "7336c50dc5462720",
+      "title": "Dua Gol Gordon Antar Barcelona Kalahkan Sabah di Liga Champions",
+      "summary": "Barcelona meraih kemenangan mudah 4-1 atas tuan rumah Sabah, juara Azerbaijan, di Liga Champions Eropa, dengan Anthony Gordon mencetak dua gol.",
+      "category": "LaLiga",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/bxa6xgrss",
+      "published_at": "2026-11-25T20:43:56.705000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-09/برشلونة-33-Ckyc2WoX.jpg",
+      "language": "id",
+      "status": "source_only",
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/bxa6xgrss"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
       "id": "3fef1c5cc2e60099",
       "title": "Susunan Pemain Paris Saint-Germain vs Roma di Liga Champions",
       "summary": "Paris Saint-Germain menjamu Roma dalam laga pekan kelima fase grup Liga Champions Eropa yang segera dimulai.",
@@ -214,10 +233,29 @@
       "license_source": "Ajel Wire Usage and Attribution Policy"
     },
     {
+      "id": "36180282c89bf38b",
+      "title": "Fermin Lopez Diskors Dua Laga, Barcelona Akan Ajukan Banding",
+      "summary": "Komite Kompetisi Federasi Sepak Bola Spanyol menjatuhkan sanksi dua pertandingan kepada Fermin Lopez usai kartu merah saat Barcelona menang 3-2 atas Villarreal.",
+      "category": "LaLiga",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/q3zch8uvl",
+      "published_at": "2026-11-25T18:05:53.771000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/لوبيز-xIqilzN4.jpg",
+      "language": "id",
+      "status": "source_only",
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/q3zch8uvl"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
       "id": "491f277ac4eb7cc5",
       "title": "Empat Gol Al-Wehda Perparah Krisis Al-Bukayriyah di Dasar Klasemen",
       "summary": "Al-Bukayriyah kembali menelan kekalahan di Liga Divisi Satu setelah takluk 2-4 dari Al-Wehda, memperpanjang tren negatif mereka musim ini.",
-      "category": "Saudi First Division",
+      "category": "Berita Sepak Bola",
       "source": "Ajel",
       "source_url": "https://indonesian.ajel.sa/olahraga/gixvsow1v",
       "published_at": "2026-11-25T15:24:17.309000+00:00",
@@ -247,25 +285,6 @@
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/lkgnkujsa"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
-    },
-    {
-      "id": "fb89075db1468e9e",
-      "title": "Tiga Kemenangan, Satu Imbang, dan Satu Kekalahan Klub Saudi di Akhir Pekan Kelima Elite Asia",
-      "summary": "Lima klub Arab Saudi meraih tiga kemenangan, satu hasil imbang, dan satu kekalahan pada pekan kelima Liga Champions Asia Elite 2026-2027.",
-      "category": "AFC Champions League Elite",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/ix1wlr1mu",
-      "published_at": "2026-11-25T02:41:38.433000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/الاتحاد-وباختاكور-nM6tIoNV.webp",
-      "language": "id",
-      "status": "source_only",
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/ix1wlr1mu"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy"
@@ -328,6 +347,25 @@
       "license_source": "Ajel Wire Usage and Attribution Policy"
     },
     {
+      "id": "368f8b0116b0e527",
+      "title": "Gol Spektakuler Joao Felix Bawa Al Nassr Kalahkan Al Sadd di Liga Champions Asia",
+      "summary": "Joao Felix mencetak gol salto indah di babak kedua yang memastikan kemenangan Al Nassr 2-1 atas Al Sadd dalam laga Liga Champions Asia di Riyadh.",
+      "category": "AFC Champions League Elite",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/p0ltw9pc0",
+      "published_at": "2026-11-24T20:36:19.356000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-p45aeyfr.jpg",
+      "language": "id",
+      "status": "source_only",
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/p0ltw9pc0"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
       "id": "08b18829ecabf2df",
       "title": "Andorra goalkeeper resumes training after death of Tenerife striker",
       "summary": "Andorra’s Jesus Owono has returned to solo training weeks after the incident that led to the death of Tenerife’s Jesus de Miguel.",
@@ -342,25 +380,6 @@
         "brand": "صحيفة عاجل",
         "text": "Source: Ajel",
         "url": "https://english.ajel.sa/sports/a4qp54pup"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
-    },
-    {
-      "id": "0b40e61278ee6665",
-      "title": "Kiper Andorra Kembali Berlatih Usai Tragedi Meninggalnya De Miguel",
-      "summary": "Kiper Andorra, Jesus Owono, kembali menjalani latihan individu setelah absen beberapa minggu akibat insiden yang menewaskan striker Tenerife, Jesus De Miguel.",
-      "category": "Berita Pemain",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/ds1d6wosm",
-      "published_at": "2026-11-24T19:34:05.666000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-gWpwzqEb.jpg",
-      "language": "id",
-      "status": "source_only",
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/ds1d6wosm"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy"
@@ -404,39 +423,39 @@
       "license_source": "Ajel Wire Usage and Attribution Policy"
     },
     {
-      "id": "3a2809cf08238156",
-      "title": "Key football clashes today in Asia, Egypt and Algeria",
-      "summary": "Football fans can expect major matches today, including Al-Ahly vs Pyramids in Egypt, JS Kabylie vs MC Alger in Algeria, and Saudi clubs in Asian action.",
+      "id": "abf3fda09b463fca",
+      "title": "Ali Lajami: Kami Tidak Puas dengan Hasil Imbang Lawan Neftchi",
+      "summary": "Bek Al Hilal, Ali Lajami, menyatakan ketidakpuasannya atas hasil imbang 2-2 melawan tuan rumah Neftchi di Liga Champions Asia.",
       "category": "Berita Sepak Bola",
       "source": "Ajel",
-      "source_url": "https://english.ajel.sa/sports/gs2hzg7i8",
-      "published_at": "2026-11-23T10:36:34.718000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-tiQtqrTy.jpg",
-      "language": "en",
-      "status": "source_only",
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Source: Ajel",
-        "url": "https://english.ajel.sa/sports/gs2hzg7i8"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
-    },
-    {
-      "id": "f9dbf839c72ed459",
-      "title": "Jadwal Pertandingan Hari Ini: Duel Sengit di Asia, Mesir, dan Aljazair",
-      "summary": "Sejumlah laga seru akan tersaji hari ini di berbagai kompetisi Asia dan domestik, termasuk duel puncak Al Ahly vs Pyramids di Liga Mesir dan klasik Aljazair.",
-      "category": "Berita Sepak Bola",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/i1b3wvgav",
-      "published_at": "2026-11-23T10:35:02.730000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-tiQtqrTy.jpg",
+      "source_url": "https://indonesian.ajel.sa/olahraga/n5vfsrsh9",
+      "published_at": "2026-11-23T17:51:28.268000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/علي-لاجامي-f1ZArCU2.jpg",
       "language": "id",
       "status": "source_only",
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/i1b3wvgav"
+        "url": "https://indonesian.ajel.sa/olahraga/n5vfsrsh9"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
+      "id": "d4763098009a8f36",
+      "title": "Hari Ini, Pekan ke-12 Liga Divisi Satu Profesional Dimulai",
+      "summary": "Pekan ke-12 Liga Divisi Satu Profesional sepak bola Arab Saudi dimulai hari ini, dengan laga penting bagi tim-tim papan atas dan persaingan menuju zona play-off.",
+      "category": "Saudi First Division",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/pjywr95aj",
+      "published_at": "2026-11-23T10:34:35.820000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-08/دوري-الدرجة-الأولي-دوري-يلو-Nh_LeDiF.png",
+      "language": "id",
+      "status": "source_only",
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/pjywr95aj"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy"
@@ -480,25 +499,6 @@
       "license_source": "Ajel Wire Usage and Attribution Policy"
     },
     {
-      "id": "b6495f77316bec3e",
-      "title": "Manchester United Catat Pertahanan Terlemah di Liga Top Eropa dengan 34 Kebobolan",
-      "summary": "Pertahanan Manchester United menjadi yang terburuk di lima liga top Eropa musim 2026-2027, setelah kebobolan 34 gol dalam 15 laga.",
-      "category": "Premier League",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/3p2j6hejx",
-      "published_at": "2026-11-22T20:38:17.880000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/HXv8qqubkAEdSmo-aZAs90kq.jpg",
-      "language": "id",
-      "status": "source_only",
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/3p2j6hejx"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
-    },
-    {
       "id": "5ebbdb2cb45278b3",
       "title": "Milan thrash Frosinone 5-1 in Serie A clash",
       "summary": "AC Milan cruised to a 5-1 victory over Frosinone in Serie A’s 12th round, moving up to fourth place with 27 points.",
@@ -537,20 +537,20 @@
       "license_source": "Ajel Wire Usage and Attribution Policy"
     },
     {
-      "id": "8f779bd700e447f8",
-      "title": "Juventus thrash Venezia 4-0 in Serie A clash",
-      "summary": "Juventus secured a commanding 4-0 home victory over Venezia in Serie A's 12th round, boosting their tally to 21 points.",
-      "category": "Serie A",
+      "id": "019576e15efb1c67",
+      "title": "Hull City kalahkan Brighton 2-0 lewat gol di masa injury time",
+      "summary": "Hull City meraih kemenangan mengejutkan 2-0 atas Brighton pada pekan ke-11 Liga Inggris, berkat dua gol Ollie McBurnie setelah Brighton kehilangan satu pemain.",
+      "category": "Premier League",
       "source": "Ajel",
-      "source_url": "https://english.ajel.sa/sports/ygugq5ns7",
-      "published_at": "2026-11-22T14:28:18.298000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/HXu2V-SW4AA9cNi-crop-M6cw8c2f.jpg",
-      "language": "en",
+      "source_url": "https://indonesian.ajel.sa/olahraga/fmuueltie",
+      "published_at": "2026-11-22T19:26:45.207000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/images-crop-3_HqPG9v.jpg",
+      "language": "id",
       "status": "source_only",
       "attribution": {
         "brand": "صحيفة عاجل",
-        "text": "Source: Ajel",
-        "url": "https://english.ajel.sa/sports/ygugq5ns7"
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/fmuueltie"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy"
