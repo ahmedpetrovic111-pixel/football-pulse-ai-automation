@@ -773,7 +773,7 @@ def extract_related_clubs(title, summary):
         positions = []
         for alias in aliases:
             phrase = normalize_text(alias)
-            pattern = r"(?<!\\w)" + re.escape(phrase) + r"(?!\\w)"
+            pattern = r"(?<!\w)" + re.escape(phrase) + r"(?!\w)"
             match = re.search(pattern, content, flags=re.UNICODE)
             if match:
                 positions.append(match.start())
