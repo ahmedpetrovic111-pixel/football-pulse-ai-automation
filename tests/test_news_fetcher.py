@@ -1,4 +1,5 @@
 import unittest
+import json
 
 import news_fetcher
 
@@ -16,6 +17,37 @@ class FootballPulseClassificationTests(unittest.TestCase):
                 {"content_text": "A" * 500}
             )
         )
+
+
+    def test_gemini_response_parser_accepts_structured_draft(self):
+        payload = {
+            "candidates": [{
+                "content": {"parts": [{
+                    "text": json.dumps({
+                        "title": "Judul berita yang cukup jelas",
+                        "lead": "L" * 80,
+                        "paragraphs": ["P" * 100, "Q" * 100]
+                    })
+                }]}
+            }]
+        }
+        draft = news_fetcher._parse_gemini_json(payload)
+        self.assertIsNotNone(draft)
+        self.assertEqual(len(draft["paragraphs"]), 2)
+
+    def test_gemini_response_parser_rejects_incomplete_draft(self):
+        payload = {
+            "candidates": [{
+                "content": {"parts": [{
+                    "text": json.dumps({
+                        "title": "Judul",
+                        "lead": "lead pendek",
+                        "paragraphs": ["paragraf pendek"]
+                    })
+                }]}
+            }]
+        }
+        self.assertIsNone(news_fetcher._parse_gemini_json(payload))
 
     def test_african_champions_league_is_not_uefa(self):
         title = "Pyramids Mesir kalahkan Maghreb Fès 2-0 di Liga Champions Afrika"
