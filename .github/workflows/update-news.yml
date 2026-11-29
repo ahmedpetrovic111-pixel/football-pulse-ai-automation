@@ -24,6 +24,9 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Test news filtering and classification
+        run: python -m unittest discover -s tests -v
+
       - name: Fetch football news
         env:
           AJEL_WIRE_API_KEY: ${{ secrets.AJEL_WIRE_API_KEY }}
