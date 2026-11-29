@@ -1,6 +1,6 @@
 # ==========================================
 # FOOTBALL PULSE AI - NEWS FETCHER
-# Versi 6.7 - Ajel Wire API + pemilihan berita berimbang antar kompetisi
+# Versi 6.9 - klasifikasi fokus judul + deduplikasi lintas bahasa
 # Otomatis tanpa AI; menggunakan secret API key Ajel yang sudah tersimpan
 # Sumber utama: kategori olahraga Ajel Indonesia dan Sports Ajel English
 # RSS resmi Ajel dipakai sebagai fallback jika API gagal/kosong
@@ -37,7 +37,7 @@ AJEL_MAX_PAGES = 6
 OUTPUT_FILE = Path("news.json")
 MAX_NEWS = 30
 REQUEST_TIMEOUT = 30
-USER_AGENT = "FootballPulseAI/6.8 (+https://huggingface.co/spaces/petrovic111/football-pulse-ai)"
+USER_AGENT = "FootballPulseAI/6.9 (+https://huggingface.co/spaces/petrovic111/football-pulse-ai)"
 
 AJEL_RSS_FEEDS = {
     "id": {
@@ -604,71 +604,51 @@ def classify_article(title, summary):
     title_text = normalize_text(title)
     content = normalize_text(f"{title} {summary}")
 
-    # Timnas Indonesia harus diprioritaskan.
     if contains_any(content, INDONESIA_TEAM_KEYWORDS):
         return "Timnas Indonesia"
-
-    # Tim nasional negara lain, termasuk pertandingan persahabatan,
-    # masuk kategori Tim Nasional (bukan Friendly Match).
     if contains_any(content, NATIONAL_TEAM_KEYWORDS):
         return "Tim Nasional"
-
-    # Berita tim junior/akademi klub yang bukan berita tim nasional.
-    if contains_any(
-        content,
-        [
-            "tim junior", "junior team", "youth team",
-            "tim muda", "pemain muda", "youth squad",
-            "under-17", "under 17", "u-17", "u17"
-        ]
-    ):
+    if contains_any(content, ["tim junior", "junior team", "youth team",
+        "tim muda", "pemain muda", "youth squad", "under-17",
+        "under 17", "u-17", "u17"]):
         return "Sepak Bola Usia Muda"
 
-    # Berita pengelolaan dan aktivitas klub yang tidak terkait
-    # langsung dengan kompetisi tertentu.
-    if contains_any(
-        content,
-        [
-            "tunjuk", "menunjuk", "pelatih sementara",
-            "interim coach", "appoints", "appointed as coach"
-        ]
-    ) and contains_any(
-        content,
-        ["klub", "club", "al ahly", "al-ahly"]
-    ):
-        return "Berita Klub"
-
-    # Berita kondisi atau aktivitas individu pemain.
-    if contains_any(
-        content,
-        [
-            "kiper", "penjaga gawang", "goalkeeper",
-            "striker", "penyerang", "gelandang",
-            "bek", "pemain kembali berlatih", "resumes training"
-        ]
-    ):
-        return "Berita Pemain"
-
-    # Kompetisi yang disebut secara eksplisit.
+    # Kompetisi hanya ditetapkan bila disebut langsung pada judul.
     for category, keywords in COMPETITION_CATEGORIES.items():
         if contains_any(title_text, keywords):
             return category
 
-    # Klub yang disebut langsung di judul.
-    for category, clubs in CLUB_CATEGORIES.items():
-        if contains_any(title_text, clubs):
-            return category
+    coach_terms = ["pelatih", "manajer", "manager", "coach", "head coach",
+        "managerial", "melatih", "latih", "appoints", "appointed",
+        "sacked", "dismissed", "resigns", "resigned", "return to coach"]
+    if contains_any(title_text, coach_terms):
+        return "Berita Klub"
 
-    # Jika judul kurang spesifik, gunakan ringkasan.
-    for category, keywords in COMPETITION_CATEGORIES.items():
-        if contains_any(content, keywords):
-            return category
+    player_terms = ["transfer", "transfer pemain", "pindah", "bergabung",
+        "gabung", "hengkang", "tinggalkan", "exit", "departure",
+        "move to", "moved to", "left", "signs for", "joins"]
+    if contains_any(title_text, player_terms):
+        return "Berita Pemain"
 
-    for category, clubs in CLUB_CATEGORIES.items():
-        if contains_any(content, clubs):
-            return category
+    if contains_any(title_text, ["kiper", "penjaga gawang", "goalkeeper",
+        "striker", "penyerang", "gelandang", "bek",
+        "pemain kembali berlatih", "resumes training"]):
+        return "Berita Pemain"
 
-    # Liga Indonesia dan timnas Indonesia sudah diperiksa di atas.
+    match_context = ["vs", " v ", "beat", "defeat", "defeats", "thrash",
+        "menang", "kalahkan", "mengalahkan", "takluk", "imbang", "draw",
+        "clash", "match", "laga", "pertandingan", "round", "matchday",
+        "points", "poin", "standings", "table", "klasemen", "win",
+        "wins", "victory", "score", "gol"]
+    if contains_any(title_text, match_context):
+        for category, clubs in CLUB_CATEGORIES.items():
+            if contains_any(title_text, clubs):
+                return category
+
+    if contains_any(title_text, ["tunjuk", "menunjuk",
+        "pelatih sementara", "interim coach", "appoints",
+        "appointed", "club", "klub"]):
+        return "Berita Klub"
     return "Berita Sepak Bola"
 
 
@@ -1065,67 +1045,101 @@ def normalize_title(title):
     return " ".join(text.split())
 
 
-def remove_similar_duplicates(articles, threshold=0.91,
-                               content_overlap_threshold=0.50):
-    """
-    Deduplikasi konservatif:
-    1. Judul yang hampir identik tetap disaring.
-    2. Artikel dengan gabungan judul + ringkasan yang sangat tumpang
-       tindih juga disaring.
-    Ambang konten dibuat tinggi agar berita berbeda tentang pertandingan
-    yang sama (preview, hasil, dan momen gol) tetap dipertahankan.
-    """
-    unique = []
+def multilingual_story_tokens(text):
+    """Normalisasi kosakata umum ID/EN untuk mendeteksi artikel terjemahan."""
+    translations = {
+        "timnas": "team", "tim": "team", "nasional": "national",
+        "belgia": "belgium", "jelang": "ahead", "menghadapi": "against",
+        "lawan": "against", "latihan": "training", "berlatih": "training",
+        "lanjutkan": "continues", "terus": "continues", "kembali": "returns",
+        "menang": "win", "kalahkan": "beat", "mengalahkan": "beat",
+        "imbang": "draw", "gol": "goal", "piala": "cup", "dunia": "world",
+        "pertandingan": "match", "laga": "match", "klub": "club",
+        "pemain": "player", "pelatih": "coach", "usai": "after",
+        "setelah": "after", "terhadap": "against", "dari": "from",
+        "untuk": "", "dengan": "with", "yang": "", "dan": "", "di": "",
+        "ke": "", "the": "", "a": "", "an": "", "of": "", "in": "",
+        "on": "", "to": "", "for": "", "and": "", "as": ""
+    }
+    tokens = set()
+    for token in normalize_title(text).split():
+        token = translations.get(token, token)
+        if token and len(token) > 1:
+            tokens.add(token)
+    return tokens
 
+
+def remove_similar_duplicates(articles, threshold=0.91,
+                               content_overlap_threshold=0.50,
+                               cross_language_threshold=0.48):
+    """Deduplikasi normal dan terjemahan lintas bahasa secara konservatif."""
+    unique = []
     for article in articles:
         current_title = normalize_title(article.get("title", ""))
         if not current_title:
             continue
-
         current_content = normalize_title(
             f"{article.get('title', '')} {article.get('summary', '')}"
         )
-        current_tokens = {
-            token for token in current_content.split() if len(token) > 2
-        }
-
+        current_tokens = {t for t in current_content.split() if len(t) > 2}
         duplicate = False
 
         for existing in unique:
             existing_title = normalize_title(existing.get("title", ""))
-
             title_similarity = difflib.SequenceMatcher(
                 None, current_title, existing_title
             ).ratio()
-
             existing_content = normalize_title(
                 f"{existing.get('title', '')} {existing.get('summary', '')}"
             )
-            existing_tokens = {
-                token for token in existing_content.split() if len(token) > 2
-            }
-
+            existing_tokens = {t for t in existing_content.split() if len(t) > 2}
             union = current_tokens | existing_tokens
-            content_overlap = (
-                len(current_tokens & existing_tokens) / len(union)
-                if union else 0.0
-            )
+            content_overlap = len(current_tokens & existing_tokens) / len(union) if union else 0.0
 
-            if (
-                title_similarity >= threshold
+            cross_language_match = False
+            if (article.get("language") or "") != (existing.get("language") or ""):
+                current_date = date_timestamp(article.get("published_at", ""))
+                existing_date = date_timestamp(existing.get("published_at", ""))
+                within_48_hours = (
+                    current_date > 0 and existing_date > 0
+                    and abs(current_date - existing_date) <= 48 * 60 * 60
+                )
+                current_bilingual = multilingual_story_tokens(
+                    f"{article.get('title', '')} {article.get('summary', '')}"
+                )
+                existing_bilingual = multilingual_story_tokens(
+                    f"{existing.get('title', '')} {existing.get('summary', '')}"
+                )
+                bilingual_union = current_bilingual | existing_bilingual
+                bilingual_similarity = (
+                    len(current_bilingual & existing_bilingual) / len(bilingual_union)
+                    if bilingual_union else 0.0
+                )
+                title_current = multilingual_story_tokens(article.get("title", ""))
+                title_existing = multilingual_story_tokens(existing.get("title", ""))
+                title_union = title_current | title_existing
+                bilingual_title_similarity = (
+                    len(title_current & title_existing) / len(title_union)
+                    if title_union else 0.0
+                )
+                cross_language_match = (
+                    within_48_hours
+                    and bilingual_similarity >= cross_language_threshold
+                    and bilingual_title_similarity >= 0.45
+                )
+
+            if (title_similarity >= threshold
                 or content_overlap >= content_overlap_threshold
-            ):
+                or cross_language_match):
                 duplicate = True
                 log.info(
-                    "Duplikat konservatif disaring (judul %.2f, konten %.2f): %s",
-                    title_similarity, content_overlap,
+                    "Duplikat disaring (judul %.2f, konten %.2f, lintas bahasa=%s): %s",
+                    title_similarity, content_overlap, cross_language_match,
                     article.get("title", "")
                 )
                 break
-
         if not duplicate:
             unique.append(article)
-
     return unique
 
 
@@ -1247,7 +1261,7 @@ def write_news_json(news, feeds_checked):
     temp_file.replace(OUTPUT_FILE)
 
     log.info("========================================")
-    log.info("FOOTBALL PULSE AI NEWS UPDATE - v6.8")
+    log.info("FOOTBALL PULSE AI NEWS UPDATE - v6.9")
     log.info("Total berita: %s", len(news))
     log.info("Bahasa/sumber Ajel diperiksa: %s", feeds_checked)
     log.info("File tersimpan: %s", OUTPUT_FILE)
