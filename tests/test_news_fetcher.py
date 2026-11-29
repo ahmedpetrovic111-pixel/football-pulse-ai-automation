@@ -57,6 +57,58 @@ class FootballPulseClassificationTests(unittest.TestCase):
             "Tim Nasional"
         )
 
+    def test_coach_news_does_not_inherit_former_club_league(self):
+        self.assertEqual(
+            news_fetcher.classify_article(
+                "Guardiola Tegaskan Tidak Akan Kembali Latih Barcelona",
+                "Pep Guardiola menyatakan masa baktinya di klub tersebut telah berakhir."
+            ),
+            "Berita Klub"
+        )
+
+    def test_player_career_news_does_not_inherit_former_club_league(self):
+        self.assertEqual(
+            news_fetcher.classify_article(
+                "Ronaldo: Financial offer led to Barcelona exit for Inter Milan move",
+                "Ronaldo says an offer from Inter Milan was why he left Barcelona."
+            ),
+            "Berita Pemain"
+        )
+
+    def test_cross_language_versions_of_same_story_are_deduplicated(self):
+        articles = [
+            {
+                "title": "Timnas U-17 Arab Saudi lanjutkan latihan jelang lawan Belgia",
+                "summary": "Timnas U-17 Arab Saudi terus menggelar latihan untuk persiapan menghadapi Belgia pada Piala Dunia.",
+                "language": "id",
+                "published_at": "2026-11-29T10:00:00+00:00"
+            },
+            {
+                "title": "Saudi U-17 team continues training ahead of Belgium World Cup clash",
+                "summary": "Saudi Arabia’s U-17 football team stepped up preparations for its match against Belgium at the World Cup.",
+                "language": "en",
+                "published_at": "2026-11-29T10:10:00+00:00"
+            }
+        ]
+        self.assertEqual(len(news_fetcher.remove_similar_duplicates(articles)), 1)
+
+    def test_different_youth_matches_are_not_merged(self):
+        articles = [
+            {
+                "title": "Saudi U-17 team prepares for Belgium World Cup clash",
+                "summary": "Saudi Arabia will face Belgium in the round of 32.",
+                "language": "en",
+                "published_at": "2026-11-29T10:00:00+00:00"
+            },
+            {
+                "title": "Saudi U-17 team prepares for Haiti World Cup clash",
+                "summary": "Saudi Arabia will face Haiti in the round of 16.",
+                "language": "en",
+                "published_at": "2026-11-29T10:05:00+00:00"
+            }
+        ]
+        self.assertEqual(len(news_fetcher.remove_similar_duplicates(articles)), 2)
+
     def test_premier_league_classification(self):
         title = "Liverpool menang dalam laga Premier League"
         self.assertEqual(
