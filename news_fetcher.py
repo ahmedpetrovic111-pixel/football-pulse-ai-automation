@@ -1097,8 +1097,12 @@ def remove_similar_duplicates(articles, threshold=0.91,
             union = current_tokens | existing_tokens
             content_overlap = len(current_tokens & existing_tokens) / len(union) if union else 0.0
 
+            same_language = (
+                (article.get("language") or "") ==
+                (existing.get("language") or "")
+            )
             cross_language_match = False
-            if (article.get("language") or "") != (existing.get("language") or ""):
+            if not same_language:
                 current_date = date_timestamp(article.get("published_at", ""))
                 existing_date = date_timestamp(existing.get("published_at", ""))
                 within_48_hours = (
