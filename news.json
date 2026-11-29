@@ -1,9 +1,59 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-11-29T12:53:45.821459+00:00",
+  "updated_at": "2026-11-29T14:39:21.161267+00:00",
   "total": 30,
   "sources_checked": 2,
   "articles": [
+    {
+      "id": "6ef370066f6cb8fa",
+      "title": "Hansi Flick Serahkan Bonus Juara Liga untuk 35 Pegawai Barcelona",
+      "summary": "Pelatih Barcelona, Hansi Flick, menyerahkan bonus juara La Liga miliknya kepada 35 pegawai klub sebagai bentuk apresiasi atas kerja keras mereka.",
+      "related_clubs": [
+        {
+          "name": "Barcelona",
+          "slug": "barcelona"
+        }
+      ],
+      "category": "Berita Sepak Bola",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/3umbgke94",
+      "published_at": "2026-11-29T13:35:12.028000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-09/فليك-QN7XHFSu.jpg",
+      "language": "id",
+      "status": "source_only",
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/3umbgke94"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
+      "id": "581a4330a899fd8c",
+      "title": "Barcelona coach Hansi Flick donates league bonus to 35 club staff",
+      "summary": "Barcelona manager Hansi Flick has given up his La Liga title bonus, distributing it among 35 club employees in recognition of their contributions.",
+      "related_clubs": [
+        {
+          "name": "Barcelona",
+          "slug": "barcelona"
+        }
+      ],
+      "category": "Berita Klub",
+      "source": "Ajel",
+      "source_url": "https://english.ajel.sa/sports/y0yg8vgda",
+      "published_at": "2026-11-29T13:35:09.288000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-09/فليك-QN7XHFSu.jpg",
+      "language": "en",
+      "status": "source_only",
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Source: Ajel",
+        "url": "https://english.ajel.sa/sports/y0yg8vgda"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
     {
       "id": "3f6901c53729150e",
       "title": "Timnas U-17 Arab Saudi lanjutkan latihan jelang lawan Belgia",
@@ -364,26 +414,6 @@
       "license_source": "Ajel Wire Usage and Attribution Policy"
     },
     {
-      "id": "ad59b46066e79d92",
-      "title": "Al Ahly Mesir tunjuk Sami Qomsan sebagai pelatih sementara",
-      "summary": "Klub Al Ahly Mesir menunjuk Sami Qomsan sebagai pelatih sementara tim utama mulai hari ini hingga ditunjuk pelatih asing baru.",
-      "related_clubs": [],
-      "category": "Berita Klub",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/lkgnkujsa",
-      "published_at": "2026-11-25T12:23:44.393000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/987987987-crop-faEe1m_a.jpg",
-      "language": "id",
-      "status": "source_only",
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/lkgnkujsa"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
-    },
-    {
       "id": "8a946a11dac959bb",
       "title": "Al Nassr kalahkan Al Sadd 2-1 di Liga Champions Asia Elite",
       "summary": "Al Nassr meraih kemenangan 2-1 atas tamunya Al Sadd Qatar pada laga pekan kelima Liga Champions Asia Elite musim 2026-2027 di Riyadh.",
@@ -529,31 +559,6 @@
         "brand": "صحيفة عاجل",
         "text": "Source: Ajel",
         "url": "https://english.ajel.sa/sports/6gvmr93jf"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
-    },
-    {
-      "id": "abf3fda09b463fca",
-      "title": "Ali Lajami: Kami Tidak Puas dengan Hasil Imbang Lawan Neftchi",
-      "summary": "Bek Al Hilal, Ali Lajami, menyatakan ketidakpuasannya atas hasil imbang 2-2 melawan tuan rumah Neftchi di Liga Champions Asia.",
-      "related_clubs": [
-        {
-          "name": "Al Hilal",
-          "slug": "al-hilal"
-        }
-      ],
-      "category": "Berita Sepak Bola",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/n5vfsrsh9",
-      "published_at": "2026-11-23T17:51:28.268000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/علي-لاجامي-f1ZArCU2.jpg",
-      "language": "id",
-      "status": "source_only",
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/n5vfsrsh9"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy"
