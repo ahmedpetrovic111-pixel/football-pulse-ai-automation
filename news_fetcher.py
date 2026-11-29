@@ -877,7 +877,7 @@ def generate_editorial_draft(article, source_material, api_key=None, model=None)
     if not api_key or len(clean_text(source_material)) < 500:
         return None
 
-    prompt = f\'''Anda adalah editor berita sepak bola profesional untuk 7.SPORT.
+    prompt = f'''Anda adalah editor berita sepak bola profesional untuk 7.SPORT.
 Tulis ulang bahan sumber berikut menjadi artikel berita berbahasa Indonesia yang alami,
 akurat, informatif, dan tidak meniru susunan kalimat sumber.
 
@@ -902,7 +902,7 @@ URL sumber: {article.get("source_url", "")}
 
 BAHAN SUMBER:
 {clean_text(source_material)[:16000]}
-\'''
+'''
 
     endpoint = (
         "https://generativelanguage.googleapis.com/v1beta/models/"
