@@ -109,6 +109,46 @@ class FootballPulseClassificationTests(unittest.TestCase):
         ]
         self.assertEqual(len(news_fetcher.remove_similar_duplicates(articles)), 2)
 
+    def test_guardiola_story_links_only_barcelona(self):
+        clubs = news_fetcher.extract_related_clubs(
+            "Guardiola Tegaskan Tidak Akan Kembali Latih Barcelona",
+            "Pep Guardiola menyatakan masa baktinya di klub tersebut telah berakhir."
+        )
+        self.assertEqual(clubs, [{"name": "Barcelona", "slug": "barcelona"}])
+
+    def test_ronaldo_story_links_barcelona_and_inter_once(self):
+        clubs = news_fetcher.extract_related_clubs(
+            "Ronaldo: Financial offer led to Barcelona exit for Inter Milan move",
+            "Ronaldo says an offer from Inter Milan was why he left Barcelona in 1997."
+        )
+        self.assertEqual(
+            clubs,
+            [
+                {"name": "Barcelona", "slug": "barcelona"},
+                {"name": "Inter Milan", "slug": "inter-milan"}
+            ]
+        )
+
+    def test_match_story_links_both_clubs(self):
+        clubs = news_fetcher.extract_related_clubs(
+            "Atletico Madrid defeat Elche to move second in La Liga",
+            "Atletico Madrid beat Elche 3-2."
+        )
+        self.assertEqual(
+            clubs,
+            [
+                {"name": "Atletico Madrid", "slug": "atletico-madrid"},
+                {"name": "Elche", "slug": "elche"}
+            ]
+        )
+
+    def test_club_detection_does_not_guess_from_competition(self):
+        clubs = news_fetcher.extract_related_clubs(
+            "Drama besar di Liga Champions Eropa",
+            "Persaingan kompetisi semakin ketat."
+        )
+        self.assertEqual(clubs, [])
+
     def test_premier_league_classification(self):
         title = "Liverpool menang dalam laga Premier League"
         self.assertEqual(
