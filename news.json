@@ -1,6 +1,6 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-11-29T12:31:11.957561+00:00",
+  "updated_at": "2026-11-29T12:32:25.614468+00:00",
   "total": 30,
   "sources_checked": 2,
   "articles": [
@@ -19,25 +19,6 @@
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/ue24qf9w1"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
-    },
-    {
-      "id": "46c5c38355059470",
-      "title": "Saudi U-17 team continues training ahead of Belgium World Cup clash",
-      "summary": "Saudi Arabia’s U-17 football team stepped up preparations for their Round of 32 match against Belgium at the 2026 FIFA World Cup in Qatar.",
-      "category": "Sepak Bola Usia Muda",
-      "source": "Ajel",
-      "source_url": "https://english.ajel.sa/sports/qb8jx5xyv",
-      "published_at": "2026-11-29T04:51:13.652000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-_f5AeL3F.png",
-      "language": "en",
-      "status": "source_only",
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Source: Ajel",
-        "url": "https://english.ajel.sa/sports/qb8jx5xyv"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy"
@@ -152,6 +133,25 @@
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/5t2ho50y6"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
+      "id": "e7c813f0239e8e1b",
+      "title": "Saudi youth football team has potential for greater success, says analyst",
+      "summary": "Football analyst Hamad Al-Dubaikhi praised the Saudi youth team’s strong defensive and attacking performances, highlighting the coaching staff’s positive impact.",
+      "category": "Sepak Bola Usia Muda",
+      "source": "Ajel",
+      "source_url": "https://english.ajel.sa/sports/xqvuo8wdk",
+      "published_at": "2026-11-26T13:49:31.393000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-lJNCpscB.jpg",
+      "language": "en",
+      "status": "source_only",
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Source: Ajel",
+        "url": "https://english.ajel.sa/sports/xqvuo8wdk"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy"
