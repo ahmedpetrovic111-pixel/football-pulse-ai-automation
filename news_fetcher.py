@@ -37,7 +37,7 @@ AJEL_MAX_PAGES = 6
 OUTPUT_FILE = Path("news.json")
 MAX_NEWS = 30
 REQUEST_TIMEOUT = 30
-USER_AGENT = "FootballPulseAI/6.7 (+https://huggingface.co/spaces/petrovic111/football-pulse-ai)"
+USER_AGENT = "FootballPulseAI/6.8 (+https://huggingface.co/spaces/petrovic111/football-pulse-ai)"
 
 AJEL_RSS_FEEDS = {
     "id": {
@@ -137,6 +137,14 @@ LIVE_OR_VIDEO_KEYWORDS = [
     "match highlights", "cuplikan pertandingan", "video gol"
 ]
 
+# Football Pulse AI berfokus pada sepak bola asosiasi (lapangan),
+# bukan cabang terpisah seperti beach soccer atau futsal.
+NON_ASSOCIATION_FOOTBALL_KEYWORDS = [
+    "beach soccer", "beach football",
+    "sepak bola pantai", "sepakbola pantai",
+    "futsal", "indoor soccer", "indoor football"
+]
+
 
 # ==========================================
 # KATEGORI KOMPETISI
@@ -151,6 +159,10 @@ COMPETITION_CATEGORIES = {
     "Africa Cup of Nations": [
         "africa cup of nations", "afcon", "piala afrika",
         "piala negara-negara afrika"
+    ],
+    "CAF Champions League": [
+        "caf champions league", "african champions league",
+        "liga champions afrika", "liga champions afrika"
     ],
     # Kompetisi Asia tingkat kedua harus diperiksa sebelum kata kunci
     # umum Liga Champions Asia milik kompetisi Elite.
@@ -177,7 +189,7 @@ COMPETITION_CATEGORIES = {
     "UEFA Champions League": [
         "uefa champions league", "champions league europe",
         "champions league eropa", "liga champions eropa",
-        "liga champions"
+        "liga champions uefa"
     ],
     "Premier League": [
         "premier league", "liga inggris"
@@ -573,6 +585,8 @@ def relevance_rejection_reason(title, summary, section_slug=""):
         return "sepak_bola_wanita"
     if is_saudi_pro_league_story(content):
         return "saudi_pro_league"
+    if contains_any(content, NON_ASSOCIATION_FOOTBALL_KEYWORDS):
+        return "cabang_sepak_bola_di_luar_cakupan"
     if contains_any(content, EXCLUDED_KEYWORDS):
         return "kata_kunci_dikecualikan"
     if contains_any(content, LIVE_OR_VIDEO_KEYWORDS):
@@ -1136,6 +1150,7 @@ def select_balanced_news(articles, limit=MAX_NEWS):
         "Europa League",
         "Conference League",
         "Africa Cup of Nations",
+        "CAF Champions League",
         "AFC Champions League Elite",
         "AFC Champions League Two",
         "Liga 1 Indonesia",
@@ -1232,7 +1247,7 @@ def write_news_json(news, feeds_checked):
     temp_file.replace(OUTPUT_FILE)
 
     log.info("========================================")
-    log.info("FOOTBALL PULSE AI NEWS UPDATE - v6.7")
+    log.info("FOOTBALL PULSE AI NEWS UPDATE - v6.8")
     log.info("Total berita: %s", len(news))
     log.info("Bahasa/sumber Ajel diperiksa: %s", feeds_checked)
     log.info("File tersimpan: %s", OUTPUT_FILE)
