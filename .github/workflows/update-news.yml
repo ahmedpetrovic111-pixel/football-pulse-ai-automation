@@ -5,6 +5,11 @@ on:
   schedule:
     - cron: "0 */6 * * *"
   workflow_dispatch:
+  push:
+    paths:
+      - 'news_fetcher.py'
+      - 'tests/**'
+      - '.github/workflows/update-news.yml'
 
 permissions:
   contents: write
