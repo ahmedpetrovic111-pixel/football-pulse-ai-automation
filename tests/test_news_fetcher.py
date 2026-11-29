@@ -4,6 +4,19 @@ import news_fetcher
 
 
 class FootballPulseClassificationTests(unittest.TestCase):
+
+    def test_source_material_threshold_is_conservative(self):
+        self.assertFalse(
+            news_fetcher.has_substantial_source_material(
+                {"content_text": "Ringkasan singkat tentang pertandingan."}
+            )
+        )
+        self.assertTrue(
+            news_fetcher.has_substantial_source_material(
+                {"content_text": "A" * 500}
+            )
+        )
+
     def test_african_champions_league_is_not_uefa(self):
         title = "Pyramids Mesir kalahkan Maghreb Fès 2-0 di Liga Champions Afrika"
         summary = "Pyramids menang dalam laga pembuka Grup D Liga Champions Afrika."
