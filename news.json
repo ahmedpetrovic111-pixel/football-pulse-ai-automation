@@ -1,6 +1,6 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-11-29T12:32:25.614468+00:00",
+  "updated_at": "2026-11-29T12:53:27.817808+00:00",
   "total": 30,
   "sources_checked": 2,
   "articles": [
@@ -8,6 +8,7 @@
       "id": "3f6901c53729150e",
       "title": "Timnas U-17 Arab Saudi lanjutkan latihan jelang lawan Belgia",
       "summary": "Timnas U-17 Arab Saudi terus menggelar latihan untuk persiapan menghadapi Belgia pada babak 32 besar Piala Dunia 2026 di Qatar.",
+      "related_clubs": [],
       "category": "Tim Nasional",
       "source": "Ajel",
       "source_url": "https://indonesian.ajel.sa/olahraga/ue24qf9w1",
@@ -27,6 +28,16 @@
       "id": "dc43a921d4fdb13b",
       "title": "Atletico Madrid defeat Elche to move second in La Liga",
       "summary": "Atletico Madrid beat Elche 3-2 to temporarily climb to second place in the Spanish La Liga standings.",
+      "related_clubs": [
+        {
+          "name": "Atletico Madrid",
+          "slug": "atletico-madrid"
+        },
+        {
+          "name": "Elche",
+          "slug": "elche"
+        }
+      ],
       "category": "LaLiga",
       "source": "Ajel",
       "source_url": "https://english.ajel.sa/sports/z02qcwrgn",
@@ -46,6 +57,16 @@
       "id": "c631eb321a549a22",
       "title": "Pyramids Mesir kalahkan Maghreb Fès 2-0 di Liga Champions Afrika",
       "summary": "Pyramids asal Mesir meraih kemenangan 2-0 atas Maghreb Fès dalam laga pembuka Grup D Liga Champions Afrika.",
+      "related_clubs": [
+        {
+          "name": "Pyramids FC",
+          "slug": "pyramids-fc"
+        },
+        {
+          "name": "Maghreb Fes",
+          "slug": "maghreb-fes"
+        }
+      ],
       "category": "CAF Champions League",
       "source": "Ajel",
       "source_url": "https://indonesian.ajel.sa/olahraga/6vp9pnd06",
@@ -65,6 +86,12 @@
       "id": "0b7e810a2dd29d8b",
       "title": "Ronaldo Junior Cetak Dua Gol untuk Tim Junior Al Nassr, Rayakan dengan Gaya Sang Ayah",
       "summary": "Cristiano Ronaldo Junior mencetak dua gol untuk tim U-17 Al Nassr dan merayakannya dengan selebrasi khas ayahnya, menurut laporan media Spanyol.",
+      "related_clubs": [
+        {
+          "name": "Al Nassr",
+          "slug": "al-nassr"
+        }
+      ],
       "category": "Sepak Bola Usia Muda",
       "source": "Ajel",
       "source_url": "https://indonesian.ajel.sa/olahraga/cj0v3wlti",
@@ -84,6 +111,12 @@
       "id": "a5029fc2c764189c",
       "title": "Guardiola Tegaskan Tidak Akan Kembali Latih Barcelona",
       "summary": "Pelatih asal Spanyol Pep Guardiola menegaskan tidak akan kembali melatih Barcelona dan menyatakan masa baktinya di klub tersebut telah berakhir.",
+      "related_clubs": [
+        {
+          "name": "Barcelona",
+          "slug": "barcelona"
+        }
+      ],
       "category": "Berita Klub",
       "source": "Ajel",
       "source_url": "https://indonesian.ajel.sa/olahraga/mol3rqg86",
@@ -103,6 +136,16 @@
       "id": "a46d14629732768d",
       "title": "Ronaldo: Financial offer led to Barcelona exit for Inter Milan move",
       "summary": "Brazilian football legend Ronaldo says a lucrative offer from Inter Milan was the main reason he left Barcelona in 1997.",
+      "related_clubs": [
+        {
+          "name": "Barcelona",
+          "slug": "barcelona"
+        },
+        {
+          "name": "Inter Milan",
+          "slug": "inter-milan"
+        }
+      ],
       "category": "Berita Pemain",
       "source": "Ajel",
       "source_url": "https://english.ajel.sa/sports/i5e8o8yvl",
@@ -122,6 +165,7 @@
       "id": "9e7fa62b995afb24",
       "title": "Hamad Al-Dubaikhi: Timnas U-17 Arab Saudi Punya Potensi Tembus Babak Lebih Jauh",
       "summary": "Analis sepak bola Hamad Al-Dubaikhi memuji performa timnas U-17 Arab Saudi yang dinilai menonjol di lini pertahanan dan serangan, serta hasil kerja tim pelatih.",
+      "related_clubs": [],
       "category": "Tim Nasional",
       "source": "Ajel",
       "source_url": "https://indonesian.ajel.sa/olahraga/5t2ho50y6",
@@ -141,6 +185,7 @@
       "id": "e7c813f0239e8e1b",
       "title": "Saudi youth football team has potential for greater success, says analyst",
       "summary": "Football analyst Hamad Al-Dubaikhi praised the Saudi youth team’s strong defensive and attacking performances, highlighting the coaching staff’s positive impact.",
+      "related_clubs": [],
       "category": "Sepak Bola Usia Muda",
       "source": "Ajel",
       "source_url": "https://english.ajel.sa/sports/xqvuo8wdk",
@@ -160,6 +205,16 @@
       "id": "a5142a1290aa2432",
       "title": "AlUla kokoh di puncak Liga Yelo usai menang tiga gol tanpa balas",
       "summary": "AlUla memperkuat posisinya di puncak Liga Yelo setelah menaklukkan Al-Adalah 3-0 di Madinah dan menjaga rekor tak terkalahkan.",
+      "related_clubs": [
+        {
+          "name": "AlUla",
+          "slug": "alula"
+        },
+        {
+          "name": "Al Adalah",
+          "slug": "al-adalah"
+        }
+      ],
       "category": "Saudi First Division",
       "source": "Ajel",
       "source_url": "https://indonesian.ajel.sa/olahraga/s9j64lqmq",
@@ -179,6 +234,12 @@
       "id": "9c83871d13e0b78e",
       "title": "Laga Al-Taawoun vs Al-Nahda Oman di Liga Champions Asia 2 Berakhir Imbang Tanpa Gol",
       "summary": "Pertandingan antara Al-Taawoun dan tamunya Al-Nahda Oman di Liga Champions Asia 2 berakhir imbang tanpa gol pada laga pekan kelima di Buraidah.",
+      "related_clubs": [
+        {
+          "name": "Al Taawoun",
+          "slug": "al-taawoun"
+        }
+      ],
       "category": "AFC Champions League Two",
       "source": "Ajel",
       "source_url": "https://indonesian.ajel.sa/olahraga/faf6lg3f8",
@@ -198,6 +259,12 @@
       "id": "7336c50dc5462720",
       "title": "Dua Gol Gordon Antar Barcelona Kalahkan Sabah di Liga Champions",
       "summary": "Barcelona meraih kemenangan mudah 4-1 atas tuan rumah Sabah, juara Azerbaijan, di Liga Champions Eropa, dengan Anthony Gordon mencetak dua gol.",
+      "related_clubs": [
+        {
+          "name": "Barcelona",
+          "slug": "barcelona"
+        }
+      ],
       "category": "LaLiga",
       "source": "Ajel",
       "source_url": "https://indonesian.ajel.sa/olahraga/bxa6xgrss",
@@ -217,6 +284,16 @@
       "id": "3fef1c5cc2e60099",
       "title": "Susunan Pemain Paris Saint-Germain vs Roma di Liga Champions",
       "summary": "Paris Saint-Germain menjamu Roma dalam laga pekan kelima fase grup Liga Champions Eropa yang segera dimulai.",
+      "related_clubs": [
+        {
+          "name": "Paris Saint-Germain",
+          "slug": "paris-saint-germain"
+        },
+        {
+          "name": "AS Roma",
+          "slug": "as-roma"
+        }
+      ],
       "category": "Serie A",
       "source": "Ajel",
       "source_url": "https://indonesian.ajel.sa/olahraga/bg6qpcifd",
@@ -236,6 +313,16 @@
       "id": "36180282c89bf38b",
       "title": "Fermin Lopez Diskors Dua Laga, Barcelona Akan Ajukan Banding",
       "summary": "Komite Kompetisi Federasi Sepak Bola Spanyol menjatuhkan sanksi dua pertandingan kepada Fermin Lopez usai kartu merah saat Barcelona menang 3-2 atas Villarreal.",
+      "related_clubs": [
+        {
+          "name": "Barcelona",
+          "slug": "barcelona"
+        },
+        {
+          "name": "Villarreal",
+          "slug": "villarreal"
+        }
+      ],
       "category": "LaLiga",
       "source": "Ajel",
       "source_url": "https://indonesian.ajel.sa/olahraga/q3zch8uvl",
@@ -255,6 +342,12 @@
       "id": "491f277ac4eb7cc5",
       "title": "Empat Gol Al-Wehda Perparah Krisis Al-Bukayriyah di Dasar Klasemen",
       "summary": "Al-Bukayriyah kembali menelan kekalahan di Liga Divisi Satu setelah takluk 2-4 dari Al-Wehda, memperpanjang tren negatif mereka musim ini.",
+      "related_clubs": [
+        {
+          "name": "Al Wehda",
+          "slug": "al-wehda"
+        }
+      ],
       "category": "Berita Sepak Bola",
       "source": "Ajel",
       "source_url": "https://indonesian.ajel.sa/olahraga/gixvsow1v",
@@ -274,6 +367,7 @@
       "id": "ad59b46066e79d92",
       "title": "Al Ahly Mesir tunjuk Sami Qomsan sebagai pelatih sementara",
       "summary": "Klub Al Ahly Mesir menunjuk Sami Qomsan sebagai pelatih sementara tim utama mulai hari ini hingga ditunjuk pelatih asing baru.",
+      "related_clubs": [],
       "category": "Berita Klub",
       "source": "Ajel",
       "source_url": "https://indonesian.ajel.sa/olahraga/lkgnkujsa",
@@ -293,6 +387,12 @@
       "id": "8a946a11dac959bb",
       "title": "Al Nassr kalahkan Al Sadd 2-1 di Liga Champions Asia Elite",
       "summary": "Al Nassr meraih kemenangan 2-1 atas tamunya Al Sadd Qatar pada laga pekan kelima Liga Champions Asia Elite musim 2026-2027 di Riyadh.",
+      "related_clubs": [
+        {
+          "name": "Al Nassr",
+          "slug": "al-nassr"
+        }
+      ],
       "category": "AFC Champions League Elite",
       "source": "Ajel",
       "source_url": "https://indonesian.ajel.sa/olahraga/rdgw0dpp7",
@@ -312,6 +412,7 @@
       "id": "ef0f5979b594095a",
       "title": "Al-Ettifaq kalahkan Ajman, puncaki grup di Liga Champions Teluk",
       "summary": "Al-Ettifaq meraih kemenangan 2-1 atas tuan rumah Ajman dalam lanjutan Liga Champions Teluk, dan kini memimpin Grup C dengan 9 poin.",
+      "related_clubs": [],
       "category": "Gulf Club Champions League",
       "source": "Ajel",
       "source_url": "https://indonesian.ajel.sa/olahraga/5gdc5qjmc",
@@ -331,6 +432,7 @@
       "id": "4ed3ceae69103752",
       "title": "Neom kalah dari Al Duhail Qatar di Liga Champions Klub Teluk",
       "summary": "Tim Neom asal Arab Saudi kalah 2-3 dari Al Duhail Qatar pada laga keempat Liga Champions Klub Teluk, membuat Al Duhail memimpin klasemen grup.",
+      "related_clubs": [],
       "category": "Gulf Club Champions League",
       "source": "Ajel",
       "source_url": "https://indonesian.ajel.sa/olahraga/vum0lbucj",
@@ -350,6 +452,12 @@
       "id": "368f8b0116b0e527",
       "title": "Gol Spektakuler Joao Felix Bawa Al Nassr Kalahkan Al Sadd di Liga Champions Asia",
       "summary": "Joao Felix mencetak gol salto indah di babak kedua yang memastikan kemenangan Al Nassr 2-1 atas Al Sadd dalam laga Liga Champions Asia di Riyadh.",
+      "related_clubs": [
+        {
+          "name": "Al Nassr",
+          "slug": "al-nassr"
+        }
+      ],
       "category": "AFC Champions League Elite",
       "source": "Ajel",
       "source_url": "https://indonesian.ajel.sa/olahraga/p0ltw9pc0",
@@ -369,6 +477,7 @@
       "id": "08b18829ecabf2df",
       "title": "Andorra goalkeeper resumes training after death of Tenerife striker",
       "summary": "Andorra’s Jesus Owono has returned to solo training weeks after the incident that led to the death of Tenerife’s Jesus de Miguel.",
+      "related_clubs": [],
       "category": "Berita Pemain",
       "source": "Ajel",
       "source_url": "https://english.ajel.sa/sports/a4qp54pup",
@@ -388,6 +497,7 @@
       "id": "609e75320e3f54a5",
       "title": "CAF Hormati Putusan CAS Kembalikan Gelar Piala Afrika ke Senegal",
       "summary": "Konfederasi Sepak Bola Afrika (CAF) menyatakan menghormati keputusan CAS yang mengembalikan gelar Piala Afrika 2025 kepada Senegal dan siap melaksanakan putusan tersebut.",
+      "related_clubs": [],
       "category": "Africa Cup of Nations",
       "source": "Ajel",
       "source_url": "https://indonesian.ajel.sa/olahraga/gemcbr8j0",
@@ -407,6 +517,7 @@
       "id": "d140897a54c35c09",
       "title": "CAF to comply with sports court ruling restoring AFCON title to Senegal",
       "summary": "The Confederation of African Football will implement the CAS decision to return the 2025 Africa Cup of Nations title to Senegal after Morocco's appeal was overturned.",
+      "related_clubs": [],
       "category": "Africa Cup of Nations",
       "source": "Ajel",
       "source_url": "https://english.ajel.sa/sports/6gvmr93jf",
@@ -426,6 +537,12 @@
       "id": "abf3fda09b463fca",
       "title": "Ali Lajami: Kami Tidak Puas dengan Hasil Imbang Lawan Neftchi",
       "summary": "Bek Al Hilal, Ali Lajami, menyatakan ketidakpuasannya atas hasil imbang 2-2 melawan tuan rumah Neftchi di Liga Champions Asia.",
+      "related_clubs": [
+        {
+          "name": "Al Hilal",
+          "slug": "al-hilal"
+        }
+      ],
       "category": "Berita Sepak Bola",
       "source": "Ajel",
       "source_url": "https://indonesian.ajel.sa/olahraga/n5vfsrsh9",
@@ -445,6 +562,7 @@
       "id": "d4763098009a8f36",
       "title": "Hari Ini, Pekan ke-12 Liga Divisi Satu Profesional Dimulai",
       "summary": "Pekan ke-12 Liga Divisi Satu Profesional sepak bola Arab Saudi dimulai hari ini, dengan laga penting bagi tim-tim papan atas dan persaingan menuju zona play-off.",
+      "related_clubs": [],
       "category": "Saudi First Division",
       "source": "Ajel",
       "source_url": "https://indonesian.ajel.sa/olahraga/pjywr95aj",
@@ -464,6 +582,7 @@
       "id": "212164f803bcdbcd",
       "title": "Werder Bremen Dekati Empat Besar Usai Kalahkan Hamburg 3-0 di Bundesliga",
       "summary": "Werder Bremen semakin dekat ke posisi empat besar Bundesliga setelah menang 3-0 atas Hamburg pada penutupan pekan ke-10.",
+      "related_clubs": [],
       "category": "Bundesliga",
       "source": "Ajel",
       "source_url": "https://indonesian.ajel.sa/olahraga/83ywjiv1h",
@@ -483,6 +602,16 @@
       "id": "2db394401ec7fdfc",
       "title": "Liverpool thrash Manchester United 4-0 in Premier League clash",
       "summary": "Liverpool routed Manchester United 4-0 at Anfield in the 11th round of the Premier League, handing United a heavy defeat under new coach Mauricio Pochettino.",
+      "related_clubs": [
+        {
+          "name": "Liverpool",
+          "slug": "liverpool"
+        },
+        {
+          "name": "Manchester United",
+          "slug": "manchester-united"
+        }
+      ],
       "category": "Premier League",
       "source": "Ajel",
       "source_url": "https://english.ajel.sa/sports/jrr23z0kk",
@@ -502,6 +631,12 @@
       "id": "5ebbdb2cb45278b3",
       "title": "Milan thrash Frosinone 5-1 in Serie A clash",
       "summary": "AC Milan cruised to a 5-1 victory over Frosinone in Serie A’s 12th round, moving up to fourth place with 27 points.",
+      "related_clubs": [
+        {
+          "name": "AC Milan",
+          "slug": "ac-milan"
+        }
+      ],
       "category": "Serie A",
       "source": "Ajel",
       "source_url": "https://english.ajel.sa/sports/tl850xswi",
@@ -521,6 +656,12 @@
       "id": "c76ba8116b9a5b04",
       "title": "Hull City stun Brighton with two stoppage-time goals in Premier League",
       "summary": "Hull City claimed a shock 2-0 win over Brighton in Premier League round 11, with Oli McBurnie scoring both goals after Brighton's Costinha was sent off.",
+      "related_clubs": [
+        {
+          "name": "Brighton",
+          "slug": "brighton"
+        }
+      ],
       "category": "Premier League",
       "source": "Ajel",
       "source_url": "https://english.ajel.sa/sports/5f848nkph",
@@ -540,6 +681,12 @@
       "id": "019576e15efb1c67",
       "title": "Hull City kalahkan Brighton 2-0 lewat gol di masa injury time",
       "summary": "Hull City meraih kemenangan mengejutkan 2-0 atas Brighton pada pekan ke-11 Liga Inggris, berkat dua gol Ollie McBurnie setelah Brighton kehilangan satu pemain.",
+      "related_clubs": [
+        {
+          "name": "Brighton",
+          "slug": "brighton"
+        }
+      ],
       "category": "Premier League",
       "source": "Ajel",
       "source_url": "https://indonesian.ajel.sa/olahraga/fmuueltie",
@@ -559,6 +706,12 @@
       "id": "61bf853a30e52ff9",
       "title": "Paris Saint-Germain beats Nice to extend Ligue 1 lead",
       "summary": "Paris Saint-Germain came from behind to defeat Nice 3-2 away on Sunday, strengthening their position at the top of the French Ligue 1 standings.",
+      "related_clubs": [
+        {
+          "name": "Paris Saint-Germain",
+          "slug": "paris-saint-germain"
+        }
+      ],
       "category": "Ligue 1",
       "source": "Ajel",
       "source_url": "https://english.ajel.sa/sports/g658vwlit",
