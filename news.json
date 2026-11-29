@@ -1,9 +1,39 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-11-29T21:19:29.217256+00:00",
+  "updated_at": "2026-11-29T21:31:38.595541+00:00",
   "total": 30,
   "sources_checked": 2,
   "articles": [
+    {
+      "id": "ec0bb3d3e6a2c29c",
+      "title": "Marwan Al-Yami: Siap Hadapi Belgia, Target Lolos ke Babak Berikutnya",
+      "summary": "Bek timnas U-17 Arab Saudi, Marwan Al-Yami, menegaskan kesiapan tim menghadapi Belgia di babak 32 besar Piala Dunia U-17 2026 dan menargetkan lolos ke putaran berikutnya.",
+      "related_clubs": [],
+      "category": "Tim Nasional",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/tqv5cgv62",
+      "published_at": "2026-11-29T21:16:41.171000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/مروان-اليامي-ucfs39cM.png",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "needs_review",
+      "editorial_content": {
+        "title": "Marwan Al-Yami Tegaskan Kesiapan Timnas U-17 Arab Saudi Hadapi Belgia",
+        "lead": "Bek tim nasional U-17 Arab Saudi, Marwan Al-Yami, menyatakan kesiapan skuadnya untuk menghadapi Belgia pada pertandingan babak 32 besar Piala Dunia U-17 2026 demi mengamankan tiket kelolosan ke fase berikutnya.",
+        "paragraphs": [
+          "Pertandingan penentuan antara Arab Saudi dan Belgia dijadwalkan berlangsung pada Senin sore di Stadion Aspire Academy 5 dalam rangkaian babak 32 besar turnamen tersebut.",
+          "Dalam keterangannya usai sesi latihan utama, Al-Yami mengakui bahwa lawan yang dihadapi merupakan tim kuat yang dihuni banyak pemain berkualitas dan menuntut konsentrasi penuh sepanjang laga tanpa ruang untuk melakukan kesalahan.",
+          "Langkah skuad Arab Saudi menuju babak gugur diraih berbekal raihan enam poin di fase grup, setelah bangkit dari kekalahan laga pembuka melawan Uruguay dengan mencatatkan dua kemenangan beruntun atas Prancis serta Haiti."
+        ]
+      },
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/tqv5cgv62"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
     {
       "id": "3b222f72ff9bb633",
       "title": "Arsenal and Manchester City draw 2-2 in thrilling Premier League clash",
@@ -25,8 +55,15 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-wmNSHfRg.jpg",
       "language": "en",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "needs_review",
+      "editorial_content": {
+        "title": "Arsenal dan Manchester City Berbagi Poin Lewat Hasil Imbang 2-2",
+        "lead": "Pertandingan sengit tersaji di ajang Premier League saat Arsenal dan Manchester City harus puas berbagi satu angka setelah bermain imbang dalam duel yang penuh drama.",
+        "paragraphs": [
+          "Erling Haaland membawa Manchester City unggul lebih dulu pada menit ke-34, sebelum Kai Havertz mencetak gol penyeimbang bagi Arsenal enam menit berselang untuk menutup paruh pertama dengan skor 1-1.",
+          "Manchester City kembali memimpin di awal babak kedua melalui aksi Enzo Fernandez pada menit ke-48, namun Arsenal sukses menyamakan kedudukan jelang akhir laga berkat gol Jurrien Timber pada menit ke-84."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Source: Ajel",
@@ -56,8 +93,16 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-wmNSHfRg.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "needs_review",
+      "editorial_content": {
+        "title": "Arsenal dan Manchester City Berbagi Poin Usai Imbang 2-2",
+        "lead": "Pertandingan sengit Liga Inggris antara Arsenal dan Manchester City berakhir dengan skor sama kuat 2-2 dalam duel penuh aksi yang diwarnai saling kejar gol hingga detik-detik akhir.",
+        "paragraphs": [
+          "Manchester City sempat memimpin lebih dulu berkat gol pembuka dari Erling Haaland pada menit ke-34. Keunggulan tersebut tidak bertahan lama karena Arsenal mampu membalas lewat Kai Havertz pada menit ke-40, sehingga paruh pertama ditutup dengan kedudukan 1-1.",
+          "Memasuki paruh kedua, skuad Manchester City kembali memimpin lewat torehan gol Enzo Fernandez ketika pertandingan berjalan 48 menit.",
+          "Menjelang pertandingan bubar, tepatnya pada menit ke-84, Arsenal sukses menyelamatkan satu angka berkat gol penyeimbang yang dilesakkan oleh Jurrien Timber. Hasil imbang ini membuat kedua kesebelasan harus rela berbagi poin di akhir laga."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -83,8 +128,16 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-10/برشلونة-1FgsWX59.png",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "needs_review",
+      "editorial_content": {
+        "title": "Barcelona Mantap di Puncak La Liga Usai Gilas Deportivo La Coruña 5-1",
+        "lead": "Barcelona semakin kokoh di singgasana klasemen sementara La Liga Spanyol usai memetik kemenangan besar 5-1 atas tuan rumah Deportivo La Coruña pada pekan ke-14 kompetisi tersebut.",
+        "paragraphs": [
+          "Laga baru berjalan dua menit ketika Lamin Yamal langsung membawa tim tamu memimpin, tetapi Deportivo La Coruña mampu merespons cepat lewat gol penyerang asal Gabon, Pierre-Emerick Aubameyang, pada menit kesembilan. Barcelona kembali memegang kendali setelah Dani Olmo mencetak gol kedua bagi timnya pada menit ke-20.",
+          "Keunggulan Blaugrana semakin tak terkejar di babak kedua ketika pemain asal Brasil, Rafinha, mencatatkan namanya di papan skor pada menit ke-50. Rafinha kembali mencetak gol keduanya yang menjadi gol keempat bagi Barcelona pada menit ke-83, sebelum satu gol penutup dicetak oleh rekan setimnya pada menit pertama masa tambahan waktu.",
+          "Hasil positif ini membuat Barcelona kini mengoleksi 39 poin di puncak klasemen, unggul lima angka dari Atletico Madrid serta enam poin dari Real Madrid. Sebaliknya, kekalahan ini membuat Deportivo La Coruña harus tertahan di peringkat ke-13 dengan perolehan 15 poin."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -110,8 +163,15 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-10/برشلونة-1FgsWX59.png",
       "language": "en",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "needs_review",
+      "editorial_content": {
+        "title": "Barcelona Mantap di Puncak La Liga Usai Libas Deportivo La Coruna 5-1",
+        "lead": "Barcelona semakin kokoh di singgasana klasemen sementara Liga Spanyol berkat kemenangan telak lima gol tanpa balas atas Deportivo La Coruna dalam pekan ke-14.",
+        "paragraphs": [
+          "Pertandingan baru berjalan dua menit ketika Lamine Yamal membawa tim tamu memimpin lebih dulu, namun tuan rumah langsung merespons lewat gol penyeimbang Pierre-Emerick Aubameyang pada menit kesembilan. Barcelona kembali unggul melalui sepakan Dani Olmo pada menit ke-20 sebelum Raphinha mencatatkan namanya di papan skor saat paruh kedua baru berjalan lima menit.",
+          "Raphinha tampil gemilang dengan mencetak gol keduanya pada menit ke-83 dan melengkapinya menjadi hat-trick di masa tambahan waktu untuk memastikan kemenangan tim tamu. Hasil positif ini membawa koleksi poin Barcelona di puncak klasemen menjadi 39 angka, unggul lima poin atas Atletico Madrid dan berjarak enam poin dari Real Madrid. Sementara itu, kekalahan ini membuat Deportivo La Coruna tertahan di peringkat ke-13 dengan mengantongi 15 poin."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Source: Ajel",
@@ -339,28 +399,6 @@
         "brand": "صحيفة عاجل",
         "text": "Source: Ajel",
         "url": "https://english.ajel.sa/sports/i5e8o8yvl"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
-    },
-    {
-      "id": "9e7fa62b995afb24",
-      "title": "Hamad Al-Dubaikhi: Timnas U-17 Arab Saudi Punya Potensi Tembus Babak Lebih Jauh",
-      "summary": "Analis sepak bola Hamad Al-Dubaikhi memuji performa timnas U-17 Arab Saudi yang dinilai menonjol di lini pertahanan dan serangan, serta hasil kerja tim pelatih.",
-      "related_clubs": [],
-      "category": "Tim Nasional",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/5t2ho50y6",
-      "published_at": "2026-11-26T13:49:32.701000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-lJNCpscB.jpg",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/5t2ho50y6"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy"
