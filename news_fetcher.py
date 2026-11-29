@@ -683,6 +683,112 @@ def make_summary(article):
 
 
 # ==========================================
+# RELASI ARTIKEL DENGAN KLUB
+# ==========================================
+
+# Nama kanonis dan alias yang cukup spesifik. Hindari alias generik
+# seperti "United", "City", atau nama kota yang rawan salah cocok.
+CLUB_DIRECTORY = {
+    "Arsenal": ["arsenal"],
+    "Aston Villa": ["aston villa"],
+    "Bournemouth": ["bournemouth"],
+    "Brentford": ["brentford"],
+    "Brighton": ["brighton", "brighton and hove albion"],
+    "Chelsea": ["chelsea"],
+    "Crystal Palace": ["crystal palace"],
+    "Everton": ["everton"],
+    "Fulham": ["fulham"],
+    "Leeds United": ["leeds united"],
+    "Liverpool": ["liverpool"],
+    "Manchester City": ["manchester city", "man city"],
+    "Manchester United": ["manchester united", "man utd", "man united"],
+    "Newcastle United": ["newcastle united"],
+    "Nottingham Forest": ["nottingham forest"],
+    "Sunderland": ["sunderland"],
+    "Tottenham Hotspur": ["tottenham hotspur", "tottenham", "spurs"],
+    "West Ham United": ["west ham united", "west ham"],
+    "Wolverhampton Wanderers": ["wolverhampton wanderers", "wolves"],
+    "Barcelona": ["fc barcelona", "barcelona"],
+    "Real Madrid": ["real madrid"],
+    "Atletico Madrid": ["atletico madrid", "atlético madrid"],
+    "Athletic Club": ["athletic club", "athletic bilbao"],
+    "Girona": ["girona"],
+    "Real Betis": ["real betis"],
+    "Real Sociedad": ["real sociedad"],
+    "Sevilla": ["sevilla"],
+    "Valencia": ["valencia"],
+    "Villarreal": ["villarreal"],
+    "Inter Milan": ["inter milan", "internazionale"],
+    "AC Milan": ["ac milan"],
+    "Juventus": ["juventus"],
+    "Napoli": ["napoli"],
+    "AS Roma": ["as roma", "roma"],
+    "Lazio": ["lazio"],
+    "Atalanta": ["atalanta"],
+    "Bologna": ["bologna"],
+    "Bayern Munich": ["bayern munich", "bayern münchen"],
+    "Borussia Dortmund": ["borussia dortmund", "bvb"],
+    "Bayer Leverkusen": ["bayer leverkusen"],
+    "RB Leipzig": ["rb leipzig", "rasenballsport leipzig"],
+    "Eintracht Frankfurt": ["eintracht frankfurt"],
+    "Paris Saint-Germain": ["paris saint-germain", "paris saint germain", "psg"],
+    "Marseille": ["olympique marseille", "olympique de marseille", "marseille"],
+    "Monaco": ["as monaco", "monaco"],
+    "Lyon": ["olympique lyonnais", "olympique lyon", "lyon"],
+    "Lille": ["lille"],
+    "Nice": ["ogc nice"],
+    "Elche": ["elche", "elche cf"],
+    "Pyramids FC": ["pyramids fc", "pyramids"],
+    "Maghreb Fes": ["maghreb fes", "maghreb fès"],
+    "Al Nassr": ["al-nassr", "al nassr"],
+    "Al Hilal": ["al-hilal", "al hilal"],
+    "Al Ittihad": ["al-ittihad", "al ittihad"],
+    "Al Ahli": ["al-ahli", "al ahli"],
+    "Al Taawoun": ["al-taawoun", "al taawoun"],
+    "AlUla": ["alula", "al-ula"],
+    "Al Adalah": ["al-adalah", "al adalah"],
+    "Al Wehda": ["al-wehda", "al wehda"],
+    "Sabah FC": ["sabah fc"],
+    "Inter Miami": ["inter miami"],
+    "Boca Juniors": ["boca juniors"],
+    "River Plate": ["river plate"],
+}
+
+def club_slug(name):
+    """Slug stabil untuk URL halaman klub."""
+    slug = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode("ascii")
+    slug = re.sub(r"[^a-zA-Z0-9]+", "-", slug.lower()).strip("-")
+    return slug
+
+def extract_related_clubs(title, summary):
+    """
+    Mengembalikan klub yang disebut eksplisit dalam judul/ringkasan.
+    Setiap klub hanya sekali; urutan mengikuti kemunculan pertama.
+    Tidak menebak klub dari kategori kompetisi.
+    """
+    content = normalize_text(f"{title} {summary}")
+    found = []
+
+    for canonical_name, aliases in CLUB_DIRECTORY.items():
+        positions = []
+        for alias in aliases:
+            phrase = normalize_text(alias)
+            pattern = r"(?<!\\w)" + re.escape(phrase) + r"(?!\\w)"
+            match = re.search(pattern, content, flags=re.UNICODE)
+            if match:
+                positions.append(match.start())
+
+        if positions:
+            found.append((min(positions), canonical_name))
+
+    found.sort(key=lambda item: (item[0], item[1]))
+    return [
+        {"name": name, "slug": club_slug(name)}
+        for _, name in found
+    ]
+
+
+# ==========================================
 # KONVERSI ARTIKEL AJEL KE FORMAT FRONTEND
 # ==========================================
 
@@ -738,6 +844,7 @@ def normalize_ajel_article(article, language="id"):
         "id": make_article_id(article_id, source_url),
         "title": title,
         "summary": summary,
+        "related_clubs": extract_related_clubs(title, summary),
         "category": category,
         "source": "Ajel",
         "source_url": source_url,
@@ -927,6 +1034,7 @@ def normalize_rss_article(item, language, feed_config):
         "id": make_article_id(guid or source_url, source_url),
         "title": title,
         "summary": summary,
+        "related_clubs": extract_related_clubs(title, summary),
         "category": category,
         "source": feed_config["source"],
         "source_url": source_url,
