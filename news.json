@@ -1,9 +1,125 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-11-29T14:39:21.161267+00:00",
+  "updated_at": "2026-11-29T21:15:00.888488+00:00",
   "total": 30,
   "sources_checked": 2,
   "articles": [
+    {
+      "id": "3b222f72ff9bb633",
+      "title": "Arsenal and Manchester City draw 2-2 in thrilling Premier League clash",
+      "summary": "Arsenal and Manchester City played out a dramatic 2-2 draw in the Premier League, with both sides exchanging leads and goals until the final minutes.",
+      "related_clubs": [
+        {
+          "name": "Arsenal",
+          "slug": "arsenal"
+        },
+        {
+          "name": "Manchester City",
+          "slug": "manchester-city"
+        }
+      ],
+      "category": "Premier League",
+      "source": "Ajel",
+      "source_url": "https://english.ajel.sa/sports/mlulxeysd",
+      "published_at": "2026-11-29T19:07:44.647000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-wmNSHfRg.jpg",
+      "language": "en",
+      "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Source: Ajel",
+        "url": "https://english.ajel.sa/sports/mlulxeysd"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
+      "id": "7f5f4b100d313233",
+      "title": "Arsenal dan Manchester City Imbang 2-2 dalam Laga Seru Liga Inggris",
+      "summary": "Arsenal dan Manchester City bermain imbang 2-2 dalam laga penuh aksi di Liga Inggris, dengan kedua tim saling kejar gol hingga menit-menit akhir.",
+      "related_clubs": [
+        {
+          "name": "Arsenal",
+          "slug": "arsenal"
+        },
+        {
+          "name": "Manchester City",
+          "slug": "manchester-city"
+        }
+      ],
+      "category": "Premier League",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/75ldk4q8z",
+      "published_at": "2026-11-29T19:07:43.283000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-wmNSHfRg.jpg",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/75ldk4q8z"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
+      "id": "b2bff9ba1b3e48ef",
+      "title": "Barcelona Perkokoh Puncak La Liga Usai Kalahkan Deportivo La Coruña 5-1",
+      "summary": "Barcelona meraih kemenangan telak 5-1 atas Deportivo La Coruña pada pekan ke-14 La Liga, memperkuat posisi puncak klasemen dengan 39 poin.",
+      "related_clubs": [
+        {
+          "name": "Barcelona",
+          "slug": "barcelona"
+        }
+      ],
+      "category": "LaLiga",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/mm9oqo2ou",
+      "published_at": "2026-11-29T18:10:14.465000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-10/برشلونة-1FgsWX59.png",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/mm9oqo2ou"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
+      "id": "6a022a50caf680cd",
+      "title": "Barcelona extend La Liga lead with 5-1 win over Deportivo La Coruna",
+      "summary": "Barcelona thrashed Deportivo La Coruna 5-1 in La Liga’s 14th round, strengthening their lead at the top of the table with 39 points.",
+      "related_clubs": [
+        {
+          "name": "Barcelona",
+          "slug": "barcelona"
+        }
+      ],
+      "category": "LaLiga",
+      "source": "Ajel",
+      "source_url": "https://english.ajel.sa/sports/48p85dwuo",
+      "published_at": "2026-11-29T18:10:10.255000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-10/برشلونة-1FgsWX59.png",
+      "language": "en",
+      "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Source: Ajel",
+        "url": "https://english.ajel.sa/sports/48p85dwuo"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
     {
       "id": "6ef370066f6cb8fa",
       "title": "Hansi Flick Serahkan Bonus Juara Liga untuk 35 Pegawai Barcelona",
@@ -21,6 +137,8 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-09/فليك-QN7XHFSu.jpg",
       "language": "id",
       "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -46,6 +164,8 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-09/فليك-QN7XHFSu.jpg",
       "language": "en",
       "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Source: Ajel",
@@ -66,6 +186,8 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-_f5AeL3F.png",
       "language": "id",
       "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -95,6 +217,8 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-0MVu1qpH.png",
       "language": "en",
       "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Source: Ajel",
@@ -124,6 +248,8 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/HYPBZtrXYAA1AN0-crop-cg4fao4Y.jpg",
       "language": "id",
       "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -149,6 +275,8 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/رونالدو-2-iqumUWjN.jpg",
       "language": "id",
       "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -174,6 +302,8 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/غوارديولا-roVMaBUF.jpg",
       "language": "id",
       "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -203,6 +333,8 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/رونالدو-uEahrCxX.jpg",
       "language": "en",
       "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Source: Ajel",
@@ -223,6 +355,8 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-lJNCpscB.jpg",
       "language": "id",
       "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -243,6 +377,8 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-lJNCpscB.jpg",
       "language": "en",
       "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Source: Ajel",
@@ -272,6 +408,8 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/فريق-العلا-M03_8gBQ.png",
       "language": "id",
       "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -297,35 +435,12 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-GegocTJx.png",
       "language": "id",
       "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/faf6lg3f8"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
-    },
-    {
-      "id": "7336c50dc5462720",
-      "title": "Dua Gol Gordon Antar Barcelona Kalahkan Sabah di Liga Champions",
-      "summary": "Barcelona meraih kemenangan mudah 4-1 atas tuan rumah Sabah, juara Azerbaijan, di Liga Champions Eropa, dengan Anthony Gordon mencetak dua gol.",
-      "related_clubs": [
-        {
-          "name": "Barcelona",
-          "slug": "barcelona"
-        }
-      ],
-      "category": "LaLiga",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/bxa6xgrss",
-      "published_at": "2026-11-25T20:43:56.705000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-09/برشلونة-33-Ckyc2WoX.jpg",
-      "language": "id",
-      "status": "source_only",
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/bxa6xgrss"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy"
@@ -351,39 +466,12 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-10/باريس-سان-جيرمان-V3QcT2oh.png",
       "language": "id",
       "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/bg6qpcifd"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
-    },
-    {
-      "id": "36180282c89bf38b",
-      "title": "Fermin Lopez Diskors Dua Laga, Barcelona Akan Ajukan Banding",
-      "summary": "Komite Kompetisi Federasi Sepak Bola Spanyol menjatuhkan sanksi dua pertandingan kepada Fermin Lopez usai kartu merah saat Barcelona menang 3-2 atas Villarreal.",
-      "related_clubs": [
-        {
-          "name": "Barcelona",
-          "slug": "barcelona"
-        },
-        {
-          "name": "Villarreal",
-          "slug": "villarreal"
-        }
-      ],
-      "category": "LaLiga",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/q3zch8uvl",
-      "published_at": "2026-11-25T18:05:53.771000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/لوبيز-xIqilzN4.jpg",
-      "language": "id",
-      "status": "source_only",
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/q3zch8uvl"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy"
@@ -405,6 +493,8 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/WhatsAppImage2026-11-25at41933PM-crop-fOC3CLla.jpg",
       "language": "id",
       "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -430,6 +520,8 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-6KGULkep.png",
       "language": "id",
       "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -450,6 +542,8 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/1000019664-crop-gLuJt7Kn.jpg",
       "language": "id",
       "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -470,6 +564,8 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/1000019663-crop-mkbPlf9A.jpg",
       "language": "id",
       "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -495,6 +591,8 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-p45aeyfr.jpg",
       "language": "id",
       "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -515,6 +613,8 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-gWpwzqEb.jpg",
       "language": "en",
       "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Source: Ajel",
@@ -535,6 +635,8 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-rAtVyVj5.jpg",
       "language": "id",
       "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -555,6 +657,8 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-rAtVyVj5.jpg",
       "language": "en",
       "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Source: Ajel",
@@ -575,6 +679,8 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-08/دوري-الدرجة-الأولي-دوري-يلو-Nh_LeDiF.png",
       "language": "id",
       "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -595,6 +701,8 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/بريمن-JP5lMzY_.png",
       "language": "id",
       "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -624,6 +732,8 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-myD3_zbI.png",
       "language": "en",
       "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Source: Ajel",
@@ -649,60 +759,12 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/images1-crop-amvMrRoj.jpg",
       "language": "en",
       "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Source: Ajel",
         "url": "https://english.ajel.sa/sports/tl850xswi"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
-    },
-    {
-      "id": "c76ba8116b9a5b04",
-      "title": "Hull City stun Brighton with two stoppage-time goals in Premier League",
-      "summary": "Hull City claimed a shock 2-0 win over Brighton in Premier League round 11, with Oli McBurnie scoring both goals after Brighton's Costinha was sent off.",
-      "related_clubs": [
-        {
-          "name": "Brighton",
-          "slug": "brighton"
-        }
-      ],
-      "category": "Premier League",
-      "source": "Ajel",
-      "source_url": "https://english.ajel.sa/sports/5f848nkph",
-      "published_at": "2026-11-22T19:26:45.456000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/images-crop-3_HqPG9v.jpg",
-      "language": "en",
-      "status": "source_only",
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Source: Ajel",
-        "url": "https://english.ajel.sa/sports/5f848nkph"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
-    },
-    {
-      "id": "019576e15efb1c67",
-      "title": "Hull City kalahkan Brighton 2-0 lewat gol di masa injury time",
-      "summary": "Hull City meraih kemenangan mengejutkan 2-0 atas Brighton pada pekan ke-11 Liga Inggris, berkat dua gol Ollie McBurnie setelah Brighton kehilangan satu pemain.",
-      "related_clubs": [
-        {
-          "name": "Brighton",
-          "slug": "brighton"
-        }
-      ],
-      "category": "Premier League",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/fmuueltie",
-      "published_at": "2026-11-22T19:26:45.207000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/images-crop-3_HqPG9v.jpg",
-      "language": "id",
-      "status": "source_only",
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/fmuueltie"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy"
@@ -724,6 +786,8 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/باريس-سان-جيرمان-Fm-BDgba.png",
       "language": "en",
       "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Source: Ajel",
