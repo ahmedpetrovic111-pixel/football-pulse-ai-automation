@@ -35,6 +35,8 @@ jobs:
       - name: Fetch football news
         env:
           AJEL_WIRE_API_KEY: ${{ secrets.AJEL_WIRE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash-lite
         run: python news_fetcher.py
 
       - name: Save updated news
