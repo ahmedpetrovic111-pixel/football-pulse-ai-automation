@@ -681,6 +681,26 @@ def make_summary(article):
     selected = " ".join(sentences[:2]).strip()
     return selected[:700].rstrip()
 
+def has_substantial_source_material(article):
+    """
+    Menandai apakah API menyediakan bahan sumber yang cukup untuk
+    proses penyuntingan manusia/AI berikutnya. Teks sumber tidak
+    disalin ke news.json dan tidak dipublikasikan sebagai artikel.
+    """
+    if not isinstance(article, dict):
+        return False
+
+    candidates = (
+        article.get("content_text")
+        or article.get("content")
+        or article.get("body")
+        or article.get("article_body")
+        or article.get("full_text")
+        or ""
+    )
+    material = clean_text(candidates)
+    return len(material) >= 500
+
 
 # ==========================================
 # RELASI ARTIKEL DENGAN KLUB
@@ -852,6 +872,14 @@ def normalize_ajel_article(article, language="id"):
         "image_url": get_reusable_image(article),
         "language": language,
         "status": "source_only",
+        # Belum ada naskah editorial terverifikasi. Jangan tampilkan
+        # placeholder sebagai artikel profesional.
+        "editorial_status": (
+            "source_material_available_needs_review"
+            if has_substantial_source_material(article)
+            else "insufficient_source_material"
+        ),
+        "editorial_content": None,
         "attribution": attribution,
         "attribution_required": usage.get("attribution_required", True),
         "license_source": "Ajel Wire Usage and Attribution Policy"
@@ -1044,6 +1072,8 @@ def normalize_rss_article(item, language, feed_config):
         "image_url": "",
         "language": language,
         "status": "source_only",
+        "editorial_status": "insufficient_source_material",
+        "editorial_content": None,
         "attribution": {
             "brand": "Ajel",
             "text": feed_config["attribution_text"],
