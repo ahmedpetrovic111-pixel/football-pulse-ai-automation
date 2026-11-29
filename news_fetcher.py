@@ -801,7 +801,7 @@ def fetch_source_material(article):
         return ""
 
     scripts = re.findall(
-        r'<script[^>]*type=["\\']application/ld\\+json["\\'][^>]*>(.*?)</script>',
+        r"<script[^>]*type=['\\\"]application/ld\\+json['\\\"][^>]*>(.*?)</script>",
         page, flags=re.IGNORECASE | re.DOTALL
     )
     for script in scripts:
@@ -886,7 +886,7 @@ ATURAN WAJIB:
 - Jangan menambah skor, tanggal, kutipan, statistik, nama, alasan, kronologi,
   konteks, atau klaim yang tidak tertulis dalam bahan.
 - Jangan mengarang detail untuk memanjangkan artikel. Jika bahan tidak cukup,
-  kembalikan {"title":"","lead":"","paragraphs":[]} saja.
+  kembalikan {{"title":"","lead":"","paragraphs":[]}} saja.
 - Jangan menyalin kalimat panjang secara verbatim; parafrasekan secara substantif.
 - Jangan menyebut bahwa teks dibuat AI.
 - Buat judul berita ringkas, lead 1 paragraf, lalu 2 sampai 4 paragraf isi.
