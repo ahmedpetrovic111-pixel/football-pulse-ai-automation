@@ -1048,8 +1048,9 @@ def normalize_title(title):
 def multilingual_story_tokens(text):
     """Normalisasi kosakata umum ID/EN untuk mendeteksi artikel terjemahan."""
     translations = {
-        "timnas": "team", "tim": "team", "nasional": "national",
+        "timnas": "team", "tim": "team", "nasional": "national", "arab": "saudi",
         "belgia": "belgium", "jelang": "ahead", "menghadapi": "against",
+        "persiapan": "preparations", "persiapkan": "prepare",
         "lawan": "against", "latihan": "training", "berlatih": "training",
         "lanjutkan": "continues", "terus": "continues", "kembali": "returns",
         "menang": "win", "kalahkan": "beat", "mengalahkan": "beat",
@@ -1128,9 +1129,15 @@ def remove_similar_duplicates(articles, threshold=0.91,
                     and bilingual_title_similarity >= 0.45
                 )
 
-            if (title_similarity >= threshold
-                or content_overlap >= content_overlap_threshold
-                or cross_language_match):
+            # Untuk bahasa yang sama, kemiripan isi saja tidak cukup:
+            # judul harus hampir identik agar preview laga berbeda tidak terhapus.
+            same_language_duplicate = (
+                same_language and (
+                    title_similarity >= threshold
+                    or content_overlap >= 0.88
+                )
+            )
+            if same_language_duplicate or cross_language_match:
                 duplicate = True
                 log.info(
                     "Duplikat disaring (judul %.2f, konten %.2f, lintas bahasa=%s): %s",
