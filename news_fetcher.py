@@ -15,6 +15,7 @@ import logging
 import urllib.request
 import urllib.error
 import difflib
+from html.parser import HTMLParser
 import unicodedata
 import xml.etree.ElementTree as ET
 from email.utils import parsedate_to_datetime
@@ -55,6 +56,14 @@ AJEL_RSS_FEEDS = {
 # Secret GitHub: AJEL_WIRE_API_KEY
 # Jangan pernah menulis API key langsung di file atau URL.
 AJEL_API_KEY = os.environ.get("AJEL_WIRE_API_KEY", "").strip()
+
+# Gemini AI Studio: opsional, untuk membuat DRAFT editorial.
+# Draft selalu berstatus needs_review dan tidak dipublikasikan otomatis.
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
+GEMINI_MAX_DRAFTS_PER_RUN = 5
+GEMINI_TIMEOUT = 45
+
 
 
 # ==========================================
@@ -700,6 +709,295 @@ def has_substantial_source_material(article):
     )
     material = clean_text(candidates)
     return len(material) >= 500
+
+
+class ArticleTextParser(HTMLParser):
+    """Ambil teks dalam elemen article/main sebagai fallback ekstraksi HTML."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.depth = 0
+        self.parts = []
+        self.skip_depth = 0
+
+    def handle_starttag(self, tag, attrs):
+        tag = tag.lower()
+        if tag in {"script", "style", "nav", "footer", "header", "aside"}:
+            self.skip_depth += 1
+            return
+        if self.skip_depth:
+            return
+        if tag in {"article", "main"}:
+            self.depth += 1
+        if self.depth and tag in {"p", "h1", "h2", "h3", "li"}:
+            self.parts.append("\\n")
+
+    def handle_endtag(self, tag):
+        tag = tag.lower()
+        if tag in {"script", "style", "nav", "footer", "header", "aside"} and self.skip_depth:
+            self.skip_depth -= 1
+            return
+        if self.skip_depth:
+            return
+        if tag in {"article", "main"} and self.depth:
+            self.depth -= 1
+        if self.depth and tag in {"p", "h1", "h2", "h3", "li"}:
+            self.parts.append("\\n")
+
+    def handle_data(self, data):
+        if self.depth and not self.skip_depth and data.strip():
+            self.parts.append(data.strip())
+
+
+def _find_article_body(value):
+    """Cari articleBody dalam JSON-LD tanpa mempercayai struktur tunggal."""
+    if isinstance(value, dict):
+        body = value.get("articleBody")
+        if isinstance(body, str) and len(clean_text(body)) >= 500:
+            return clean_text(body)
+        for child in value.values():
+            found = _find_article_body(child)
+            if found:
+                return found
+    elif isinstance(value, list):
+        for child in value:
+            found = _find_article_body(child)
+            if found:
+                return found
+    return ""
+
+
+def fetch_source_material(article):
+    """
+    Ambil bahan dari field body API atau halaman penerbit.
+    Tidak menyimpan teks sumber mentah ke news.json.
+    """
+    if not isinstance(article, dict):
+        return ""
+
+    for key in ("content_text", "content", "body", "article_body", "full_text"):
+        value = clean_text(article.get(key) or "")
+        if len(value) >= 500:
+            return value[:16000]
+
+    source_url = article.get("source_url") or ""
+    if not source_url.startswith("https://"):
+        return ""
+
+    request = urllib.request.Request(
+        source_url,
+        headers={
+            "Accept": "text/html,application/xhtml+xml",
+            "User-Agent": USER_AGENT
+        },
+        method="GET"
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=15) as response:
+            raw = response.read(2_000_000)
+            charset = response.headers.get_content_charset() or "utf-8"
+        page = raw.decode(charset, errors="replace")
+    except Exception as error:
+        log.info("Tidak dapat mengambil isi sumber %s: %s", source_url, error)
+        return ""
+
+    scripts = re.findall(
+        r'<script[^>]*type=["\\']application/ld\\+json["\\'][^>]*>(.*?)</script>',
+        page, flags=re.IGNORECASE | re.DOTALL
+    )
+    for script in scripts:
+        try:
+            structured = json.loads(html.unescape(script))
+        except (ValueError, TypeError):
+            continue
+        body = _find_article_body(structured)
+        if body:
+            return body[:16000]
+
+    article_match = re.search(
+        r"<article\\b[^>]*>(.*?)</article>",
+        page, flags=re.IGNORECASE | re.DOTALL
+    )
+    if article_match:
+        fragment = re.sub(
+            r"<(script|style|nav|footer|header|aside)\\b[^>]*>.*?</\\1>",
+            " ", article_match.group(1), flags=re.IGNORECASE | re.DOTALL
+        )
+        fragment = re.sub(r"<[^>]+>", " ", fragment)
+        text_value = clean_text(fragment)
+        if len(text_value) >= 500:
+            return text_value[:16000]
+
+    parser = ArticleTextParser()
+    try:
+        parser.feed(page)
+    except Exception:
+        return ""
+    text_value = clean_text(" ".join(parser.parts))
+    return text_value[:16000] if len(text_value) >= 500 else ""
+
+
+def _parse_gemini_json(response_data):
+    candidates = response_data.get("candidates") or []
+    if not candidates:
+        return None
+    parts = (
+        candidates[0].get("content", {}).get("parts", [])
+        if isinstance(candidates[0], dict) else []
+    )
+    text_value = "".join(
+        part.get("text", "") for part in parts if isinstance(part, dict)
+    ).strip()
+    text_value = re.sub(r"^\\s*\\x60{3}(?:json)?\\s*|\\s*\\x60{3}\\s*$", "", text_value, flags=re.IGNORECASE)
+    try:
+        result = json.loads(text_value)
+    except (ValueError, TypeError):
+        return None
+    if not isinstance(result, dict):
+        return None
+    title = clean_text(result.get("title") or "")
+    lead = clean_text(result.get("lead") or "")
+    paragraphs = result.get("paragraphs")
+    if not title or not lead or not isinstance(paragraphs, list):
+        return None
+    paragraphs = [
+        clean_text(item) for item in paragraphs
+        if isinstance(item, str) and clean_text(item)
+    ][:5]
+    if len(paragraphs) < 2:
+        return None
+    if any(len(item) < 60 for item in [lead] + paragraphs):
+        return None
+    return {"title": title[:180], "lead": lead[:500], "paragraphs": [p[:900] for p in paragraphs]}
+
+
+def generate_editorial_draft(article, source_material, api_key=None, model=None):
+    """Buat naskah Indonesia dari bahan sumber; hasil selalu perlu review."""
+    api_key = (api_key or GEMINI_API_KEY).strip()
+    model = (model or GEMINI_MODEL).strip()
+    if not api_key or len(clean_text(source_material)) < 500:
+        return None
+
+    prompt = f\'''Anda adalah editor berita sepak bola profesional untuk 7.SPORT.
+Tulis ulang bahan sumber berikut menjadi artikel berita berbahasa Indonesia yang alami,
+akurat, informatif, dan tidak meniru susunan kalimat sumber.
+
+ATURAN WAJIB:
+- Gunakan HANYA fakta yang benar-benar ada dalam bahan sumber.
+- Jangan menambah skor, tanggal, kutipan, statistik, nama, alasan, kronologi,
+  konteks, atau klaim yang tidak tertulis dalam bahan.
+- Jangan mengarang detail untuk memanjangkan artikel. Jika bahan tidak cukup,
+  kembalikan {"title":"","lead":"","paragraphs":[]} saja.
+- Jangan menyalin kalimat panjang secara verbatim; parafrasekan secara substantif.
+- Jangan menyebut bahwa teks dibuat AI.
+- Buat judul berita ringkas, lead 1 paragraf, lalu 2 sampai 4 paragraf isi.
+- Setiap paragraf harus menyampaikan informasi berbeda dan didukung sumber.
+- Kembalikan JSON valid saja dengan format:
+  {{"title":"...","lead":"...","paragraphs":["...","..."]}}
+
+Judul sumber: {article.get("title", "")}
+Ringkasan sumber: {article.get("summary", "")}
+Kategori: {article.get("category", "")}
+Tanggal terbit sumber: {article.get("published_at", "")}
+URL sumber: {article.get("source_url", "")}
+
+BAHAN SUMBER:
+{clean_text(source_material)[:16000]}
+\'''
+
+    endpoint = (
+        "https://generativelanguage.googleapis.com/v1beta/models/"
+        + model + ":generateContent"
+    )
+    payload = {
+        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+        "generationConfig": {
+            "temperature": 0.35,
+            "maxOutputTokens": 1400,
+            "responseMimeType": "application/json"
+        }
+    }
+    request = urllib.request.Request(
+        endpoint,
+        data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+        headers={
+            "Content-Type": "application/json",
+            "x-goog-api-key": api_key
+        },
+        method="POST"
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=GEMINI_TIMEOUT) as response:
+            response_data = json.loads(response.read().decode("utf-8"))
+        return _parse_gemini_json(response_data)
+    except urllib.error.HTTPError as error:
+        detail = error.read().decode("utf-8", errors="replace")[:500]
+        log.warning("Gemini API HTTP %s: %s", error.code, detail)
+    except Exception as error:
+        log.warning("Gemini gagal menyusun draft untuk %s: %s", article.get("id"), error)
+    return None
+
+
+def preserve_existing_editorials(news, existing_path=None):
+    """
+    Pertahankan keputusan review pada berita yang ID-nya masih sama.
+    Status approved hanya dapat berasal dari perubahan manual di news.json.
+    """
+    path = existing_path or OUTPUT_FILE
+    try:
+        old = json.loads(Path(path).read_text(encoding="utf-8"))
+        old_articles = old.get("articles", [])
+    except (OSError, ValueError, TypeError):
+        return news
+
+    old_by_id = {
+        item.get("id"): item for item in old_articles
+        if isinstance(item, dict) and item.get("id")
+    }
+    for article in news:
+        previous = old_by_id.get(article.get("id"))
+        if not previous:
+            continue
+        status = previous.get("editorial_status")
+        content = previous.get("editorial_content")
+        if status == "approved" and isinstance(content, dict):
+            article["editorial_status"] = "approved"
+            article["editorial_content"] = content
+        elif status == "needs_review" and isinstance(content, dict):
+            article["editorial_status"] = "needs_review"
+            article["editorial_content"] = content
+    return news
+
+
+def prepare_editorial_drafts(news):
+    """Buat maksimal sejumlah draft per run; semua tetap menunggu review."""
+    if not GEMINI_API_KEY:
+        log.info("GEMINI_API_KEY belum disetel; tahap editorial AI dilewati.")
+        return news
+
+    generated = 0
+    for article in news:
+        if generated >= GEMINI_MAX_DRAFTS_PER_RUN:
+            break
+        if article.get("editorial_status") in {"approved", "needs_review"}:
+            continue
+        if not article.get("source_url"):
+            continue
+
+        material = fetch_source_material(article)
+        if len(material) < 500:
+            article["editorial_status"] = "insufficient_source_material"
+            continue
+
+        draft = generate_editorial_draft(article, material)
+        if draft:
+            article["editorial_content"] = draft
+            article["editorial_status"] = "needs_review"
+            generated += 1
+        else:
+            article["editorial_status"] = "generation_failed"
+
+    log.info("Draft editorial Gemini dibuat: %s (maksimal %s per run)", generated, GEMINI_MAX_DRAFTS_PER_RUN)
+    return news
 
 
 # ==========================================
@@ -1464,6 +1762,8 @@ def main():
     # Pemilihan berimbang memberi peluang liga/kompetisi lain tampil,
     # selama artikelnya memang tersedia dan lolos izin serta filter.
     news = select_balanced_news(news, MAX_NEWS)
+    news = preserve_existing_editorials(news)
+    news = prepare_editorial_drafts(news)
     write_news_json(news, feeds_checked)
 
 
