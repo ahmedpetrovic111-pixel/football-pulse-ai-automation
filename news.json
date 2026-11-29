@@ -1,9 +1,73 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-11-29T21:31:38.595541+00:00",
+  "updated_at": "2026-11-29T23:25:40.295073+00:00",
   "total": 30,
   "sources_checked": 2,
   "articles": [
+    {
+      "id": "bcfa6f02d0053364",
+      "title": "Villarreal edge Celta Vigo 2-1 in La Liga clash",
+      "summary": "Villarreal secured a hard-fought 2-1 victory over hosts Celta Vigo at Balaídos Stadium in the 14th round of the Spanish La Liga.",
+      "related_clubs": [
+        {
+          "name": "Villarreal",
+          "slug": "villarreal"
+        }
+      ],
+      "category": "LaLiga",
+      "source": "Ajel",
+      "source_url": "https://english.ajel.sa/sports/qqtnk1q46",
+      "published_at": "2026-11-29T21:59:53.546000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/فياريال-7MYT23VS.png",
+      "language": "en",
+      "status": "source_only",
+      "editorial_status": "needs_review",
+      "editorial_content": {
+        "title": "Villarreal Taklukkan Celta Vigo 2-1 di La Liga",
+        "lead": "Villarreal sukses memetik kemenangan tipis 2-1 saat bertamu ke markas Celta Vigo di Stadion Balaídos dalam rangkaian pekan ke-14 Liga Spanyol.",
+        "paragraphs": [
+          "Kemenangan kerja keras tim tamu dipastikan lewat dua gol yang diborong oleh Giorgi Mikautadze. Sang penyerang membuka keunggulan timnya melalui eksekusi penalti pada menit ke-3 sebelum kembali mencatatkan namanya di papan skor pada menit ke-54.",
+          "Sementara itu, tuan rumah Celta Vigo sempat menyamakan kedudukan melalui gol tunggal yang dicetak oleh Ferran Jutglà ketika pertandingan berjalan setengah jam atau pada menit ke-30.",
+          "Hasil positif ini membawa Villarreal mengoleksi kemenangan kelima mereka musim ini dan menduduki peringkat ke-10 dengan total 18 poin. Di sisi lain, kekalahan kelima bagi Celta Vigo membuat mereka tertahan di posisi ke-15 dengan perolehan 13 poin."
+        ]
+      },
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Source: Ajel",
+        "url": "https://english.ajel.sa/sports/qqtnk1q46"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
+      "id": "3b6a0fa45926b913",
+      "title": "Damak dan Al-Jeel Bermain Imbang 2-2 di Liga Divisi Satu",
+      "summary": "Pertandingan antara Damak dan tamunya Al-Jeel berakhir imbang 2-2 pada pekan ke-13 Liga Divisi Satu Arab Saudi di Stadion Damak, Khamis Mushait.",
+      "related_clubs": [],
+      "category": "Saudi First Division",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/gak4084dm",
+      "published_at": "2026-11-29T21:34:44.523000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-4WMW6Eyp.png",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "needs_review",
+      "editorial_content": {
+        "title": "Damak dan Al-Jeel Berbagi Poin Usai Imbang 2-2 di Liga Divisi Satu",
+        "lead": "Pertandingan pekan ke-13 Liga Divisi Satu Arab Saudi antara tuan rumah Damak dan Al-Jeel di Stadion Damak, Khamis Mushait, harus berakhir dengan skor sama kuat 2-2.",
+        "paragraphs": [
+          "Dalam laga tersebut, Al-Jeel sempat memimpin lewat dua gol yang dicetak oleh Ablaye Mbaye pada menit ke-32 dan penalti di menit ke-82. Sementara itu, kubu Damak mampu membalas melalui gol Morlaye Sylla pada menit ke-47 serta Farij Al-Jizani saat memasuki masa tambahan waktu pada menit ke-90+2.",
+          "Tambahan satu angka dari pertandingan ini menempatkan Damak di posisi keempat klasemen sementara dengan total raihan 23 poin. Di sisi lain, Al-Jeel kini mengantongi 9 poin yang membuat mereka tertahan di peringkat ke-16."
+        ]
+      },
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/gak4084dm"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
     {
       "id": "ec0bb3d3e6a2c29c",
       "title": "Marwan Al-Yami: Siap Hadapi Belgia, Target Lolos ke Babak Berikutnya",
@@ -197,8 +261,16 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-09/فليك-QN7XHFSu.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "needs_review",
+      "editorial_content": {
+        "title": "Hansi Flick Hibahkan Bonus Juara La Liga untuk Puluhan Pegawai Barcelona",
+        "lead": "Pelatih Barcelona, Hansi Flick, memutuskan untuk memberikan bonus finansial dari keberhasilan menjuarai La Liga kepada puluhan pegawai klub.",
+        "paragraphs": [
+          "Berdasarkan laporan media Spanyol melalui program Radio Catalunya, juru taktik asal Jerman tersebut menyerahkan bonusnya kepada 35 pegawai yang sehari-hari bekerja di lingkungan tim utama. Tindakan ini dilakukan sebagai wujud apresiasi atas kerja keras serta kontribusi mereka terhadap prestasi klub.",
+          "Para penerima bonus tersebut berasal dari beragam bidang operasional harian, mulai dari koki hingga staf media dan komunikasi, di luar jajaran pemain dan jajaran pelatih inti.",
+          "Flick turut memantau langsung proses penyaluran dana tersebut dengan berkoordinasi bersama manajemen keuangan klub. Ia memastikan bahwa seluruh proses transfer telah tuntas sebelum menganggap urusan pembagian bonus itu selesai."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -224,8 +296,16 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-09/فليك-QN7XHFSu.jpg",
       "language": "en",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "needs_review",
+      "editorial_content": {
+        "title": "Hansi Flick Donasikan Bonus La Liga kepada 35 Staf Barcelona",
+        "lead": "Pelatih Barcelona, Hansi Flick, memutuskan untuk menyerahkan bonus juara La Liga miliknya kepada para staf klub sebagai bentuk apresiasi.",
+        "paragraphs": [
+          "Berdasarkan laporan dari program “Barcelona Reservat” di Catalonia Radio, juru taktik asal Jerman tersebut mengalokasikan bonus finansialnya untuk dibagikan kepada 35 pegawai yang bertugas di sekitar tim utama.",
+          "Inisiatif mulia ini mencakup para pekerja dari berbagai lini operasional harian, termasuk juru masak serta staf komunikasi dan media, di luar jajaran pemain dan pelatih utama.",
+          "Flick turut mengawasi langsung proses penyaluran dana tersebut melalui koordinasi dengan bagian keuangan klub guna memastikan seluruh transfer gaji kepada para staf telah rampung."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Source: Ajel",
@@ -246,43 +326,20 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-_f5AeL3F.png",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "needs_review",
+      "editorial_content": {
+        "title": "Timnas U-17 Arab Saudi Mantapkan Persiapan Hadapi Belgia di Piala Dunia",
+        "lead": "Tim nasional U-17 Arab Saudi secara intensif menggelar sesi latihan guna menyongsong pertandingan penting melawan Belgia dalam babak 32 besar Piala Dunia 2026 yang berlangsung di Qatar.",
+        "paragraphs": [
+          "Skuad muda asuhan pelatih kepala Ahmed Al-Hanifoush bersama jajaran staf pelatih telah melahap program latihan yang mencakup porsi fisik serta penerapan simulasi taktik di lapangan.",
+          "Rangkaian persiapan tersebut ditutup dengan latihan pamungkas yang dijadwalkan pada Minggu malam, sehari sebelum pertandingan penentuan kontra Belgia digelar pada hari Senin.",
+          "Sebelum melangkah ke fase 32 besar ini, timnas U-17 Arab Saudi mengamankan tiket kelolosan setelah menyelesaikan fase grup di posisi runner-up Grup D di bawah persaingan bersama Prancis, Uruguay, dan Haiti."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/ue24qf9w1"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
-    },
-    {
-      "id": "dc43a921d4fdb13b",
-      "title": "Atletico Madrid defeat Elche to move second in La Liga",
-      "summary": "Atletico Madrid beat Elche 3-2 to temporarily climb to second place in the Spanish La Liga standings.",
-      "related_clubs": [
-        {
-          "name": "Atletico Madrid",
-          "slug": "atletico-madrid"
-        },
-        {
-          "name": "Elche",
-          "slug": "elche"
-        }
-      ],
-      "category": "LaLiga",
-      "source": "Ajel",
-      "source_url": "https://english.ajel.sa/sports/z02qcwrgn",
-      "published_at": "2026-11-28T21:41:01.507000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-0MVu1qpH.png",
-      "language": "en",
-      "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Source: Ajel",
-        "url": "https://english.ajel.sa/sports/z02qcwrgn"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy"
@@ -701,28 +758,6 @@
         "brand": "صحيفة عاجل",
         "text": "Source: Ajel",
         "url": "https://english.ajel.sa/sports/6gvmr93jf"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
-    },
-    {
-      "id": "d4763098009a8f36",
-      "title": "Hari Ini, Pekan ke-12 Liga Divisi Satu Profesional Dimulai",
-      "summary": "Pekan ke-12 Liga Divisi Satu Profesional sepak bola Arab Saudi dimulai hari ini, dengan laga penting bagi tim-tim papan atas dan persaingan menuju zona play-off.",
-      "related_clubs": [],
-      "category": "Saudi First Division",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/pjywr95aj",
-      "published_at": "2026-11-23T10:34:35.820000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-08/دوري-الدرجة-الأولي-دوري-يلو-Nh_LeDiF.png",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/pjywr95aj"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy"
