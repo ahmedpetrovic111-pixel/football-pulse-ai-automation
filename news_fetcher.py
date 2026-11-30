@@ -547,6 +547,109 @@ def get_reusable_image(article):
 
     return ""
 
+def _plain_metadata(value):
+    value = html.unescape(re.sub(r"<[^>]+>", " ", str(value or "")))
+    return re.sub(r"\s+", " ", value).strip()
+
+
+def find_commons_image(article):
+    """
+    Cari foto alternatif di Wikimedia Commons hanya jika lisensinya
+    mengizinkan penggunaan ulang komersial. Lisensi NC/ND ditolak.
+    """
+    clubs = article.get("related_clubs") or []
+    club_names = [
+        str(item.get("name", "")).strip()
+        for item in clubs if isinstance(item, dict) and item.get("name")
+    ]
+    source_title = str(article.get("source_title") or article.get("title") or "").strip()
+    queries = []
+    if club_names:
+        queries.append(f'"{club_names[0]}" football stadium')
+    if source_title:
+        queries.append(source_title[:100])
+    queries.append("association football stadium")
+
+    accepted_prefixes = ("cc by", "cc0", "public domain", "pdm")
+    api = "https://commons.wikimedia.org/w/api.php"
+
+    for query in queries[:3]:
+        params = {
+            "action": "query", "format": "json", "generator": "search",
+            "gsrsearch": f"filetype:bitmap {query}", "gsrnamespace": 6,
+            "gsrlimit": 8, "prop": "imageinfo",
+            "iiprop": "url|extmetadata", "iiurlwidth": 960
+        }
+        request = urllib.request.Request(
+            api + "?" + urlencode(params),
+            headers={"User-Agent": USER_AGENT + " (image license verification)"}
+        )
+        try:
+            with urllib.request.urlopen(request, timeout=15) as response:
+                payload = json.loads(response.read().decode("utf-8"))
+        except Exception as error:
+            log.warning("Pencarian Wikimedia Commons gagal untuk '%s': %s", query, error)
+            continue
+
+        pages = (payload.get("query") or {}).get("pages") or {}
+        for page in pages.values():
+            info_list = page.get("imageinfo") or []
+            if not info_list:
+                continue
+            info = info_list[0]
+            metadata = info.get("extmetadata") or {}
+            license_name = _plain_metadata(
+                (metadata.get("LicenseShortName") or {}).get("value")
+            )
+            license_lower = license_name.lower()
+            if not any(license_lower.startswith(prefix) for prefix in accepted_prefixes):
+                continue
+            if "noncommercial" in license_lower or "no derivatives" in license_lower:
+                continue
+
+            image_url = info.get("thumburl") or info.get("url") or ""
+            page_url = info.get("descriptionurl") or (
+                "https://commons.wikimedia.org/wiki/" + page.get("title", "").replace(" ", "_")
+            )
+            if not image_url.startswith("https://") or not page_url.startswith("https://"):
+                continue
+
+            artist = _plain_metadata((metadata.get("Artist") or {}).get("value"))
+            credit = _plain_metadata((metadata.get("Credit") or {}).get("value"))
+            author = artist or credit or "Kontributor Wikimedia Commons"
+            license_url = _plain_metadata((metadata.get("LicenseUrl") or {}).get("value"))
+            return {
+                "image_url": image_url,
+                "image_credit": f"Foto: {author} · {license_name} · Wikimedia Commons",
+                "image_license": license_name,
+                "image_license_url": license_url,
+                "image_page_url": page_url,
+                "image_source": "Wikimedia Commons"
+            }
+
+    return None
+
+
+def add_fallback_images(articles):
+    """Lengkapi foto artikel Ajel tanpa gambar dengan foto Commons berlisensi."""
+    added = 0
+    for article in articles:
+        if article.get("image_url"):
+            continue
+        if article.get("source_language", article.get("language", "id")) == "id":
+            continue
+        if article.get("editorial_status") not in ("approved", "published"):
+            continue
+        image = find_commons_image(article)
+        if not image:
+            log.info("Tidak ditemukan foto Commons berlisensi yang cocok: %s", article.get("title"))
+            continue
+        article.update(image)
+        added += 1
+        log.info("Foto Commons berlisensi ditambahkan: %s (%s)", article.get("title"), image["image_license"])
+    log.info("Foto alternatif Commons ditambahkan: %s", added)
+    return articles
+
 
 # ==========================================
 # FILTER DAN KLASIFIKASI BERITA
@@ -1200,6 +1303,7 @@ def normalize_ajel_article(article, language="id"):
     return {
         "id": make_article_id(article_id, source_url),
         "title": title,
+        "source_title": title,
         "summary": summary,
         "related_clubs": extract_related_clubs(title, summary),
         "category": category,
@@ -1396,6 +1500,7 @@ def normalize_rss_article(item, language, feed_config):
     return {
         "id": make_article_id(guid or source_url, source_url),
         "title": title,
+        "source_title": title,
         "summary": summary,
         "related_clubs": extract_related_clubs(title, summary),
         "category": category,
@@ -1811,6 +1916,7 @@ def main():
     news = select_balanced_news(news, MAX_NEWS)
     news = preserve_existing_editorials(news)
     news = prepare_editorial_drafts(news)
+    news = add_fallback_images(news)
     write_news_json(news, feeds_checked)
 
 
