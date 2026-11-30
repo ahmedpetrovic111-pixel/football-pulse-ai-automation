@@ -230,5 +230,30 @@ class FootballPulseClassificationTests(unittest.TestCase):
         self.assertEqual(current[0]["editorial_status"], "published")
         self.assertEqual(current[1]["editorial_status"], "approved")
 
+    def test_publication_filter_keeps_only_indonesian_articles(self):
+        articles = [{"id": "id-1", "language": "id"}, {"id": "en-1", "language": "en"}, {"id": "missing-language"}]
+        visible = news_fetcher.filter_indonesian_articles(articles)
+        self.assertEqual([item["id"] for item in visible], ["id-1"])
+
+    def test_published_editorial_replaces_public_title_and_summary(self):
+        article = {"id": "story-1", "title": "English source headline", "summary": "English source summary"}
+        editorial = {"title": "Judul Indonesia", "lead": "Teras berita dalam Bahasa Indonesia", "paragraphs": ["Paragraf pertama.", "Paragraf kedua."]}
+        previous = {"articles": [{"id": "story-1", "editorial_status": "published", "editorial_content": editorial}]}
+        with tempfile.TemporaryDirectory() as temp_dir:
+            path = os.path.join(temp_dir, "news.json")
+            with open(path, "w", encoding="utf-8") as handle:
+                json.dump(previous, handle)
+            news_fetcher.preserve_existing_editorials([article], path)
+        self.assertEqual(article["title"], "Judul Indonesia")
+        self.assertEqual(article["summary"], "Teras berita dalam Bahasa Indonesia")
+        self.assertEqual(article["source_title"], "English source headline")
+
+    def test_new_published_draft_sets_indonesian_card_title(self):
+        article = {"id": "story-2", "title": "English title", "summary": "English summary", "source_url": "https://example.com/story"}
+        draft = {"title": "Judul Indonesia", "lead": "Teras Indonesia yang cukup panjang", "paragraphs": ["P" * 100, "Q" * 100]}
+        with patch.object(news_fetcher, "GEMINI_API_KEY", "test-key"), patch.object(news_fetcher, "fetch_source_material", return_value="S" * 600), patch.object(news_fetcher, "generate_editorial_draft", return_value=draft):
+            news_fetcher.prepare_editorial_drafts([article])
+        self.assertEqual(article["title"], "Judul Indonesia")
+        self.assertEqual(article["summary"], "Teras Indonesia yang cukup panjang")
 if __name__ == "__main__":
     unittest.main()
