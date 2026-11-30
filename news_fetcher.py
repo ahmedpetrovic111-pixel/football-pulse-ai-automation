@@ -58,7 +58,7 @@ AJEL_RSS_FEEDS = {
 AJEL_API_KEY = os.environ.get("AJEL_WIRE_API_KEY", "").strip()
 
 # Gemini AI Studio: opsional, untuk membuat DRAFT editorial.
-# Draft selalu berstatus needs_review dan tidak dipublikasikan otomatis.
+# Naskah yang lolos validasi diterbitkan otomatis; materi tidak memadai tetap ditahan.
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite").strip()
 GEMINI_MAX_DRAFTS_PER_RUN = 5
@@ -940,7 +940,7 @@ BAHAN SUMBER:
 def preserve_existing_editorials(news, existing_path=None):
     """
     Pertahankan keputusan review pada berita yang ID-nya masih sama.
-    Status approved hanya dapat berasal dari perubahan manual di news.json.
+    Naskah needs_review lama yang lolos validasi dimigrasikan menjadi published; status approved tetap dihormati.
     """
     path = existing_path or OUTPUT_FILE
     try:
@@ -962,14 +962,14 @@ def preserve_existing_editorials(news, existing_path=None):
         if status == "approved" and isinstance(content, dict):
             article["editorial_status"] = "approved"
             article["editorial_content"] = content
-        elif status == "needs_review" and isinstance(content, dict):
-            article["editorial_status"] = "needs_review"
+        elif status in {"needs_review", "published"} and isinstance(content, dict):
+            article["editorial_status"] = "published"
             article["editorial_content"] = content
     return news
 
 
 def prepare_editorial_drafts(news):
-    """Buat maksimal sejumlah draft per run; semua tetap menunggu review."""
+    """Terbitkan otomatis naskah yang lolos seluruh validasi editorial."""
     if not GEMINI_API_KEY:
         log.info("GEMINI_API_KEY belum disetel; tahap editorial AI dilewati.")
         return news
@@ -978,7 +978,7 @@ def prepare_editorial_drafts(news):
     for article in news:
         if generated >= GEMINI_MAX_DRAFTS_PER_RUN:
             break
-        if article.get("editorial_status") in {"approved", "needs_review"}:
+        if article.get("editorial_status") in {"approved", "published"}:
             continue
         if not article.get("source_url"):
             continue
@@ -991,12 +991,12 @@ def prepare_editorial_drafts(news):
         draft = generate_editorial_draft(article, material)
         if draft:
             article["editorial_content"] = draft
-            article["editorial_status"] = "needs_review"
+            article["editorial_status"] = "published"
             generated += 1
         else:
             article["editorial_status"] = "generation_failed"
 
-    log.info("Draft editorial Gemini dibuat: %s (maksimal %s per run)", generated, GEMINI_MAX_DRAFTS_PER_RUN)
+    log.info("Artikel editorial lolos validasi dan diterbitkan: %s (maksimal %s per run)", generated, GEMINI_MAX_DRAFTS_PER_RUN)
     return news
 
 
