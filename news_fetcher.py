@@ -329,10 +329,9 @@ FOOTBALL_CONTEXT_KEYWORDS = [
     "كرة القدم", "كرة القدم الأوروبية", "الدوري الإنجليزي",
     "الدوري الإسباني", "الدوري الإيطالي", "الدوري الألماني",
     "الدوري الفرنسي", "دوري أبطال أوروبا", "الدوري الأوروبي",
-    "مباراة", "مباريات", "هدف", "أهداف", "لاعب", "مدرب",
-    "انتقالات", "نادي", "فريق",
-    # Nama klub/pemain dan kompetisi membantu RSS Inggris yang
-    # judulnya tidak selalu menyebut kata football atau soccer.
+    "لاعب", "مدرب", "انتقالات",
+    # Nama klub/pemain dan kompetisi membantu RSS Inggris dan Arab
+    # tanpa memakai kata Arab umum yang bisa memicu berita non-sepak bola.
     "arsenal", "manchester city", "manchester united", "liverpool",
     "chelsea", "tottenham", "nottingham forest", "newcastle united",
     "real madrid", "barcelona", "atletico madrid", "juventus", "como",
@@ -341,7 +340,13 @@ FOOTBALL_CONTEXT_KEYWORDS = [
     "feyenoord", "ajax", "deportivo", "cristiano ronaldo",
     "jamal musiala", "premier league", "laliga", "la liga", "serie a",
     "bundesliga", "ligue 1", "champions league", "europa league",
-    "conference league", "u-17 world cup", "fifa world cup"
+    "conference league", "u-17 world cup", "fifa world cup",
+    "كريستيانو رونالدو", "جمال موسيالا", "بايرن", "برشلونة",
+    "ريال مدريد", "ليفربول", "مانشستر سيتي", "مانشستر يونايتد",
+    "أرسنال", "تشيلسي", "يوفنتوس", "ميلان", "باريس سان جيرمان",
+    "أياكس", "فينورد", "الدوري الإنجليزي الممتاز",
+    "الدوري الإسباني", "الدوري الإيطالي", "الدوري الألماني",
+    "دوري أبطال أوروبا", "الدوري الأوروبي"
 ]
 
 
