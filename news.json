@@ -1,9 +1,33 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-11-30T18:40:07.967344+00:00",
+  "updated_at": "2026-11-30T18:50:44.754378+00:00",
   "total": 30,
   "sources_checked": 4,
   "articles": [
+    {
+      "id": "200b042c1510c9fb",
+      "title": "رغم السداسية من الشباب والثلاثية من الخلود.. لماذا يتمسك الأهلي ببوسيتش مدربًا للفريق؟",
+      "source_title": "رغم السداسية من الشباب والثلاثية من الخلود.. لماذا يتمسك الأهلي ببوسيتش مدربًا للفريق؟",
+      "summary": "لم تضع الخسائر الثقيلة التي تعرض لها الأهلي أمام الخلود والشباب، إلى جانب تعثره أمام ماميلودي صن داونز، مستقبل المدرب مارينو بوسيتش خارج حسابات الإدارة حتى الآن، في موقف أثار تساؤلات بشأن أسباب…",
+      "related_clubs": [],
+      "category": "Berita Sepak Bola",
+      "source": "Ajel Sport (Arabic)",
+      "source_url": "https://ajel.sa/sports/1aphdf5se",
+      "published_at": "2026-11-30T18:39:17+00:00",
+      "image_url": "",
+      "language": "ar",
+      "source_language": "ar",
+      "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
+      "attribution": {
+        "brand": "Ajel",
+        "text": "المصدر: صحيفة عاجل",
+        "url": "https://ajel.sa/sports/1aphdf5se"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Official Syndication and Attribution Policy"
+    },
     {
       "id": "5479710e661ae9f4",
       "title": "Peluang Cristiano Ronaldo Main Bareng Sang Putra di Al Nassr Makin Terbuka",
@@ -43,49 +67,6 @@
       "source_language": "id"
     },
     {
-      "id": "c4560dab7a6da1b2",
-      "title": "Peluang Cristiano Ronaldo Main Bareng Anaknya di Al-Nassr Semakin Dekat",
-      "source_title": "Cristiano Ronaldo edges closer to dream of playing alongside son at Al-Nassr",
-      "summary": "Peluang Cristiano Ronaldo untuk mewujudkan impian tampil bersama putranya di lapangan hijau kini semakin mendekati kenyataan setelah sang anak mulai berlatih bersama tim utama Al-Nassr.",
-      "related_clubs": [
-        {
-          "name": "Al Nassr",
-          "slug": "al-nassr"
-        }
-      ],
-      "category": "Berita Sepak Bola",
-      "source": "Ajel English",
-      "source_url": "https://english.ajel.sa/sports/czpihg8nq",
-      "published_at": "2026-11-30T17:31:08+00:00",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/AFC_Elite_League_Western%2C_Azadi_Stadium%2C_Persepolis_0-0_Al_Nassr%2C_17_February_2025_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "language": "id",
-      "source_language": "en",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Peluang Cristiano Ronaldo Main Bareng Anaknya di Al-Nassr Semakin Dekat",
-        "lead": "Peluang Cristiano Ronaldo untuk mewujudkan impian tampil bersama putranya di lapangan hijau kini semakin mendekati kenyataan setelah sang anak mulai berlatih bersama tim utama Al-Nassr.",
-        "paragraphs": [
-          "Cristiano Ronaldo Jr., yang kini berusia 16 tahun, mendapat kesempatan berlatih bersama skuad utama Al-Nassr untuk pertama kalinya. Sesi latihan tersebut dipimpin oleh pelatih kepala asal Australia, Ange Postecoglou, di markas klub yang terletak di Riyadh.",
-          "Sebelumnya, keinginan untuk bermain bersama sang anak di level profesional pernah diungkapkan oleh sang penyerang Portugal dalam acara televisi Prancis \"Téléfoot\" pada Februari 2025. Kapten Al-Nassr yang kini berusia 41 tahun tersebut menyadari bahwa tantangan terbesar untuk mewujudkan rencana ini adalah faktor waktu dan durasi kariernya.",
-          "Kendati sudah mengikuti sesi latihan bersama tim senior, media Spanyol AS melaporkan bahwa sang penyerang muda belum meneken kontrak profesional. Hal tersebut membuat Ronaldo Jr. belum langsung memenuhi syarat untuk tampil dalam pertandingan resmi kompetisi bersama sang ayah.",
-          "Perjalanan karier Ronaldo Jr. mencakup masa-masa di akademi Juventus dan Manchester United sebelum bergabung dengan akademi Al-Nassr pada tahun 2023 hingga mencapai tim U-17. Selain itu, ia juga baru saja mencatatkan debut bersama tim nasional U-17 Portugal dalam kualifikasi Kejuaraan Eropa U-17."
-        ]
-      },
-      "attribution": {
-        "brand": "Ajel",
-        "text": "Source: Ajel",
-        "url": "https://english.ajel.sa/sports/czpihg8nq"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Official Syndication and Attribution Policy",
-      "image_credit": "Foto: Meghdad Madadi · CC BY 4.0 · Wikimedia Commons",
-      "image_license": "CC BY 4.0",
-      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:AFC_Elite_League_Western,_Azadi_Stadium,_Persepolis_0-0_Al_Nassr,_17_February_2025_09.jpg",
-      "image_source": "Wikimedia Commons"
-    },
-    {
       "id": "cfac10344d2d1afe",
       "title": "Timnas U-17 Arab Saudi Tersingkir Usai Takluk dari Belgia",
       "source_title": "Saudi Arabia exit U-17 World Cup after 2-0 defeat to Belgium",
@@ -95,7 +76,7 @@
       "source": "Ajel English",
       "source_url": "https://english.ajel.sa/sports/a63ayqz5z",
       "published_at": "2026-11-30T16:19:35+00:00",
-      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Dugouts_by_Wroxton_football_pitch_-_geograph.org.uk_-_3467766.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "image_url": "",
       "language": "id",
       "source_language": "en",
       "status": "source_only",
@@ -115,12 +96,7 @@
         "url": "https://english.ajel.sa/sports/a63ayqz5z"
       },
       "attribution_required": true,
-      "license_source": "Ajel Official Syndication and Attribution Policy",
-      "image_credit": "Foto: Richard Green · CC BY-SA 2.0 · Wikimedia Commons",
-      "image_license": "CC BY-SA 2.0",
-      "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Dugouts_by_Wroxton_football_pitch_-_geograph.org.uk_-_3467766.jpg",
-      "image_source": "Wikimedia Commons"
+      "license_source": "Ajel Official Syndication and Attribution Policy"
     },
     {
       "id": "5e8e1391f5219bd8",
