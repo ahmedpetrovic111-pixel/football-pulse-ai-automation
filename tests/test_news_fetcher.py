@@ -22,6 +22,29 @@ class FootballPulseClassificationTests(unittest.TestCase):
         )
 
 
+    def test_fetch_source_material_extracts_article_element(self):
+        from unittest.mock import MagicMock
+
+        response = MagicMock()
+        response.status = 200
+        response.headers.get.return_value = "text/html; charset=utf-8"
+        response.headers.get_content_charset.return_value = "utf-8"
+        response.read.return_value = (
+            b"<html><body><article><h1>Judul Ajel</h1>"
+            b"<p>Isi berita sepak bola yang cukup panjang untuk diuji.</p>"
+            b"<p>Paragraf kedua menjelaskan hasil pertandingan secara faktual.</p>"
+            b"</article></body></html>"
+        )
+        response.__enter__.return_value = response
+
+        article = {"source_url": "https://indonesian.ajel.sa/olahraga/test"}
+        with patch("news_fetcher.urllib.request.urlopen", return_value=response):
+            material = news_fetcher.fetch_source_material(article)
+
+        self.assertIn("Judul Ajel", material)
+        self.assertIn("Paragraf kedua", material)
+        self.assertGreaterEqual(len(material), 10)
+
     def test_gemini_response_parser_accepts_structured_draft(self):
         payload = {
             "candidates": [{
