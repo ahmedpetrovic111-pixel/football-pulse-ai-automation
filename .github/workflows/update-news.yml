@@ -1,5 +1,8 @@
-
 name: Football Pulse AI News Update
+
+concurrency:
+  group: football-pulse-ai-news-update
+  cancel-in-progress: false
 
 on:
   schedule:
