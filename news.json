@@ -1,9 +1,224 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-11-30T04:46:44.181012+00:00",
+  "updated_at": "2026-11-30T17:06:00.423563+00:00",
   "total": 30,
   "sources_checked": 2,
   "articles": [
+    {
+      "id": "5e8e1391f5219bd8",
+      "title": "Timnas U-17 Arab Saudi tersingkir dari Piala Dunia usai kalah dari Belgia",
+      "summary": "Langkah tim nasional U-17 Arab Saudi di Piala Dunia 2026 di Qatar terhenti setelah kalah 0-2 dari Belgia pada babak 32 besar, Senin (15/3).",
+      "related_clubs": [],
+      "category": "Tim Nasional",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/j9zzf0otu",
+      "published_at": "2026-11-30T16:19:16.315000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/مباراة-بلجيكا-والسعودية-في-مونديال-تحت-17-عاما-K9PSkkYg.webp",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "needs_review",
+      "editorial_content": {
+        "title": "Timnas U-17 Arab Saudi Tersingkir dari Piala Dunia Usai Takluk 0-2 dari Belgia",
+        "lead": "Perjalanan tim nasional U-17 Arab Saudi pada ajang Piala Dunia 2026 di Qatar resmi terhenti di babak 32 besar setelah takluk dari Belgia dengan skor dua gol tanpa balas.",
+        "paragraphs": [
+          "Pertandingan yang mempertemukan Arab Saudi dan Belgia tersebut dilangsungkan di Stadion Aspire Academy 5 pada hari Senin. Akibat kekalahan ini, skuad Belgia berhak melangkah ke fase 16 besar untuk menghadapi Italia.",
+          "Sebelum menembus babak gugur, Arab Saudi sempat mengamankan tiket sebagai runner-up grup lewat perolehan enam poin berkat kemenangan atas Prancis serta Haiti, meskipun sempat takluk di tangan Uruguay. Di sisi lain, Belgia juga mengoleksi jumlah poin serupa usai menundukkan Vietnam dan Selandia Baru, serta kalah dari Mali.",
+          "Gol pembuka Belgia dicetak oleh Ylli Driessen pada menit ke-34 yang memanfaatkan blunder di lini pertahanan lawan. Memasuki paruh kedua, keunggulan tersebut berhasil digandakan oleh Xander Dierckx pada menit ke-57 melalui skema serangan balik cepat, sementara Arab Saudi gagal membalas meski tampil lebih dominan hingga peluit panjang berbunyi."
+        ]
+      },
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/j9zzf0otu"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
+      "id": "701357186f691738",
+      "title": "Lamine Yamal Cetak Dua Rekor Bersejarah Bersama Barcelona, Samai Catatan Mbappé di La Liga",
+      "summary": "Lamine Yamal kembali menorehkan sejarah bersama Barcelona usai mencetak dua rekor baru dalam kemenangan 5-1 atas Deportivo La Coruña di La Liga.",
+      "related_clubs": [
+        {
+          "name": "Barcelona",
+          "slug": "barcelona"
+        }
+      ],
+      "category": "LaLiga",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/2hwsbc1lz",
+      "published_at": "2026-11-30T10:02:59.500000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-10/لامين-يامال-3LvJcqVF.jpg",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "needs_review",
+      "editorial_content": {
+        "title": "Lamine Yamal Ukir Dua Rekor Bersejarah Usai Barcelona Bungkam Deportivo La Coruña",
+        "lead": "Pemain muda Barcelona, Lamine Yamal, kembali menorehkan tinta emas dalam kariernya setelah mengukir dua rekor baru ketika timnya meraih kemenangan meyakinkan 5-1 atas Deportivo La Coruña di kompetisi La Liga Spanyol.",
+        "paragraphs": [
+          "Berdasarkan pengumuman resmi dari klub, penyerang berusia 19 tahun itu resmi masuk ke dalam jajaran 50 pencetak gol terbanyak sepanjang masa Blaugrana. Yamal kini mengoleksi 63 gol dari total 169 penampilan resmi, jumlah yang membuatnya sejajar dengan Vicenç Piera di peringkat ke-50.",
+          "Torehan tersebut mengantarkannya melewati pencapaian sejumlah legenda besar Barcelona sebelumnya. Yamal tercatat melampaui catatan gol legenda asal Belanda Johan Cruyff yang mengoleksi 60 gol, serta gelandang legendaris Andrés Iniesta yang membukukan 57 gol.",
+          "Selain itu, pencapaian gemilang ini juga membuat Yamal menggenapkan koleksi golnya di panggung La Liga menjadi 41 buah. Jumlah itu sekaligus menyamai rekor penyerang asal Prancis, Kylian Mbappé, sebagai pencetak gol terbanyak di lima liga top Eropa sebelum menginjak usia 20 tahun.",
+          "Kedua rekor penting tersebut tercipta saat pertandingan baru berjalan dua menit. Umpan silang Yamal ke kotak penalti sempat dibiarkan lewat oleh Dani Olmo, yang sukses mengecoh penjaga gawang Deportivo La Coruña, Leo Román, dan berujung menjadi gol."
+        ]
+      },
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/2hwsbc1lz"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
+      "id": "7b94a24afeb93838",
+      "title": "Manchester City seeks referee explanation after controversial Arsenal draw",
+      "summary": "Manchester City will formally ask England’s referees’ body to explain key decisions made during their 2-2 Premier League draw with Arsenal.",
+      "related_clubs": [
+        {
+          "name": "Manchester City",
+          "slug": "manchester-city"
+        },
+        {
+          "name": "Arsenal",
+          "slug": "arsenal"
+        }
+      ],
+      "category": "Premier League",
+      "source": "Ajel",
+      "source_url": "https://english.ajel.sa/sports/l7gvxzmis",
+      "published_at": "2026-11-30T08:26:27.295000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-wmNSHfRg.jpg",
+      "language": "en",
+      "status": "source_only",
+      "editorial_status": "needs_review",
+      "editorial_content": {
+        "title": "Manchester City Minta Penjelasan PGMOL Usai Imbang Kontroversial Kontra Arsenal",
+        "lead": "Manchester City berencana mengirimkan surat resmi kepada badan wasit sepak bola Inggris untuk meminta klarifikasi terkait sejumlah keputusan pengadil lapangan dalam laga imbang melawan Arsenal.",
+        "paragraphs": [
+          "Duel lanjutan Premier League tersebut berakhir dengan skor imbang 2-2 diwarnai kontroversi pada masa tambahan waktu. Kemelut di depan gawang Arsenal menghasilkan momen ketika bola tandukan pemain Manchester City mengenai tangan pemain pengganti lawan, Viktor Gyökeres.",
+          "Setelah melalui peninjauan VAR, wasit memutuskan untuk melanjutkan pertandingan tanpa memberikan penalti karena menilai posisi lengan Gyökeres sudah berada dalam gestur yang natural.",
+          "Melalui pernyataan resmi, klub menyatakan kekecewaan mendalam atas kinerja perangkat pertandingan dan berencana meminta penjelasan menyeluruh mengenai proses pengambilan keputusan di lapangan serta penggunaan teknologi VAR."
+        ]
+      },
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Source: Ajel",
+        "url": "https://english.ajel.sa/sports/l7gvxzmis"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
+      "id": "26808646b7444168",
+      "title": "Putra Cristiano Ronaldo Ikut Latihan Tim Utama Al Nassr",
+      "summary": "Tim pelatih Al Nassr memanggil Ronaldo Junior, putra Cristiano Ronaldo, untuk mengikuti latihan perdana bersama tim utama pada Senin pagi.",
+      "related_clubs": [
+        {
+          "name": "Al Nassr",
+          "slug": "al-nassr"
+        }
+      ],
+      "category": "Berita Sepak Bola",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/767p5o8mm",
+      "published_at": "2026-11-30T07:50:15.136000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-_8YowLVx.jpg",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "needs_review",
+      "editorial_content": {
+        "title": "Ronaldo Junior Jalani Latihan Perdana Bersama Tim Utama Al Nassr",
+        "lead": "Putra Cristiano Ronaldo, Ronaldo Junior, mendapat panggilan dari jajaran pelatih untuk mengikuti sesi latihan pertama bersama skuad utama Al Nassr pada hari Senin pagi.",
+        "paragraphs": [
+          "Kegiatan latihan tersebut berlangsung di pusat pelatihan \"Dar Al Nassr\" yang terletak di Riyadh. Sesi ini diselenggarakan sehari setelah para pemain memperoleh jatah libur usai menaklukkan Al Hazm dengan skor 1-0 dalam lanjutan pekan ke-13 Liga Pro Saudi.",
+          "Ronaldo Junior, yang saat ini menginjak usia 16 tahun dan bermain sebagai penyerang untuk tim Al Nassr U-17, berlatih bersama sang ayah beserta para penggawa senior lainnya sebagai bagian dari program pemantauan bakat muda yang dilakukan oleh pelatih Ange Postecoglou.",
+          "Sebelum memutuskan untuk memanggil Ronaldo Junior, pelatih asal Australia tersebut lebih dulu berkoordinasi dengan pelatih tim kelompok usia. Langkah ini dipandang sebagai momen yang istimewa baik bagi sang pemain muda maupun ayahnya yang kini berusia 41 tahun.",
+          "Berdasarkan keterangan sumber, terdapat peluang bagi Ronaldo Junior untuk memperoleh kesempatan bermain dalam pertandingan resmi mendampingi ayahnya di lapangan."
+        ]
+      },
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/767p5o8mm"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
+      "id": "4eed769400f9be8f",
+      "title": "Timnas U-17 Arab Saudi Hadapi Belgia di Babak 32 Besar Piala Dunia",
+      "summary": "Tim nasional U-17 Arab Saudi akan melawan Belgia besok di babak 32 besar Piala Dunia U-17 2026 yang digelar di Qatar.",
+      "related_clubs": [],
+      "category": "Tim Nasional",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/t7jrxe882",
+      "published_at": "2026-11-30T04:56:13.983000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/الأخضر-تحت-17-عاما-3QF-4-7c.png",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "needs_review",
+      "editorial_content": {
+        "title": "Timnas U-17 Arab Saudi Siap Ladeni Belgia di 32 Besar Piala Dunia U-17 2026",
+        "lead": "Skuad muda Timnas U-17 Arab Saudi bersiap melakoni laga penting melawan Belgia dalam babak 32 besar ajang Piala Dunia U-17 2026 yang diselenggarakan di Qatar.",
+        "paragraphs": [
+          "Pertandingan antara Arab Saudi dan Belgia ini dijadwalkan berlangsung besok pukul 16.30 waktu setempat. Kedua kesebelasan akan bertanding di Stadion Aspire Academy 5 yang terletak di Doha.",
+          "Menjelang duel tersebut, para pemain Arab Saudi telah merampungkan persiapan terakhir mereka hari ini. Sesi latihan ini dipimpin langsung oleh pelatih nasional Ahmed Al-Hanfoosh bersama jajaran stafnya dengan fokus pada aspek taktik serta situasi bola mati.",
+          "Keberhasilan tim muda Arab Saudi melangkah ke fase 32 besar diraih usai mereka mengamankan peringkat kedua di Grup D. Di babak penyisihan grup tersebut, Arab Saudi bersaing dengan tim-tim seperti Prancis, Uruguay, dan Haiti."
+        ]
+      },
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/t7jrxe882"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
+      "id": "400e5c7a75a50d95",
+      "title": "Saudi U-17 team to face Belgium in World Cup round of 32",
+      "summary": "Saudi Arabia's U-17 football team will play Belgium on Tuesday in the round of 32 at the 2026 FIFA U-17 World Cup in Doha, Qatar.",
+      "related_clubs": [],
+      "category": "Sepak Bola Usia Muda",
+      "source": "Ajel",
+      "source_url": "https://english.ajel.sa/sports/teauj4oyp",
+      "published_at": "2026-11-30T04:56:13.942000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/الأخضر-تحت-17-عاما-3QF-4-7c.png",
+      "language": "en",
+      "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Source: Ajel",
+        "url": "https://english.ajel.sa/sports/teauj4oyp"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
+      "id": "07528bbfabf242b9",
+      "title": "Over 96,000 fans attend U-17 World Cup group stage in Qatar",
+      "summary": "More than 96,000 spectators watched the FIFA U-17 World Cup group stage in Qatar, showcasing top young football talent from around the globe.",
+      "related_clubs": [],
+      "category": "Sepak Bola Usia Muda",
+      "source": "Ajel",
+      "source_url": "https://english.ajel.sa/sports/5v404co60",
+      "published_at": "2026-11-30T04:53:05.180000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/كأس-العالم-تحت-17-عاما-في-قطر-GC2gilu8.png",
+      "language": "en",
+      "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Source: Ajel",
+        "url": "https://english.ajel.sa/sports/5v404co60"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
     {
       "id": "bcfa6f02d0053364",
       "title": "Villarreal edge Celta Vigo 2-1 in La Liga clash",
@@ -64,36 +279,6 @@
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/gak4084dm"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
-    },
-    {
-      "id": "ec0bb3d3e6a2c29c",
-      "title": "Marwan Al-Yami: Siap Hadapi Belgia, Target Lolos ke Babak Berikutnya",
-      "summary": "Bek timnas U-17 Arab Saudi, Marwan Al-Yami, menegaskan kesiapan tim menghadapi Belgia di babak 32 besar Piala Dunia U-17 2026 dan menargetkan lolos ke putaran berikutnya.",
-      "related_clubs": [],
-      "category": "Tim Nasional",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/tqv5cgv62",
-      "published_at": "2026-11-29T21:16:41.171000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/مروان-اليامي-ucfs39cM.png",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "needs_review",
-      "editorial_content": {
-        "title": "Marwan Al-Yami Tegaskan Kesiapan Timnas U-17 Arab Saudi Hadapi Belgia",
-        "lead": "Bek tim nasional U-17 Arab Saudi, Marwan Al-Yami, menyatakan kesiapan skuadnya untuk menghadapi Belgia pada pertandingan babak 32 besar Piala Dunia U-17 2026 demi mengamankan tiket kelolosan ke fase berikutnya.",
-        "paragraphs": [
-          "Pertandingan penentuan antara Arab Saudi dan Belgia dijadwalkan berlangsung pada Senin sore di Stadion Aspire Academy 5 dalam rangkaian babak 32 besar turnamen tersebut.",
-          "Dalam keterangannya usai sesi latihan utama, Al-Yami mengakui bahwa lawan yang dihadapi merupakan tim kuat yang dihuni banyak pemain berkualitas dan menuntut konsentrasi penuh sepanjang laga tanpa ruang untuk melakukan kesalahan.",
-          "Langkah skuad Arab Saudi menuju babak gugur diraih berbekal raihan enam poin di fase grup, setelah bangkit dari kekalahan laga pembuka melawan Uruguay dengan mencatatkan dua kemenangan beruntun atas Prancis serta Haiti."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/tqv5cgv62"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy"
@@ -211,40 +396,6 @@
       "license_source": "Ajel Wire Usage and Attribution Policy"
     },
     {
-      "id": "6a022a50caf680cd",
-      "title": "Barcelona extend La Liga lead with 5-1 win over Deportivo La Coruna",
-      "summary": "Barcelona thrashed Deportivo La Coruna 5-1 in La Liga’s 14th round, strengthening their lead at the top of the table with 39 points.",
-      "related_clubs": [
-        {
-          "name": "Barcelona",
-          "slug": "barcelona"
-        }
-      ],
-      "category": "LaLiga",
-      "source": "Ajel",
-      "source_url": "https://english.ajel.sa/sports/48p85dwuo",
-      "published_at": "2026-11-29T18:10:10.255000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-10/برشلونة-1FgsWX59.png",
-      "language": "en",
-      "status": "source_only",
-      "editorial_status": "needs_review",
-      "editorial_content": {
-        "title": "Barcelona Mantap di Puncak La Liga Usai Libas Deportivo La Coruna 5-1",
-        "lead": "Barcelona semakin kokoh di singgasana klasemen sementara Liga Spanyol berkat kemenangan telak lima gol tanpa balas atas Deportivo La Coruna dalam pekan ke-14.",
-        "paragraphs": [
-          "Pertandingan baru berjalan dua menit ketika Lamine Yamal membawa tim tamu memimpin lebih dulu, namun tuan rumah langsung merespons lewat gol penyeimbang Pierre-Emerick Aubameyang pada menit kesembilan. Barcelona kembali unggul melalui sepakan Dani Olmo pada menit ke-20 sebelum Raphinha mencatatkan namanya di papan skor saat paruh kedua baru berjalan lima menit.",
-          "Raphinha tampil gemilang dengan mencetak gol keduanya pada menit ke-83 dan melengkapinya menjadi hat-trick di masa tambahan waktu untuk memastikan kemenangan tim tamu. Hasil positif ini membawa koleksi poin Barcelona di puncak klasemen menjadi 39 angka, unggul lima poin atas Atletico Madrid dan berjarak enam poin dari Real Madrid. Sementara itu, kekalahan ini membuat Deportivo La Coruna tertahan di peringkat ke-13 dengan mengantongi 15 poin."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Source: Ajel",
-        "url": "https://english.ajel.sa/sports/48p85dwuo"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
-    },
-    {
       "id": "6ef370066f6cb8fa",
       "title": "Hansi Flick Serahkan Bonus Juara Liga untuk 35 Pegawai Barcelona",
       "summary": "Pelatih Barcelona, Hansi Flick, menyerahkan bonus juara La Liga miliknya kepada 35 pegawai klub sebagai bentuk apresiasi atas kerja keras mereka.",
@@ -315,36 +466,6 @@
       "license_source": "Ajel Wire Usage and Attribution Policy"
     },
     {
-      "id": "3f6901c53729150e",
-      "title": "Timnas U-17 Arab Saudi lanjutkan latihan jelang lawan Belgia",
-      "summary": "Timnas U-17 Arab Saudi terus menggelar latihan untuk persiapan menghadapi Belgia pada babak 32 besar Piala Dunia 2026 di Qatar.",
-      "related_clubs": [],
-      "category": "Tim Nasional",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/ue24qf9w1",
-      "published_at": "2026-11-29T04:51:14.092000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-_f5AeL3F.png",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "needs_review",
-      "editorial_content": {
-        "title": "Timnas U-17 Arab Saudi Mantapkan Persiapan Hadapi Belgia di Piala Dunia",
-        "lead": "Tim nasional U-17 Arab Saudi secara intensif menggelar sesi latihan guna menyongsong pertandingan penting melawan Belgia dalam babak 32 besar Piala Dunia 2026 yang berlangsung di Qatar.",
-        "paragraphs": [
-          "Skuad muda asuhan pelatih kepala Ahmed Al-Hanifoush bersama jajaran staf pelatih telah melahap program latihan yang mencakup porsi fisik serta penerapan simulasi taktik di lapangan.",
-          "Rangkaian persiapan tersebut ditutup dengan latihan pamungkas yang dijadwalkan pada Minggu malam, sehari sebelum pertandingan penentuan kontra Belgia digelar pada hari Senin.",
-          "Sebelum melangkah ke fase 32 besar ini, timnas U-17 Arab Saudi mengamankan tiket kelolosan setelah menyelesaikan fase grup di posisi runner-up Grup D di bawah persaingan bersama Prancis, Uruguay, dan Haiti."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/ue24qf9w1"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
-    },
-    {
       "id": "c631eb321a549a22",
       "title": "Pyramids Mesir kalahkan Maghreb Fès 2-0 di Liga Champions Afrika",
       "summary": "Pyramids asal Mesir meraih kemenangan 2-0 atas Maghreb Fès dalam laga pembuka Grup D Liga Champions Afrika.",
@@ -378,41 +499,6 @@
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/6vp9pnd06"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
-    },
-    {
-      "id": "0b7e810a2dd29d8b",
-      "title": "Ronaldo Junior Cetak Dua Gol untuk Tim Junior Al Nassr, Rayakan dengan Gaya Sang Ayah",
-      "summary": "Cristiano Ronaldo Junior mencetak dua gol untuk tim U-17 Al Nassr dan merayakannya dengan selebrasi khas ayahnya, menurut laporan media Spanyol.",
-      "related_clubs": [
-        {
-          "name": "Al Nassr",
-          "slug": "al-nassr"
-        }
-      ],
-      "category": "Sepak Bola Usia Muda",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/cj0v3wlti",
-      "published_at": "2026-11-28T09:47:27.458000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/رونالدو-2-iqumUWjN.jpg",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "needs_review",
-      "editorial_content": {
-        "title": "Cristiano Ronaldo Junior Cetak Dua Gol dan Tiru Selebrasi Ikonik Ayahnya di Al Nassr",
-        "lead": "Cristiano Ronaldo Junior kembali mencuri perhatian setelah berhasil menyumbangkan dua gol untuk tim U-17 Al Nassr.",
-        "paragraphs": [
-          "Berdasarkan laporan dari berbagai media Spanyol, penampilan gemilang putra bintang Portugal tersebut diwarnai dengan aksi perayaan gol yang meniru gaya khas sang ayah.",
-          "Momen tersebut turut disorot oleh jurnalis asal Italia, Fabrizio Romano, yang membagikan potret Ronaldo Junior saat melakukan selebrasi ikonik tersebut setelah membobol gawang lawan.",
-          "Sebelum penampilan impresifnya di level klub junior ini, nama Ronaldo Junior juga sempat masuk dalam daftar 23 pemain timnas Portugal U-17 yang diumumkan oleh pelatih Filipe Ramos pada awal November lalu."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/cj0v3wlti"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy"
@@ -486,36 +572,6 @@
         "brand": "صحيفة عاجل",
         "text": "Source: Ajel",
         "url": "https://english.ajel.sa/sports/i5e8o8yvl"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
-    },
-    {
-      "id": "e7c813f0239e8e1b",
-      "title": "Saudi youth football team has potential for greater success, says analyst",
-      "summary": "Football analyst Hamad Al-Dubaikhi praised the Saudi youth team’s strong defensive and attacking performances, highlighting the coaching staff’s positive impact.",
-      "related_clubs": [],
-      "category": "Sepak Bola Usia Muda",
-      "source": "Ajel",
-      "source_url": "https://english.ajel.sa/sports/xqvuo8wdk",
-      "published_at": "2026-11-26T13:49:31.393000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-lJNCpscB.jpg",
-      "language": "en",
-      "status": "source_only",
-      "editorial_status": "needs_review",
-      "editorial_content": {
-        "title": "Tim Muda Arab Saudi Dinilai Punya Potensi Besar Menurut Pengamat",
-        "lead": "Pengamat sepak bola Hamad Al-Dubaikhi memberikan apresiasi terhadap penampilan tim nasional usia muda Arab Saudi yang dinilai tampil solid di lini belakang maupun depan.",
-        "paragraphs": [
-          "Dalam keterangannya kepada Al Arabiya FM, Al-Dubaikhi menyoroti peran penting staf pelatih dalam proses pemilihan pemain yang disesuaikan dengan kebutuhan tim serta kemampuan individu. Ia menilai skuad saat ini memiliki talenta yang menjanjikan, khususnya dalam transisi menyerang dan bertahan, serta berharap tim dapat melangkah lebih jauh di kompetisi.",
-          "Menurutnya, pengalaman dan rasa percaya diri para pemain akan semakin meningkat seiring keikutsertaan mereka di berbagai ajang. Kehadiran pelatih juga dinilai memudahkan pemantauan pemain yang dapat diandalkan pada masa mendatang, ditunjang dengan investasi pembinaan usia muda yang kian berkembang.",
-          "Al-Dubaikhi menyebutkan contoh klub Al-Ettifaq yang pendanaan sektor mudanya telah melampaui 22 juta riyal demi menghasilkan pemain berkualitas bagi tim utama. Secara keseluruhan, sektor pembinaan usia muda kini dikelola secara lebih profesional, sehingga peluang menemukan talenta unggul untuk masa depan semakin terbuka."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Source: Ajel",
-        "url": "https://english.ajel.sa/sports/xqvuo8wdk"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy"
@@ -605,33 +661,6 @@
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/bg6qpcifd"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
-    },
-    {
-      "id": "491f277ac4eb7cc5",
-      "title": "Empat Gol Al-Wehda Perparah Krisis Al-Bukayriyah di Dasar Klasemen",
-      "summary": "Al-Bukayriyah kembali menelan kekalahan di Liga Divisi Satu setelah takluk 2-4 dari Al-Wehda, memperpanjang tren negatif mereka musim ini.",
-      "related_clubs": [
-        {
-          "name": "Al Wehda",
-          "slug": "al-wehda"
-        }
-      ],
-      "category": "Berita Sepak Bola",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/gixvsow1v",
-      "published_at": "2026-11-25T15:24:17.309000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/WhatsAppImage2026-11-25at41933PM-crop-fOC3CLla.jpg",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/gixvsow1v"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy"
@@ -823,37 +852,6 @@
       "license_source": "Ajel Wire Usage and Attribution Policy"
     },
     {
-      "id": "2db394401ec7fdfc",
-      "title": "Liverpool thrash Manchester United 4-0 in Premier League clash",
-      "summary": "Liverpool routed Manchester United 4-0 at Anfield in the 11th round of the Premier League, handing United a heavy defeat under new coach Mauricio Pochettino.",
-      "related_clubs": [
-        {
-          "name": "Liverpool",
-          "slug": "liverpool"
-        },
-        {
-          "name": "Manchester United",
-          "slug": "manchester-united"
-        }
-      ],
-      "category": "Premier League",
-      "source": "Ajel",
-      "source_url": "https://english.ajel.sa/sports/jrr23z0kk",
-      "published_at": "2026-11-22T21:41:16.881000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-myD3_zbI.png",
-      "language": "en",
-      "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Source: Ajel",
-        "url": "https://english.ajel.sa/sports/jrr23z0kk"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
-    },
-    {
       "id": "5ebbdb2cb45278b3",
       "title": "Milan thrash Frosinone 5-1 in Serie A clash",
       "summary": "AC Milan cruised to a 5-1 victory over Frosinone in Serie A’s 12th round, moving up to fourth place with 27 points.",
@@ -881,20 +879,20 @@
       "license_source": "Ajel Wire Usage and Attribution Policy"
     },
     {
-      "id": "61bf853a30e52ff9",
-      "title": "Paris Saint-Germain beats Nice to extend Ligue 1 lead",
-      "summary": "Paris Saint-Germain came from behind to defeat Nice 3-2 away on Sunday, strengthening their position at the top of the French Ligue 1 standings.",
+      "id": "8f779bd700e447f8",
+      "title": "Juventus thrash Venezia 4-0 in Serie A clash",
+      "summary": "Juventus secured a commanding 4-0 home victory over Venezia in Serie A's 12th round, boosting their tally to 21 points.",
       "related_clubs": [
         {
-          "name": "Paris Saint-Germain",
-          "slug": "paris-saint-germain"
+          "name": "Juventus",
+          "slug": "juventus"
         }
       ],
-      "category": "Ligue 1",
+      "category": "Serie A",
       "source": "Ajel",
-      "source_url": "https://english.ajel.sa/sports/g658vwlit",
-      "published_at": "2026-11-21T22:23:26.750000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/باريس-سان-جيرمان-Fm-BDgba.png",
+      "source_url": "https://english.ajel.sa/sports/ygugq5ns7",
+      "published_at": "2026-11-22T14:28:18.298000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/HXu2V-SW4AA9cNi-crop-M6cw8c2f.jpg",
       "language": "en",
       "status": "source_only",
       "editorial_status": "insufficient_source_material",
@@ -902,7 +900,7 @@
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Source: Ajel",
-        "url": "https://english.ajel.sa/sports/g658vwlit"
+        "url": "https://english.ajel.sa/sports/ygugq5ns7"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy"
