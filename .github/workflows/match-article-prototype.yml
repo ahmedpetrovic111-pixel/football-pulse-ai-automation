@@ -1,9 +1,6 @@
 name: 7.SPORT Match Article Prototype (Manual Only)
 
 on:
-  push:
-    paths:
-      - "match_article_prototype.py"
   workflow_dispatch:
     inputs:
       match_id:
@@ -34,7 +31,7 @@ jobs:
       - name: Upload private workflow artifact
         uses: actions/upload-artifact@v4
         with:
-          name: 7sport-match-draft-${{ inputs.match_id }}
+          name: 7sport-match-draft-${{ inputs.match_id || '558511' }}
           path: match_news_drafts.json
           if-no-files-found: error
           retention-days: 7
