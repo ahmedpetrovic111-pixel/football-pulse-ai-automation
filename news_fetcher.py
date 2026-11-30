@@ -939,8 +939,8 @@ BAHAN SUMBER:
 
 def preserve_existing_editorials(news, existing_path=None):
     """
-    Pertahankan keputusan review pada berita yang ID-nya masih sama.
-    Naskah needs_review lama yang lolos validasi dimigrasikan menjadi published; status approved tetap dihormati.
+    Pertahankan naskah yang sudah terbit. Judul dan ringkasan publik selalu
+    memakai naskah editorial Indonesia, bukan metadata judul sumber.
     """
     path = existing_path or OUTPUT_FILE
     try:
@@ -959,12 +959,14 @@ def preserve_existing_editorials(news, existing_path=None):
             continue
         status = previous.get("editorial_status")
         content = previous.get("editorial_content")
-        if status == "approved" and isinstance(content, dict):
-            article["editorial_status"] = "approved"
+        if status in {"approved", "needs_review", "published"} and isinstance(content, dict):
+            article["editorial_status"] = "approved" if status == "approved" else "published"
             article["editorial_content"] = content
-        elif status in {"needs_review", "published"} and isinstance(content, dict):
-            article["editorial_status"] = "published"
-            article["editorial_content"] = content
+            if content.get("title"):
+                article["source_title"] = article.get("source_title") or article.get("title")
+                article["title"] = content["title"]
+            if content.get("lead"):
+                article["summary"] = content["lead"]
     return news
 
 
@@ -990,8 +992,11 @@ def prepare_editorial_drafts(news):
 
         draft = generate_editorial_draft(article, material)
         if draft:
+            article["source_title"] = article.get("source_title") or article.get("title", "")
             article["editorial_content"] = draft
             article["editorial_status"] = "published"
+            article["title"] = draft["title"]
+            article["summary"] = draft["lead"]
             generated += 1
         else:
             article["editorial_status"] = "generation_failed"
@@ -1190,13 +1195,11 @@ def normalize_ajel_article(article, language="id"):
 
 def fetch_ajel_news():
     """
-    Ambil berita langsung dari kategori olahraga Ajel Wire untuk dua bahasa.
-    Feed RSS umum berisi berita semua topik; API section khusus olahraga
-    dipakai agar berita sepak bola tidak tenggelam oleh berita umum.
+    Ambil berita dari kategori olahraga Ajel Wire berbahasa Indonesia.
+    Feed Inggris tidak dipublikasikan agar kartu 7.SPORT konsisten berbahasa Indonesia.
     """
     feeds = {
-        "id": {"section": "olahraga", "label": "Ajel Indonesia"},
-        "en": {"section": "sports", "label": "Ajel English"}
+        "id": {"section": "olahraga", "label": "Ajel Indonesia"}
     }
 
     collected = []
@@ -1383,11 +1386,13 @@ def normalize_rss_article(item, language, feed_config):
 
 
 def fetch_ajel_rss_news():
-    """Ambil RSS Indonesia dan Inggris; satu feed gagal tidak mematikan feed lain."""
+    """Ambil RSS Ajel berbahasa Indonesia sebagai fallback."""
     collected = []
     successful_feeds = 0
 
     for language, config in AJEL_RSS_FEEDS.items():
+        if language != "id":
+            continue
         log.info("Mengambil RSS %s: %s", config["source"], config["url"])
 
         request = urllib.request.Request(
@@ -1710,7 +1715,7 @@ def write_news_json(news, feeds_checked):
     log.info("========================================")
     log.info("FOOTBALL PULSE AI NEWS UPDATE - v6.9")
     log.info("Total berita: %s", len(news))
-    log.info("Bahasa/sumber Ajel diperiksa: %s", feeds_checked)
+    log.info("Feed Ajel berbahasa Indonesia diperiksa: %s", feeds_checked)
     log.info("File tersimpan: %s", OUTPUT_FILE)
     log.info("========================================")
 
@@ -1740,8 +1745,11 @@ def main():
             log.error("news.json lama dipertahankan.")
             raise SystemExit(1)
 
-    # Gabungkan kedua bahasa, hilangkan URL yang benar-benar sama,
-    # lalu lakukan deduplikasi konservatif lintas feed.
+    # Hanya berita berbahasa Indonesia yang boleh masuk ke portal publik.
+    # Ini mencegah versi Inggris dari peristiwa sama menjadi kartu terpisah.
+    news = [article for article in articles if article.get("language") == "id"]
+
+    # Hilangkan URL yang benar-benar sama sebelum deduplikasi kemiripan.
     unique_by_url = {}
     for article in articles:
         key = canonical_url(article.get("source_url", ""))
