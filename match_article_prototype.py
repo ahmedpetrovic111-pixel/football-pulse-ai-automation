@@ -100,7 +100,7 @@ Kembalikan JSON saja:
         if uri.startswith("https://") and uri not in seen:
             seen.add(uri)
             sources.append({"title":clean(web.get("title")),"url":uri})
-    search_html = clean((grounding.get("searchEntryPoint") or {}).get("renderedContent"))
+    search_html = str((grounding.get("searchEntryPoint") or {}).get("renderedContent") or "").strip()
     return result, sources, search_html
 
 def verify_report(match, result, sources):
