@@ -1,6 +1,6 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-11-30T17:20:37.024401+00:00",
+  "updated_at": "2026-11-30T17:35:31.045264+00:00",
   "total": 30,
   "sources_checked": 1,
   "articles": [
@@ -676,8 +676,8 @@
     },
     {
       "id": "fb89075db1468e9e",
-      "title": "Tiga Kemenangan, Satu Imbang, dan Satu Kekalahan Klub Saudi di Akhir Pekan Kelima Elite Asia",
-      "summary": "Lima klub Arab Saudi meraih tiga kemenangan, satu hasil imbang, dan satu kekalahan pada pekan kelima Liga Champions Asia Elite 2026-2027.",
+      "title": "Hasil Lengkap Pekan Kelima Liga Champions Asia Elite 2026-2027 bagi Klub Saudi",
+      "summary": "Pekan kelima kompetisi Liga Champions Asia Elite musim 2026-2027 yang melibatkan wakil-wakil Arab Saudi tuntas digelar dengan catatan tiga kemenangan, satu hasil imbang, serta satu kekalahan.",
       "related_clubs": [],
       "category": "Berita Klub",
       "source": "Ajel",
@@ -686,15 +686,24 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/الاتحاد-وباختاكور-nM6tIoNV.webp",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "generation_failed",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Hasil Lengkap Pekan Kelima Liga Champions Asia Elite 2026-2027 bagi Klub Saudi",
+        "lead": "Pekan kelima kompetisi Liga Champions Asia Elite musim 2026-2027 yang melibatkan wakil-wakil Arab Saudi tuntas digelar dengan catatan tiga kemenangan, satu hasil imbang, serta satu kekalahan.",
+        "paragraphs": [
+          "Rangkaian pertandingan tersebut menyajikan hasil positif bagi Al-Qadisiyah yang membungkam Shabab Al Ahli 5-1 untuk mengamankan peringkat kedua dengan 11 poin. Selain itu, Al-Nassr menaklukkan Al Sadd 2-1 sehingga naik ke posisi kelima dengan 9 poin dan menyimpan satu laga tunda, sementara Al-Ittihad mengatasi perlawanan Pakhtakor 2-0 untuk mengumpulkan 7 poin di tempat kesembilan.",
+          "Wakil Saudi lainnya, Al-Hilal, harus puas berbagi poin usai ditahan imbang 2-2 oleh Neftchi sehingga tetap berada di tangga ketiga dengan raihan 10 poin. Di sisi lain, Al-Ahli harus mengakui keunggulan Al Shamal 2-3 dan tertahan di peringkat ketujuh dengan mengantongi 8 poin.",
+          "Menyongsong laga pekan berikutnya, Al-Ittihad akan bertandang ke markas Al Wasl, Al-Qadisiyah menjamu Al Shamal, Al-Hilal menghadapi Al Ain di kandang, Al-Nassr melawat ke kandang Al Gharafa, dan Al-Ahli menjamu Shabab Al Ahli. Seluruh klub Saudi bertekad melanjutkan tren positif demi mengamankan tiket melaju ke babak 16 besar."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/ix1wlr1mu"
       },
       "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_title": "Tiga Kemenangan, Satu Imbang, dan Satu Kekalahan Klub Saudi di Akhir Pekan Kelima Elite Asia"
     },
     {
       "id": "8a946a11dac959bb",
@@ -991,8 +1000,8 @@
     },
     {
       "id": "019576e15efb1c67",
-      "title": "Hull City kalahkan Brighton 2-0 lewat gol di masa injury time",
-      "summary": "Hull City meraih kemenangan mengejutkan 2-0 atas Brighton pada pekan ke-11 Liga Inggris, berkat dua gol Ollie McBurnie setelah Brighton kehilangan satu pemain.",
+      "title": "Hull City Tundukkan Brighton 2-0 Berkat Dua Gol Injury Time",
+      "summary": "Hull City secara mengejutkan sukses mengamankan kemenangan 2-0 saat menjamu Brighton dalam pertandingan pekan kesebelas Liga Primer Inggris di Stadion MKM, Hull.",
       "related_clubs": [
         {
           "name": "Brighton",
@@ -1006,15 +1015,24 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/images-crop-3_HqPG9v.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Hull City Tundukkan Brighton 2-0 Berkat Dua Gol Injury Time",
+        "lead": "Hull City secara mengejutkan sukses mengamankan kemenangan 2-0 saat menjamu Brighton dalam pertandingan pekan kesebelas Liga Primer Inggris di Stadion MKM, Hull.",
+        "paragraphs": [
+          "Pemain asal Skotlandia, Ollie McBurnie, menjadi penentu kemenangan tuan rumah lewat torehan dua gol yang dicetaknya pada masa injury time, yakni menit ke-92 dan ke-95.",
+          "Gol-gol tersebut tercipta setelah Brighton terpaksa bermain dengan sepuluh orang menyusul diusirnya Costinha pada menit ke-89 akibat menerima kartu kuning kedua dari pengadil lapangan.",
+          "Tambahan tiga angka dari laga ini membawa Hull City naik ke posisi kesebelas klasemen sementara dengan perolehan 14 poin, sedangkan Brighton tertahan di peringkat kedua dengan total 22 poin."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/fmuueltie"
       },
       "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_title": "Hull City kalahkan Brighton 2-0 lewat gol di masa injury time"
     }
   ]
 }
