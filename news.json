@@ -1,9 +1,32 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-11-30T17:35:31.045264+00:00",
+  "updated_at": "2026-11-30T18:23:22.918050+00:00",
   "total": 30,
-  "sources_checked": 1,
+  "sources_checked": 4,
   "articles": [
+    {
+      "id": "1ae0cea8b4c59f94",
+      "title": "هل تكون «الرقصة الأخيرة» لكريستيانو رونالدو بجانب نجله جونيور في النصر؟",
+      "summary": "اقترب كريستيانو رونالدو، قائد النصر، خطوة جديدة من تحقيق أحد أحلامه المؤجلة في كرة القدم، بعدما انضم نجله كريستيانو رونالدو جونيور، البالغ 16 عاما، للمرة الأولى إلى تدريبات الفريق الأول، في خطوة تفتح…",
+      "related_clubs": [],
+      "category": "Berita Sepak Bola",
+      "source": "Ajel Sport (Arabic)",
+      "source_url": "https://ajel.sa/sports/q6ov4lvwu",
+      "published_at": "2026-11-30T17:30:55+00:00",
+      "image_url": "",
+      "language": "ar",
+      "source_language": "ar",
+      "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
+      "attribution": {
+        "brand": "Ajel",
+        "text": "المصدر: صحيفة عاجل",
+        "url": "https://ajel.sa/sports/q6ov4lvwu"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Official Syndication and Attribution Policy"
+    },
     {
       "id": "5e8e1391f5219bd8",
       "title": "Timnas U-17 Arab Saudi Tersingkir dari Piala Dunia Usai Takluk 0-2 dari Belgia",
@@ -33,7 +56,54 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "Timnas U-17 Arab Saudi tersingkir dari Piala Dunia usai kalah dari Belgia"
+    },
+    {
+      "id": "ae51edaef1786388",
+      "title": "بايرن ينصح جمال موسيالا بمغادرة ميونيخ للتعافي نفسيًا",
+      "summary": "نصحت إدارة نادي بايرن ميونيخ الألماني نجم الفريق جمال موسيالا بمغادرة مدينة ميونيخ لفترة مؤقتة، في محاولة لمساعدته على تجاوز الضغوط النفسية المصاحبة لفترة غيابه الطويلة عن الملاعب، بحسب ما ذكرته صحيفة «تي زد» الألمانية.",
+      "related_clubs": [],
+      "category": "Berita Sepak Bola",
+      "source": "Ajel Sport (Arabic)",
+      "source_url": "https://ajel.sa/sports/qphzwvnbd",
+      "published_at": "2026-11-30T12:43:00+00:00",
+      "image_url": "",
+      "language": "ar",
+      "source_language": "ar",
+      "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
+      "attribution": {
+        "brand": "Ajel",
+        "text": "المصدر: صحيفة عاجل",
+        "url": "https://ajel.sa/sports/qphzwvnbd"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Official Syndication and Attribution Policy"
+    },
+    {
+      "id": "efa6688a69c7bc63",
+      "title": "نزع السلاح وتأمين المساعدات يتصدران أهداف القوة الدولية في غزة",
+      "summary": "تتصدر إجراءات دعم استقرار البيئة الأمنية في غزة، والإشراف على عملية نزع السلاح، وتأمين إيصال المساعدات الإنسانية، والمساهمة في حماية المدنيين، مهام القوة الدولية في قطاع غزة.",
+      "related_clubs": [],
+      "category": "Berita Sepak Bola",
+      "source": "Ajel Sport (Arabic)",
+      "source_url": "https://ajel.sa/international/bp0jywdmg",
+      "published_at": "2026-11-30T12:25:00+00:00",
+      "image_url": "",
+      "language": "ar",
+      "source_language": "ar",
+      "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
+      "attribution": {
+        "brand": "Ajel",
+        "text": "المصدر: صحيفة عاجل",
+        "url": "https://ajel.sa/international/bp0jywdmg"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Official Syndication and Attribution Policy"
     },
     {
       "id": "701357186f691738",
@@ -70,44 +140,8 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "Lamine Yamal Cetak Dua Rekor Bersejarah Bersama Barcelona, Samai Catatan Mbappé di La Liga"
-    },
-    {
-      "id": "26808646b7444168",
-      "title": "Ronaldo Junior Jalani Latihan Perdana Bersama Tim Utama Al Nassr",
-      "summary": "Putra Cristiano Ronaldo, Ronaldo Junior, mendapat panggilan dari jajaran pelatih untuk mengikuti sesi latihan pertama bersama skuad utama Al Nassr pada hari Senin pagi.",
-      "related_clubs": [
-        {
-          "name": "Al Nassr",
-          "slug": "al-nassr"
-        }
-      ],
-      "category": "Berita Sepak Bola",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/767p5o8mm",
-      "published_at": "2026-11-30T07:50:15.136000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-_8YowLVx.jpg",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Ronaldo Junior Jalani Latihan Perdana Bersama Tim Utama Al Nassr",
-        "lead": "Putra Cristiano Ronaldo, Ronaldo Junior, mendapat panggilan dari jajaran pelatih untuk mengikuti sesi latihan pertama bersama skuad utama Al Nassr pada hari Senin pagi.",
-        "paragraphs": [
-          "Kegiatan latihan tersebut berlangsung di pusat pelatihan \"Dar Al Nassr\" yang terletak di Riyadh. Sesi ini diselenggarakan sehari setelah para pemain memperoleh jatah libur usai menaklukkan Al Hazm dengan skor 1-0 dalam lanjutan pekan ke-13 Liga Pro Saudi.",
-          "Ronaldo Junior, yang saat ini menginjak usia 16 tahun dan bermain sebagai penyerang untuk tim Al Nassr U-17, berlatih bersama sang ayah beserta para penggawa senior lainnya sebagai bagian dari program pemantauan bakat muda yang dilakukan oleh pelatih Ange Postecoglou.",
-          "Sebelum memutuskan untuk memanggil Ronaldo Junior, pelatih asal Australia tersebut lebih dulu berkoordinasi dengan pelatih tim kelompok usia. Langkah ini dipandang sebagai momen yang istimewa baik bagi sang pemain muda maupun ayahnya yang kini berusia 41 tahun.",
-          "Berdasarkan keterangan sumber, terdapat peluang bagi Ronaldo Junior untuk memperoleh kesempatan bermain dalam pertandingan resmi mendampingi ayahnya di lapangan."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/767p5o8mm"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_title": "Putra Cristiano Ronaldo Ikut Latihan Tim Utama Al Nassr"
     },
     {
       "id": "4eed769400f9be8f",
@@ -138,6 +172,7 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "Timnas U-17 Arab Saudi Hadapi Belgia di Babak 32 Besar Piala Dunia"
     },
     {
@@ -169,6 +204,7 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "96 Ribu Penonton Saksikan Fase Grup Piala Dunia U-17 di Qatar"
     },
     {
@@ -199,6 +235,7 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "Damak dan Al-Jeel Bermain Imbang 2-2 di Liga Divisi Satu"
     },
     {
@@ -230,6 +267,7 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "Marwan Al-Yami: Siap Hadapi Belgia, Target Lolos ke Babak Berikutnya"
     },
     {
@@ -270,6 +308,7 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "Arsenal dan Manchester City Imbang 2-2 dalam Laga Seru Liga Inggris"
     },
     {
@@ -306,43 +345,8 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "Barcelona Perkokoh Puncak La Liga Usai Kalahkan Deportivo La Coruña 5-1"
-    },
-    {
-      "id": "6ef370066f6cb8fa",
-      "title": "Hansi Flick Hibahkan Bonus Juara La Liga untuk Puluhan Pegawai Barcelona",
-      "summary": "Pelatih Barcelona, Hansi Flick, memutuskan untuk memberikan bonus finansial dari keberhasilan menjuarai La Liga kepada puluhan pegawai klub.",
-      "related_clubs": [
-        {
-          "name": "Barcelona",
-          "slug": "barcelona"
-        }
-      ],
-      "category": "Berita Sepak Bola",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/3umbgke94",
-      "published_at": "2026-11-29T13:35:12.028000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-09/فليك-QN7XHFSu.jpg",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Hansi Flick Hibahkan Bonus Juara La Liga untuk Puluhan Pegawai Barcelona",
-        "lead": "Pelatih Barcelona, Hansi Flick, memutuskan untuk memberikan bonus finansial dari keberhasilan menjuarai La Liga kepada puluhan pegawai klub.",
-        "paragraphs": [
-          "Berdasarkan laporan media Spanyol melalui program Radio Catalunya, juru taktik asal Jerman tersebut menyerahkan bonusnya kepada 35 pegawai yang sehari-hari bekerja di lingkungan tim utama. Tindakan ini dilakukan sebagai wujud apresiasi atas kerja keras serta kontribusi mereka terhadap prestasi klub.",
-          "Para penerima bonus tersebut berasal dari beragam bidang operasional harian, mulai dari koki hingga staf media dan komunikasi, di luar jajaran pemain dan jajaran pelatih inti.",
-          "Flick turut memantau langsung proses penyaluran dana tersebut dengan berkoordinasi bersama manajemen keuangan klub. Ia memastikan bahwa seluruh proses transfer telah tuntas sebelum menganggap urusan pembagian bonus itu selesai."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/3umbgke94"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_title": "Hansi Flick Serahkan Bonus Juara Liga untuk 35 Pegawai Barcelona"
     },
     {
       "id": "c631eb321a549a22",
@@ -381,6 +385,7 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "Pyramids Mesir kalahkan Maghreb Fès 2-0 di Liga Champions Afrika"
     },
     {
@@ -417,6 +422,7 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "Ronaldo Junior Cetak Dua Gol untuk Tim Junior Al Nassr, Rayakan dengan Gaya Sang Ayah"
     },
     {
@@ -452,6 +458,7 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "Guardiola Tegaskan Tidak Akan Kembali Latih Barcelona"
     },
     {
@@ -492,6 +499,7 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "AlUla kokoh di puncak Liga Yelo usai menang tiga gol tanpa balas"
     },
     {
@@ -528,6 +536,7 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "Laga Al-Taawoun vs Al-Nahda Oman di Liga Champions Asia 2 Berakhir Imbang Tanpa Gol"
     },
     {
@@ -564,6 +573,7 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "Dua Gol Gordon Antar Barcelona Kalahkan Sabah di Liga Champions"
     },
     {
@@ -604,44 +614,8 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "Susunan Pemain Paris Saint-Germain vs Roma di Liga Champions"
-    },
-    {
-      "id": "491f277ac4eb7cc5",
-      "title": "Al-Bukayriyah Kian Terpuruk di Dasar Klasemen Usai Dibungkam Al-Wehda",
-      "summary": "Al-Bukayriyah semakin terbenam di posisi juru kunci Liga Divisi Satu setelah menelan kekalahan 2-4 dari Al-Wehda pada pertandingan pekan ke-12 di Stadion Al-Bukayriyah.",
-      "related_clubs": [
-        {
-          "name": "Al Wehda",
-          "slug": "al-wehda"
-        }
-      ],
-      "category": "Berita Sepak Bola",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/gixvsow1v",
-      "published_at": "2026-11-25T15:24:17.309000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/WhatsAppImage2026-11-25at41933PM-crop-fOC3CLla.jpg",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Al-Bukayriyah Kian Terpuruk di Dasar Klasemen Usai Dibungkam Al-Wehda",
-        "lead": "Al-Bukayriyah semakin terbenam di posisi juru kunci Liga Divisi Satu setelah menelan kekalahan 2-4 dari Al-Wehda pada pertandingan pekan ke-12 di Stadion Al-Bukayriyah.",
-        "paragraphs": [
-          "Tuan rumah sebenarnya mampu memimpin terlebih dahulu lewat torehan Nasser Kaabi pada menit ke-16, sebelum dibalas Darwin Gonzalez empat menit berselang. Pertandingan berubah arah ketika Nasser Kaabi diganjar kartu merah pada menit ke-27 karena pelanggaran keras kepada penjaga gawang lawan.",
-          "Unggul jumlah pemain dimanfaatkan dengan baik oleh Al-Wehda yang mencetak tiga gol tambahan melalui Dino Halilovic, Morato, dan Peter Olayinka. Al-Bukayriyah sempat membalas lewat Yassine Zakir menjelang akhir laga, sementara tim tamu bertanding tanpa kehadiran pelatih Slavche Vojneski yang terkendala masalah kesehatan.",
-          "Hasil minor ini memperpanjang catatan buruk Al-Bukayriyah yang menderita tiga kekalahan beruntun setelah sebelumnya takluk dari Al-Jabalain dan Al-Saqr. Dalam kurun waktu tersebut, gawang mereka telah kebobolan 11 kali.",
-          "Kini, Al-Bukayriyah tertahan pada perolehan enam poin dan tetap mendekam di peringkat ke-18 klasemen sementara. Tren negatif yang terus berlanjut sejak awal musim ini membuat upaya mereka untuk keluar dari zona merah semakin berat."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/gixvsow1v"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_title": "Empat Gol Al-Wehda Perparah Krisis Al-Bukayriyah di Dasar Klasemen"
     },
     {
       "id": "ad59b46066e79d92",
@@ -672,6 +646,7 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "Al Ahly Mesir tunjuk Sami Qomsan sebagai pelatih sementara"
     },
     {
@@ -703,6 +678,7 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "Tiga Kemenangan, Satu Imbang, dan Satu Kekalahan Klub Saudi di Akhir Pekan Kelima Elite Asia"
     },
     {
@@ -739,6 +715,7 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "Al Nassr kalahkan Al Sadd 2-1 di Liga Champions Asia Elite"
     },
     {
@@ -770,6 +747,7 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "Al-Ettifaq kalahkan Ajman, puncaki grup di Liga Champions Teluk"
     },
     {
@@ -801,6 +779,7 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "Neom kalah dari Al Duhail Qatar di Liga Champions Klub Teluk"
     },
     {
@@ -836,6 +815,7 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "Gol Spektakuler Joao Felix Bawa Al Nassr Kalahkan Al Sadd di Liga Champions Asia"
     },
     {
@@ -867,6 +847,7 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "Kiper Andorra Kembali Berlatih Usai Tragedi Meninggalnya De Miguel"
     },
     {
@@ -898,6 +879,7 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "CAF Hormati Putusan CAS Kembalikan Gelar Piala Afrika ke Senegal"
     },
     {
@@ -934,6 +916,7 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "Hari Ini, Al Nassr Hadapi Al Sadd Qatar di Liga Champions Asia"
     },
     {
@@ -965,6 +948,7 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "Hari Ini, Pekan ke-12 Liga Divisi Satu Profesional Dimulai"
     },
     {
@@ -996,6 +980,7 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "Werder Bremen Dekati Empat Besar Usai Kalahkan Hamburg 3-0 di Bundesliga"
     },
     {
@@ -1032,6 +1017,7 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id",
       "source_title": "Hull City kalahkan Brighton 2-0 lewat gol di masa injury time"
     }
   ]
