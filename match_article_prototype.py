@@ -185,15 +185,22 @@ def main():
     args = parser.parse_args()
     match = load_match(args.match_id)
     print("Match found:",(match.get("homeTeam") or {}).get("name"),(match.get("score") or {}).get("fullTime"),(match.get("awayTeam") or {}).get("name"))
-    report, sources, search_html = gemini_grounded_report(match)
-    problems = verify_report(match,report,sources)
+    generation_error = ""
+    try:
+        report, sources, search_html = gemini_grounded_report(match)
+        problems = verify_report(match,report,sources)
+    except Exception as exc:
+        report, sources, search_html = {}, [], ""
+        generation_error = clean(exc)[:1200]
+        problems = ["Gemini belum berhasil membuat artikel; draft ditahan untuk pemeriksaan ulang."]
     photo = find_commons_stadium_photo()
     if not photo:
         problems.append("Foto stadion Sinigaglia berlisensi CC0/CC BY/Public Domain belum ditemukan; tanpa foto.")
     output = {
         "generated_at":datetime.now(timezone.utc).isoformat(),"match_id":args.match_id,"match":match,
         "editorial_status":"held_for_review" if problems else "draft_ready_for_human_review",
-        "hold_reasons":problems,"verified_facts":report.get("match_facts") or {},
+        "hold_reasons":problems,"generation_error":generation_error,
+        "verified_facts":report.get("match_facts") or {},
         "editorial_content":report.get("article") or {},"sources":sources,"photo":photo,
         "google_search_suggestion_html":search_html,
         "publication_note":"PROTOTYPE ONLY. Tidak diterbitkan ke news.json atau situs publik."
