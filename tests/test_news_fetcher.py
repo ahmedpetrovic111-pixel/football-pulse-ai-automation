@@ -9,15 +9,15 @@ import news_fetcher
 
 class FootballPulseClassificationTests(unittest.TestCase):
 
-    def test_source_material_threshold_is_conservative(self):
+    def test_source_material_threshold_is_ten_characters(self):
         self.assertFalse(
             news_fetcher.has_substantial_source_material(
-                {"content_text": "Ringkasan singkat tentang pertandingan."}
+                {"content_text": "A" * 9}
             )
         )
         self.assertTrue(
             news_fetcher.has_substantial_source_material(
-                {"content_text": "A" * 500}
+                {"content_text": "A" * 10}
             )
         )
 
