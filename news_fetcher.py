@@ -1479,6 +1479,11 @@ def fetch_ajel_rss_news():
 # DEDUPLIKASI
 # ==========================================
 
+def filter_indonesian_articles(articles):
+    """Batasi sumber publik ke artikel yang secara eksplisit berbahasa Indonesia."""
+    return [article for article in articles if article.get("language") == "id"]
+
+
 def normalize_title(title):
     text = normalize_text(title)
     # \w mempertahankan huruf Unicode, termasuk aksen.
@@ -1747,7 +1752,7 @@ def main():
 
     # Hanya berita berbahasa Indonesia yang boleh masuk ke portal publik.
     # Ini mencegah versi Inggris dari peristiwa sama menjadi kartu terpisah.
-    news = [article for article in articles if article.get("language") == "id"]
+    news = filter_indonesian_articles(articles)
 
     # Hilangkan URL yang benar-benar sama sebelum deduplikasi kemiripan.
     unique_by_url = {}
