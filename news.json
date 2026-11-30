@@ -1,6 +1,6 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-11-30T19:31:25.017323+00:00",
+  "updated_at": "2026-11-30T19:31:56.555503+00:00",
   "total": 30,
   "sources_checked": 4,
   "articles": [
@@ -1049,9 +1049,9 @@
     },
     {
       "id": "5b2e931ed1015e09",
-      "title": "Barcelona bangkit dan kalahkan Villarreal 3-2 di babak kedua",
+      "title": "Barcelona Kalahkan Villarreal 3-2 Usai Ketinggalan Dua Gol",
       "source_title": "Barcelona bangkit dan kalahkan Villarreal 3-2 di babak kedua",
-      "summary": "Barcelona membalikkan ketertinggalan dua gol dan menang 3-2 atas Villarreal yang bermain dengan sepuluh orang dalam lanjutan Liga Spanyol hari ini.",
+      "summary": "Barcelona sukses melakukan kebangkitan gemilang untuk mengalahkan Villarreal dengan skor 3-2 dalam pertandingan Liga Spanyol setelah sempat tertinggal dua gol terlebih dahulu.",
       "related_clubs": [
         {
           "name": "Barcelona",
@@ -1069,15 +1069,24 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-crop-flMXyWBR.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Barcelona Kalahkan Villarreal 3-2 Usai Ketinggalan Dua Gol",
+        "lead": "Barcelona sukses melakukan kebangkitan gemilang untuk mengalahkan Villarreal dengan skor 3-2 dalam pertandingan Liga Spanyol setelah sempat tertinggal dua gol terlebih dahulu.",
+        "paragraphs": [
+          "Villarreal sempat mengejutkan publik Stadion Camp Nou lewat dua gol cepat di awal laga. Tajon Buchanan membuka keunggulan tim tamu pada menit kelima melalui tendangan luar kotak penalti, sebelum Tani Oluwaseyi menggandakannya lewat serangan balik dua menit berselang. Situasi tuan rumah semakin berat ketika eksekusi penalti Lamine Yamal pada menit ke-23 gagal membuahkan hasil karena mengenai tiang gawang.",
+          "Memasuki paruh kedua, skuad asuhan X memperlihatkan reaksi positif untuk membalikkan kedudukan dalam kurun waktu sepuluh menit. Gerard Martin mencetak gol pertama Barcelona via sundulan kepala pada menit ke-57 meneruskan umpan silang Pedri, yang kemudian disusul gol penyama kedudukan dari Fermín López empat menit berselang berkat umpan mendatar Yamal.",
+          "Kemenangan Blaugrana akhirnya dipastikan setelah umpan silang Eric Garcia salah diantisipasi oleh pemain Villarreal, Pau Navarro, yang berujung pada gol bunuh diri. Menjelang akhir pertandingan, Villarreal harus menyelesaikan laga dengan sepuluh pemain menyusul kartu kuning kedua yang diterima oleh Navarro pada masa injury time."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/002cmqah3"
       },
       "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id"
     },
     {
       "id": "2e4c55345f8b0d62",
