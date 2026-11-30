@@ -1,6 +1,6 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-11-30T18:57:10.488192+00:00",
+  "updated_at": "2026-11-30T19:06:56.314186+00:00",
   "total": 30,
   "sources_checked": 4,
   "articles": [
@@ -36,68 +36,6 @@
       "license_source": "Ajel Official Syndication and Attribution Policy"
     },
     {
-      "id": "200b042c1510c9fb",
-      "title": "رغم السداسية من الشباب والثلاثية من الخلود.. لماذا يتمسك الأهلي ببوسيتش مدربًا للفريق؟",
-      "source_title": "رغم السداسية من الشباب والثلاثية من الخلود.. لماذا يتمسك الأهلي ببوسيتش مدربًا للفريق؟",
-      "summary": "لم تضع الخسائر الثقيلة التي تعرض لها الأهلي أمام الخلود والشباب، إلى جانب تعثره أمام ماميلودي صن داونز، مستقبل المدرب مارينو بوسيتش خارج حسابات الإدارة حتى الآن، في موقف أثار تساؤلات بشأن أسباب…",
-      "related_clubs": [],
-      "category": "Berita Sepak Bola",
-      "source": "Ajel Sport (Arabic)",
-      "source_url": "https://ajel.sa/sports/1aphdf5se",
-      "published_at": "2026-11-30T18:39:17+00:00",
-      "image_url": "",
-      "language": "ar",
-      "source_language": "ar",
-      "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
-      "attribution": {
-        "brand": "Ajel",
-        "text": "المصدر: صحيفة عاجل",
-        "url": "https://ajel.sa/sports/1aphdf5se"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Official Syndication and Attribution Policy"
-    },
-    {
-      "id": "5479710e661ae9f4",
-      "title": "Peluang Cristiano Ronaldo Main Bareng Sang Putra di Al Nassr Makin Terbuka",
-      "source_title": "Akankah 'tarian terakhir' Cristiano Ronaldo terjadi bersama putranya di Al Nassr?",
-      "summary": "Cristiano Ronaldo semakin mendekati cita-citanya untuk satu lapangan dengan anaknya setelah sang buah hati ikut berlatih bersama skuad utama klub Arab Saudi tersebut.",
-      "related_clubs": [
-        {
-          "name": "Al Nassr",
-          "slug": "al-nassr"
-        }
-      ],
-      "category": "Berita Sepak Bola",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/qaegf3zmf",
-      "published_at": "2026-11-30T17:31:08.174000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/كريستيانو-رونالدو-جونيور-cbZY1zav.webp",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Peluang Cristiano Ronaldo Main Bareng Sang Putra di Al Nassr Makin Terbuka",
-        "lead": "Cristiano Ronaldo semakin mendekati cita-citanya untuk satu lapangan dengan anaknya setelah sang buah hati ikut berlatih bersama skuad utama klub Arab Saudi tersebut.",
-        "paragraphs": [
-          "Remaja berusia 16 tahun, Cristiano Ronaldo Jr., mendapat kesempatan berlatih dengan tim utama Al Nassr di markas klub yang berlokasi di Riyadh atas instruksi juru taktik asal Australia, Ange Postecoglou. Kesempatan ini menandai babak baru bagi sang anak setelah sebelumnya menempa kemampuan bersama tim junior Al Nassr.",
-          "Keinginan untuk merumput bersama anaknya di level profesional pernah disampaikan oleh sang bintang asal Portugal tersebut dalam sebuah wawancara pada Februari 2025. Pada usianya yang kini menginjak 41 tahun, faktor waktu menjadi tantangan utama bagi pemain senior tersebut untuk bisa mewujudkan momen bersejarah ini sebelum ia gantung sepatu.",
-          "Walaupun sudah mengikuti sesi latihan bersama skuad senior, Ronaldo Jr. belum diresmikan sebagai pemain profesional sehingga belum bisa langsung turun di pertandingan resmi. Berdasarkan laporan media Spanyol AS, penyerang muda itu masih harus melalui proses penandatanganan kontrak profesional sebelum bisa tampil mendampingi sang ayah di laga kompetitif.",
-          "Perjalanan karier Ronaldo Jr. sendiri dibangun melalui tahapan di berbagai akademi, mulai dari Juventus, Manchester United, hingga bergabung dengan akademi Al Nassr pada tahun 2023. Ia juga baru saja mencatatkan debut di timnas Portugal U-17 serta menunjukkan performa gemilang dengan mencetak dua gol untuk Al Nassr U-17 saat melawan Al Ittihad."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/qaegf3zmf"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id"
-    },
-    {
       "id": "cfac10344d2d1afe",
       "title": "Timnas U-17 Arab Saudi Tersingkir Usai Takluk dari Belgia",
       "source_title": "Saudi Arabia exit U-17 World Cup after 2-0 defeat to Belgium",
@@ -128,38 +66,6 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Official Syndication and Attribution Policy"
-    },
-    {
-      "id": "5e8e1391f5219bd8",
-      "title": "Timnas U-17 Arab Saudi Tersingkir dari Piala Dunia Usai Takluk 0-2 dari Belgia",
-      "source_title": "Timnas U-17 Arab Saudi tersingkir dari Piala Dunia usai kalah dari Belgia",
-      "summary": "Perjalanan tim nasional U-17 Arab Saudi pada ajang Piala Dunia 2026 di Qatar resmi terhenti di babak 32 besar setelah takluk dari Belgia dengan skor dua gol tanpa balas.",
-      "related_clubs": [],
-      "category": "Tim Nasional",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/j9zzf0otu",
-      "published_at": "2026-11-30T16:19:16.315000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/مباراة-بلجيكا-والسعودية-في-مونديال-تحت-17-عاما-K9PSkkYg.webp",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Timnas U-17 Arab Saudi Tersingkir dari Piala Dunia Usai Takluk 0-2 dari Belgia",
-        "lead": "Perjalanan tim nasional U-17 Arab Saudi pada ajang Piala Dunia 2026 di Qatar resmi terhenti di babak 32 besar setelah takluk dari Belgia dengan skor dua gol tanpa balas.",
-        "paragraphs": [
-          "Pertandingan yang mempertemukan Arab Saudi dan Belgia tersebut dilangsungkan di Stadion Aspire Academy 5 pada hari Senin. Akibat kekalahan ini, skuad Belgia berhak melangkah ke fase 16 besar untuk menghadapi Italia.",
-          "Sebelum menembus babak gugur, Arab Saudi sempat mengamankan tiket sebagai runner-up grup lewat perolehan enam poin berkat kemenangan atas Prancis serta Haiti, meskipun sempat takluk di tangan Uruguay. Di sisi lain, Belgia juga mengoleksi jumlah poin serupa usai menundukkan Vietnam dan Selandia Baru, serta kalah dari Mali.",
-          "Gol pembuka Belgia dicetak oleh Ylli Driessen pada menit ke-34 yang memanfaatkan blunder di lini pertahanan lawan. Memasuki paruh kedua, keunggulan tersebut berhasil digandakan oleh Xander Dierckx pada menit ke-57 melalui skema serangan balik cepat, sementara Arab Saudi gagal membalas meski tampil lebih dominan hingga peluit panjang berbunyi."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/j9zzf0otu"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id"
     },
     {
       "id": "701357186f691738",
@@ -200,63 +106,73 @@
       "source_language": "id"
     },
     {
-      "id": "4eed769400f9be8f",
-      "title": "Timnas U-17 Arab Saudi Siap Ladeni Belgia di 32 Besar Piala Dunia U-17 2026",
-      "source_title": "Timnas U-17 Arab Saudi Hadapi Belgia di Babak 32 Besar Piala Dunia",
-      "summary": "Skuad muda Timnas U-17 Arab Saudi bersiap melakoni laga penting melawan Belgia dalam babak 32 besar ajang Piala Dunia U-17 2026 yang diselenggarakan di Qatar.",
-      "related_clubs": [],
-      "category": "Tim Nasional",
+      "id": "a728d6780d45b5c7",
+      "title": "Manchester City Layangkan Surat ke Otoritas Wasit Usai Imbang Kontroversial Kontra Arsenal",
+      "source_title": "Manchester City Minta Penjelasan Wasit atas Keputusan Kontroversial Lawan Arsenal",
+      "summary": "Manchester City berencana mengirimkan surat resmi kepada Otoritas Wasit Profesional Inggris guna meminta klarifikasi terkait berbagai keputusan pengadil lapangan dalam pertandingan Premier League melawan Arsenal.",
+      "related_clubs": [
+        {
+          "name": "Manchester City",
+          "slug": "manchester-city"
+        },
+        {
+          "name": "Arsenal",
+          "slug": "arsenal"
+        }
+      ],
+      "category": "Berita Sepak Bola",
       "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/t7jrxe882",
-      "published_at": "2026-11-30T04:56:13.983000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/الأخضر-تحت-17-عاما-3QF-4-7c.png",
+      "source_url": "https://indonesian.ajel.sa/olahraga/hwgivvok7",
+      "published_at": "2026-11-30T08:26:17.362000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-wmNSHfRg.jpg",
       "language": "id",
       "status": "source_only",
       "editorial_status": "published",
       "editorial_content": {
-        "title": "Timnas U-17 Arab Saudi Siap Ladeni Belgia di 32 Besar Piala Dunia U-17 2026",
-        "lead": "Skuad muda Timnas U-17 Arab Saudi bersiap melakoni laga penting melawan Belgia dalam babak 32 besar ajang Piala Dunia U-17 2026 yang diselenggarakan di Qatar.",
+        "title": "Manchester City Layangkan Surat ke Otoritas Wasit Usai Imbang Kontroversial Kontra Arsenal",
+        "lead": "Manchester City berencana mengirimkan surat resmi kepada Otoritas Wasit Profesional Inggris guna meminta klarifikasi terkait berbagai keputusan pengadil lapangan dalam pertandingan Premier League melawan Arsenal.",
         "paragraphs": [
-          "Pertandingan antara Arab Saudi dan Belgia ini dijadwalkan berlangsung besok pukul 16.30 waktu setempat. Kedua kesebelasan akan bertanding di Stadion Aspire Academy 5 yang terletak di Doha.",
-          "Menjelang duel tersebut, para pemain Arab Saudi telah merampungkan persiapan terakhir mereka hari ini. Sesi latihan ini dipimpin langsung oleh pelatih nasional Ahmed Al-Hanfoosh bersama jajaran stafnya dengan fokus pada aspek taktik serta situasi bola mati.",
-          "Keberhasilan tim muda Arab Saudi melangkah ke fase 32 besar diraih usai mereka mengamankan peringkat kedua di Grup D. Di babak penyisihan grup tersebut, Arab Saudi bersaing dengan tim-tim seperti Prancis, Uruguay, dan Haiti."
+          "Laga yang berakhir imbang tersebut diwarnai insiden kontroversial pada masa injury time, ketika sundulan Josko Gvardiol mengenai tangan penyerang pengganti Arsenal, Viktor Gyökeres, di area gawang. Setelah peninjauan VAR, wasit memutuskan untuk tidak memberikan penalti karena menilai posisi tangan pemain lawan tersebut adalah alami.",
+          "Melalui pernyataan resmi, klub mengekspresikan kekecewaan mendalam atas jalannya pertandingan dan berencana menuntut penjelasan komprehensif mengenai prosedur di lapangan serta operasional VAR pada hari Senin.",
+          "Sebagai bentuk protes tambahan, pihak klub mengunggah foto insiden handball yang tidak berbuah penalti tersebut ke akun resmi X mereka, serta menegaskan komitmen untuk terus membela kepentingan tim dan suporter."
         ]
       },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/t7jrxe882"
+        "url": "https://indonesian.ajel.sa/olahraga/hwgivvok7"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
       "source_language": "id"
     },
     {
-      "id": "3b6a0fa45926b913",
-      "title": "Damak dan Al-Jeel Berbagi Poin Usai Imbang 2-2 di Liga Divisi Satu",
-      "source_title": "Damak dan Al-Jeel Bermain Imbang 2-2 di Liga Divisi Satu",
-      "summary": "Pertandingan pekan ke-13 Liga Divisi Satu Arab Saudi antara tuan rumah Damak dan Al-Jeel di Stadion Damak, Khamis Mushait, harus berakhir dengan skor sama kuat 2-2.",
+      "id": "30256fc1d2305ce6",
+      "title": "Feyenoord vs Ajax Amsterdam Berakhir Imbang 1-1 di Liga Belanda",
+      "source_title": "Feyenoord dan Ajax Amsterdam Imbang 1-1 di Laga Puncak Liga Belanda",
+      "summary": "Pertandingan pekan ke-14 Liga Belanda antara Feyenoord dan Ajax Amsterdam yang berlangsung di Stadion Feyenoord tuntas dengan skor sama kuat 1-1.",
       "related_clubs": [],
-      "category": "Saudi First Division",
+      "category": "Berita Sepak Bola",
       "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/gak4084dm",
-      "published_at": "2026-11-29T21:34:44.523000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-4WMW6Eyp.png",
+      "source_url": "https://indonesian.ajel.sa/olahraga/es2p1apkj",
+      "published_at": "2026-11-29T20:30:12.371000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/images1-crop-Hx2GnKmL.jpg",
       "language": "id",
       "status": "source_only",
       "editorial_status": "published",
       "editorial_content": {
-        "title": "Damak dan Al-Jeel Berbagi Poin Usai Imbang 2-2 di Liga Divisi Satu",
-        "lead": "Pertandingan pekan ke-13 Liga Divisi Satu Arab Saudi antara tuan rumah Damak dan Al-Jeel di Stadion Damak, Khamis Mushait, harus berakhir dengan skor sama kuat 2-2.",
+        "title": "Feyenoord vs Ajax Amsterdam Berakhir Imbang 1-1 di Liga Belanda",
+        "lead": "Pertandingan pekan ke-14 Liga Belanda antara Feyenoord dan Ajax Amsterdam yang berlangsung di Stadion Feyenoord tuntas dengan skor sama kuat 1-1.",
         "paragraphs": [
-          "Dalam laga tersebut, Al-Jeel sempat memimpin lewat dua gol yang dicetak oleh Ablaye Mbaye pada menit ke-32 dan penalti di menit ke-82. Sementara itu, kubu Damak mampu membalas melalui gol Morlaye Sylla pada menit ke-47 serta Farij Al-Jizani saat memasuki masa tambahan waktu pada menit ke-90+2.",
-          "Tambahan satu angka dari pertandingan ini menempatkan Damak di posisi keempat klasemen sementara dengan total raihan 23 poin. Di sisi lain, Al-Jeel kini mengantongi 9 poin yang membuat mereka tertahan di peringkat ke-16."
+          "Ajax Amsterdam sempat memimpin jalannya laga terlebih dahulu berkat gol cepat Jürgen Ekkelenkamp saat pertandingan baru berjalan empat menit. Keunggulan tersebut tidak bertahan lama karena Feyenoord sukses mencetak gol balasan lewat aksi Santiago Giménez pada menit kedelapan.",
+          "Tambahan satu angka dari pertandingan ini membuat Ajax Amsterdam mengoleksi total 29 poin dan berhak naik ke peringkat kedua klasemen sementara.",
+          "Di sisi lain, Feyenoord yang mempunyai jumlah 29 poin yang sama harus rela menduduki posisi keenam dalam tangga klasemen."
         ]
       },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/gak4084dm"
+        "url": "https://indonesian.ajel.sa/olahraga/es2p1apkj"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
@@ -341,40 +257,77 @@
       "source_language": "id"
     },
     {
-      "id": "c631eb321a549a22",
-      "title": "Pyramids Kalahkan Maghreb Fes 2-0 di Liga Champions Afrika",
-      "source_title": "Pyramids Mesir kalahkan Maghreb Fès 2-0 di Liga Champions Afrika",
-      "summary": "Klub asal Mesir, Pyramids, sukses mengamankan kemenangan meyakinkan dengan skor 2-0 atas tamunya Maghreb Fes pada pertandingan pembuka Grup D ajang Liga Champions Afrika.",
+      "id": "cb3aad22b5d88570",
+      "title": "Liverpool Incar Alejandro Balde dari Barcelona dengan Opsi Peminjaman",
+      "source_title": "Liverpool Negosiasikan Peminjaman Alejandro Balde dari Barcelona dengan Opsi Pembelian",
+      "summary": "Klub Liga Primer Inggris Liverpool dikabarkan tengah mendekati perwakilan bek kiri Barcelona, Alejandro Balde, guna membahas peluang transfer pada bursa transfer mendatang.",
       "related_clubs": [
         {
-          "name": "Pyramids FC",
-          "slug": "pyramids-fc"
+          "name": "Liverpool",
+          "slug": "liverpool"
         },
         {
-          "name": "Maghreb Fes",
-          "slug": "maghreb-fes"
+          "name": "Barcelona",
+          "slug": "barcelona"
         }
       ],
-      "category": "CAF Champions League",
+      "category": "Berita Sepak Bola",
       "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/6vp9pnd06",
-      "published_at": "2026-11-28T19:19:11.889000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/HYPBZtrXYAA1AN0-crop-cg4fao4Y.jpg",
+      "source_url": "https://indonesian.ajel.sa/olahraga/gjxt9wuri",
+      "published_at": "2026-11-29T17:26:42.635000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-5nWkc6yg.jpg",
       "language": "id",
       "status": "source_only",
       "editorial_status": "published",
       "editorial_content": {
-        "title": "Pyramids Kalahkan Maghreb Fes 2-0 di Liga Champions Afrika",
-        "lead": "Klub asal Mesir, Pyramids, sukses mengamankan kemenangan meyakinkan dengan skor 2-0 atas tamunya Maghreb Fes pada pertandingan pembuka Grup D ajang Liga Champions Afrika.",
+        "title": "Liverpool Incar Alejandro Balde dari Barcelona dengan Opsi Peminjaman",
+        "lead": "Klub Liga Primer Inggris Liverpool dikabarkan tengah mendekati perwakilan bek kiri Barcelona, Alejandro Balde, guna membahas peluang transfer pada bursa transfer mendatang.",
         "paragraphs": [
-          "Duel perdana penyisihan grup tersebut dilangsungkan di Stadion Pertahanan Udara yang terletak di Kairo. Melalui hasil positif ini, Pyramids berhasil mengamankan tiga angka pertama mereka di grup tersebut, sembari menantikan jalannya laga antara Al Hilal Sudan kontra Horoya Guinea.",
-          "Pada agenda pertandingan berikutnya di grup yang sama, Maghreb Fes dijadwalkan menjamu Al Hilal Sudan pada hari Sabtu. Sementara itu, Pyramids akan melakoni laga tandang menghadapi Horoya Guinea pada hari Minggu."
+          "Manajemen The Reds berniat mendatangkan sang pemain melalui skema pinjaman hingga pengujung musim yang dilengkapi opsi pembelian permanen, mirip dengan pendekatan yang sebelumnya diterapkan untuk Ronald Araujo. Ketertarikan ini didasari kebutuhan klub untuk memperkuat sektor pertahanan sebelah kiri berkat atribut menyerang serta kecepatan yang dimiliki produk akademi La Masia tersebut, dan tawaran resmi diproyeksikan bakal dilayangkan sebelum bulan Januari tiba.",
+          "Di sisi lain, pemain bersangkutan menyadari perubahan statusnya di bawah arahan pelatih Hansi Flick yang membuatnya jarang menjadi pilihan utama, sehingga terbuka pada kans hijrah ke Inggris demi memulihkan perkembangan kariernya. Pihak Barcelona sendiri pada prinsipnya tidak menutup pintu bagi kepergian sang pemain, tetapi mereka mengajukan syarat berupa kepastian finansial yang memadai serta keharusan mendatangkan bek tengah anyar berkaki kiri untuk memperkuat lini belakang terlebih dahulu."
         ]
       },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/6vp9pnd06"
+        "url": "https://indonesian.ajel.sa/olahraga/gjxt9wuri"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id"
+    },
+    {
+      "id": "6ef370066f6cb8fa",
+      "title": "Hansi Flick Berikan Bonus Juara Liga untuk Pegawai Barcelona",
+      "source_title": "Hansi Flick Serahkan Bonus Juara Liga untuk 35 Pegawai Barcelona",
+      "summary": "Pelatih Barcelona, Hansi Flick, memutuskan untuk memberikan bonus finansial keberhasilan menjuarai La Liga kepada puluhan pegawai klub.",
+      "related_clubs": [
+        {
+          "name": "Barcelona",
+          "slug": "barcelona"
+        }
+      ],
+      "category": "Berita Sepak Bola",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/3umbgke94",
+      "published_at": "2026-11-29T13:35:12.028000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-09/فليك-QN7XHFSu.jpg",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Hansi Flick Berikan Bonus Juara Liga untuk Pegawai Barcelona",
+        "lead": "Pelatih Barcelona, Hansi Flick, memutuskan untuk memberikan bonus finansial keberhasilan menjuarai La Liga kepada puluhan pegawai klub.",
+        "paragraphs": [
+          "Berdasarkan laporan media Spanyol yang disiarkan melalui program \"Barcelona Reservat\" di Radio Catalunya, juru taktik asal Jerman tersebut mengalokasikan bonus miliknya untuk 35 pegawai yang bertugas di lingkungan tim utama.",
+          "Bentuk apresiasi ini mencakup para pekerja dari berbagai lini, seperti koki serta staf media dan komunikasi, yang berperan dalam mendukung operasional harian klub di luar jajaran pemain dan staf pelatih.",
+          "Flick bahkan memantau langsung proses penyaluran dana tersebut bersama manajemen keuangan klub dan memastikan seluruh transfer telah sukses masuk ke gaji para pegawai sebelum menganggap urusan itu tuntas."
+        ]
+      },
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/3umbgke94"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
@@ -451,84 +404,6 @@
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/9m9kjmotk"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id"
-    },
-    {
-      "id": "a5142a1290aa2432",
-      "title": "AlUla Mantap di Puncak Liga Yelo Usai Bekuk Al-Adalah Tiga Gol Tanpa Balas",
-      "source_title": "AlUla kokoh di puncak Liga Yelo usai menang tiga gol tanpa balas",
-      "summary": "AlUla semakin kokoh memimpin klasemen sementara Liga Yelo setelah sukses meraih kemenangan meyakinkan atas Al-Adalah dalam lanjutan pekan ke-12 kompetisi kasta kedua Liga Arab Saudi tersebut.",
-      "related_clubs": [
-        {
-          "name": "AlUla",
-          "slug": "alula"
-        },
-        {
-          "name": "Al Adalah",
-          "slug": "al-adalah"
-        }
-      ],
-      "category": "Saudi First Division",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/s9j64lqmq",
-      "published_at": "2026-11-26T03:12:11.811000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/فريق-العلا-M03_8gBQ.png",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "AlUla Mantap di Puncak Liga Yelo Usai Bekuk Al-Adalah Tiga Gol Tanpa Balas",
-        "lead": "AlUla semakin kokoh memimpin klasemen sementara Liga Yelo setelah sukses meraih kemenangan meyakinkan atas Al-Adalah dalam lanjutan pekan ke-12 kompetisi kasta kedua Liga Arab Saudi tersebut.",
-        "paragraphs": [
-          "Pertandingan yang dilangsungkan di Stadion Pangeran Mohammed bin Abdulaziz, Madinah, itu berakhir dengan skor 3-0 untuk keunggulan AlUla. Smeihan Al-Nabit menjadi pembuka jalan kemenangan lewat golnya pada menit ke-30.",
-          "Keunggulan tersebut kemudian diperbesar oleh Abdel Fattah Adam ketika pertandingan memasuki menit ke-84. Romell Quioto akhirnya memastikan kemenangan mutlak tuan rumah lewat tambahan gol pada menit 90+4.",
-          "Hasil positif ini membuat AlUla mengoleksi 31 poin di puncak klasemen dengan keunggulan empat angka dari tim peringkat kedua, sekaligus memperpanjang catatan belum terkalahkan mereka serta masih menyisakan satu pertandingan tunda kontra Al-Jeel."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/s9j64lqmq"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id"
-    },
-    {
-      "id": "9c83871d13e0b78e",
-      "title": "Al-Taawoun Ditahan Imbang Tanpa Gol oleh Al-Nahda Oman di Liga Champions Asia 2",
-      "source_title": "Laga Al-Taawoun vs Al-Nahda Oman di Liga Champions Asia 2 Berakhir Imbang Tanpa Gol",
-      "summary": "Pertandingan pekan kelima Liga Champions Asia 2 antara tuan rumah Al-Taawoun dan Al-Nahda Oman selesai tanpa pemenang.",
-      "related_clubs": [
-        {
-          "name": "Al Taawoun",
-          "slug": "al-taawoun"
-        }
-      ],
-      "category": "AFC Champions League Two",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/faf6lg3f8",
-      "published_at": "2026-11-25T21:10:21.996000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-GegocTJx.png",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Al-Taawoun Ditahan Imbang Tanpa Gol oleh Al-Nahda Oman di Liga Champions Asia 2",
-        "lead": "Pertandingan pekan kelima Liga Champions Asia 2 antara tuan rumah Al-Taawoun dan Al-Nahda Oman selesai tanpa pemenang.",
-        "paragraphs": [
-          "Duel yang berlangsung di Stadion Kota Raja Abdullah bin Abdulaziz, Buraidah, tersebut berakhir imbang dengan skor kaca mata.",
-          "Sepanjang jalannya pertandingan dalam dua babak, kedua kesebelasan sama-sama tidak mampu memecah kebuntuan ataupun mencetak gol.",
-          "Berdasarkan hasil pertandingan ini, Al-Taawoun kini mengoleksi total 11 poin sedangkan Al-Nahda Oman mengantongi perolehan dua poin."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/faf6lg3f8"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
@@ -613,274 +488,265 @@
       "source_language": "id"
     },
     {
-      "id": "ad59b46066e79d92",
-      "title": "Al Ahly Tunjuk Sami Qomsan sebagai Pelatih Sementara Gantikan Hussein Ammouta",
-      "source_title": "Al Ahly Mesir tunjuk Sami Qomsan sebagai pelatih sementara",
-      "summary": "Klub sepak bola asal Mesir, Al Ahly, resmi mengangkat Sami Qomsan untuk memegang kendali tim utama sebagai juru taktik sementara menggantikan Hussein Ammouta mulai hari ini.",
-      "related_clubs": [],
-      "category": "Berita Klub",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/lkgnkujsa",
-      "published_at": "2026-11-25T12:23:44.393000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/987987987-crop-faEe1m_a.jpg",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Al Ahly Tunjuk Sami Qomsan sebagai Pelatih Sementara Gantikan Hussein Ammouta",
-        "lead": "Klub sepak bola asal Mesir, Al Ahly, resmi mengangkat Sami Qomsan untuk memegang kendali tim utama sebagai juru taktik sementara menggantikan Hussein Ammouta mulai hari ini.",
-        "paragraphs": [
-          "Sami Qomsan langsung mengemban tugas barunya dan menyatakan kesiapan serta rasa terima kasihnya, sembari menegaskan bahwa dirinya selalu bersedia menjawab panggilan klub dalam kapasitas apa pun yang diberikan.",
-          "Pihak klub mengonfirmasi bahwa penunjukan sementara ini akan berlangsung sampai manajemen berhasil mendatangkan pelatih kepala asing yang baru untuk memimpin skuad.",
-          "Selain itu, Al Ahly memastikan bahwa Qomsan nantinya akan tetap dipertahankan di dalam jajaran staf kepelatihan setelah kehadiran juru taktik asing tersebut sebagai bagian dari struktur teknis ke depan."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/lkgnkujsa"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id"
-    },
-    {
-      "id": "8a946a11dac959bb",
-      "title": "Al Nassr Tundukkan Al Sadd 2-1 di Liga Champions Asia Elite",
-      "source_title": "Al Nassr kalahkan Al Sadd 2-1 di Liga Champions Asia Elite",
-      "summary": "Bermain di Stadion Al Awwal Park, Riyadh, Al Nassr sukses mengamankan kemenangan tipis 2-1 atas tim tamu Al Sadd Qatar dalam lanjutan pekan kelima Liga Champions Asia Elite musim 2026-2027.",
+      "id": "36180282c89bf38b",
+      "title": "Fermin Lopez Kena Sanksi Dua Laga, Barcelona Siap Ajukan Banding",
+      "source_title": "Fermin Lopez Diskors Dua Laga, Barcelona Akan Ajukan Banding",
+      "summary": "Fermin Lopez harus menerima hukuman larangan bertanding sebanyak dua laga dari Komite Kompetisi Federasi Sepak Bola Spanyol menyusul kartu merah yang diterimanya.",
       "related_clubs": [
         {
-          "name": "Al Nassr",
-          "slug": "al-nassr"
+          "name": "Barcelona",
+          "slug": "barcelona"
+        },
+        {
+          "name": "Villarreal",
+          "slug": "villarreal"
         }
       ],
-      "category": "AFC Champions League Elite",
+      "category": "LaLiga",
       "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/rdgw0dpp7",
-      "published_at": "2026-11-24T23:07:05.244000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-6KGULkep.png",
+      "source_url": "https://indonesian.ajel.sa/olahraga/q3zch8uvl",
+      "published_at": "2026-11-25T18:05:53.771000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/لوبيز-xIqilzN4.jpg",
       "language": "id",
       "status": "source_only",
       "editorial_status": "published",
       "editorial_content": {
-        "title": "Al Nassr Tundukkan Al Sadd 2-1 di Liga Champions Asia Elite",
-        "lead": "Bermain di Stadion Al Awwal Park, Riyadh, Al Nassr sukses mengamankan kemenangan tipis 2-1 atas tim tamu Al Sadd Qatar dalam lanjutan pekan kelima Liga Champions Asia Elite musim 2026-2027.",
+        "title": "Fermin Lopez Kena Sanksi Dua Laga, Barcelona Siap Ajukan Banding",
+        "lead": "Fermin Lopez harus menerima hukuman larangan bertanding sebanyak dua laga dari Komite Kompetisi Federasi Sepak Bola Spanyol menyusul kartu merah yang diterimanya.",
         "paragraphs": [
-          "Sang kapten, Cristiano Ronaldo, membawa tuan rumah memimpin lebih dahulu ketika pertandingan berjalan 13 menit. Namun, Al Sadd mampu merespons dan menyamakan skor sembilan menit berselang melalui aksi Mohamed Waad.",
-          "Memasuki paruh kedua, tepatnya pada menit ke-52, Joao Felix mencetak gol penentu kemenangan bagi Al Nassr yang memastikan raihan tiga poin di kandang.",
-          "Tambahan angka ini membuat Al Nassr mengoleksi total 9 poin dari satu pertandingan tunda dan bertengger di peringkat kelima, sedangkan Al Sadd tertahan di posisi ke-14 dengan perolehan dua poin dalam fase liga turnamen ini."
+          "Sanksi tersebut dijatuhkan kepada gelandang Barcelona itu setelah insiden kartu merah dalam duel melawan Villarreal yang berakhir dengan skor 3-2 untuk kemenangan Blaugrana pada hari Minggu lalu.",
+          "Hukuman larangan bermain ini membuat pemain didikan akademi La Masia tersebut dipastikan harus absen dalam dua pertandingan La Liga selanjutnya, yakni menghadapi Deportivo La Coruna serta Atletico Madrid.",
+          "Berdasarkan laporan media Spanyol, pihak klub berencana melayangkan banding terhadap keputusan komite tersebut agar sang pemain dapat turun bertanding ketika menghadapi Atletico Madrid pada hari Rabu pekan depan.",
+          "Sebelumnya, wasit mengusir Fermin saat ia berada di bangku cadangan pada paruh kedua laga kontra Villarreal, menyusul aksi protes yang dilakukannya terhadap keputusan pengadil lapangan setelah dirinya sempat mencetak gol sebelum ditarik keluar."
         ]
       },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/rdgw0dpp7"
+        "url": "https://indonesian.ajel.sa/olahraga/q3zch8uvl"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
       "source_language": "id"
     },
     {
-      "id": "ef0f5979b594095a",
-      "title": "Al-Ettifaq Taklukkan Ajman dan Amankan Puncak Klasemen Grup C",
-      "source_title": "Al-Ettifaq kalahkan Ajman, puncaki grup di Liga Champions Teluk",
-      "summary": "Al-Ettifaq sukses membawa pulang kemenangan tipis 2-1 saat bertamu ke markas Ajman di Stadion Rashid bin Saeed dalam lanjutan pekan keempat Grup C Liga Champions Teluk.",
+      "id": "6e131379f8674db4",
+      "title": "Guardiola minta Portugal beri perpisahan layak untuk Ronaldo",
+      "source_title": "Guardiola minta Portugal beri perpisahan layak untuk Ronaldo",
+      "summary": "Pelatih Pep Guardiola meminta Federasi Sepak Bola Portugal menyiapkan perpisahan yang layak bagi Cristiano Ronaldo atas jasa dan prestasinya bersama tim nasional.",
       "related_clubs": [],
-      "category": "Gulf Club Champions League",
+      "category": "Tim Nasional",
       "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/5gdc5qjmc",
-      "published_at": "2026-11-24T20:49:23.612000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/1000019664-crop-gLuJt7Kn.jpg",
+      "source_url": "https://indonesian.ajel.sa/olahraga/pct2hgah4",
+      "published_at": "2026-11-25T16:17:17.124000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-09/رونالدو-AU18AdqG.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Al-Ettifaq Taklukkan Ajman dan Amankan Puncak Klasemen Grup C",
-        "lead": "Al-Ettifaq sukses membawa pulang kemenangan tipis 2-1 saat bertamu ke markas Ajman di Stadion Rashid bin Saeed dalam lanjutan pekan keempat Grup C Liga Champions Teluk.",
-        "paragraphs": [
-          "Tim tamu langsung unggul cepat ketika pertandingan baru berjalan empat menit melalui aksi Sultan Haroun. Tuan rumah Ajman kemudian berhasil menyamakan kedudukan pada menit ke-24 lewat gol yang dicetak oleh Victor Henrique.",
-          "Jelang babak pertama berakhir atau tepatnya pada menit ke-46, Sultan Haroun kembali mencatatkan namanya di papan skor untuk membawa Al-Ettifaq kembali memimpin sekaligus memastikan kemenangan timnya.",
-          "Tambahan tiga poin ini membuat Al-Ettifaq bertengger di puncak klasemen sementara Grup C dengan raihan sembilan poin, sedangkan Ajman tertahan di peringkat ketiga dengan koleksi enam poin. Pada laga pekan kelima berikutnya, Al-Ettifaq dijadwalkan bertanding melawan wakil Kuwait, Kazma, pada 8 Desember."
-        ]
-      },
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/5gdc5qjmc"
+        "url": "https://indonesian.ajel.sa/olahraga/pct2hgah4"
       },
       "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id"
+      "license_source": "Ajel Wire Usage and Attribution Policy"
     },
     {
-      "id": "4ed3ceae69103752",
-      "title": "Neom Takluk 2-3 dari Al Duhail di Liga Champions Klub Teluk",
-      "source_title": "Neom kalah dari Al Duhail Qatar di Liga Champions Klub Teluk",
-      "summary": "Klub asal Arab Saudi, Neom, harus menelan kekalahan tipis saat bertandang menghadapi wakil Qatar, Al Duhail, dalam lanjutan pekan keempat ajang Liga Champions Klub Teluk.",
-      "related_clubs": [],
-      "category": "Gulf Club Champions League",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/vum0lbucj",
-      "published_at": "2026-11-24T20:46:17.381000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/1000019663-crop-mkbPlf9A.jpg",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Neom Takluk 2-3 dari Al Duhail di Liga Champions Klub Teluk",
-        "lead": "Klub asal Arab Saudi, Neom, harus menelan kekalahan tipis saat bertandang menghadapi wakil Qatar, Al Duhail, dalam lanjutan pekan keempat ajang Liga Champions Klub Teluk.",
-        "paragraphs": [
-          "Pertandingan yang mempertemukan kedua tim tersebut berlangsung di Stadion Abdullah bin Khalifa, Doha, dan berakhir dengan skor akhir 3-2 untuk kemenangan Al Duhail.",
-          "Berkat kemenangan di kandang ini, Al Duhail sukses menguasai puncak klasemen sementara Grup A dengan perolehan sembilan poin, sedangkan Neom berada tepat di bawahnya pada peringkat kedua dengan mengantongi enam poin.",
-          "Selepas hasil pertandingan ini, Neom dijadwalkan melakoni laga pekan kelima turnamen dengan bertandang ke markas klub asal Yaman, Syabab Hadramaut, pada tanggal 9 Desember mendatang."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/vum0lbucj"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id"
-    },
-    {
-      "id": "368f8b0116b0e527",
-      "title": "Gol Salto Joao Felix Pastikan Kemenangan Al Nassr Atas Al Sadd",
-      "source_title": "Gol Spektakuler Joao Felix Bawa Al Nassr Kalahkan Al Sadd di Liga Champions Asia",
-      "summary": "Al Nassr sukses mengamankan kemenangan tipis 2-1 saat menjamu Al Sadd dalam pertandingan pekan kelima fase grup wilayah barat Liga Champions Asia elite di Stadion Al Awwal Park, Riyadh.",
+      "id": "e3a93ad4b0e0be65",
+      "title": "Guardiola Ungkap Alasan Tolak Latih Timnas Italia",
+      "source_title": "Guardiola Ungkap Alasan Tolak Latih Timnas Italia",
+      "summary": "Pep Guardiola mengaku merasa canggung menolak tawaran melatih tim nasional Italia, namun ia menilai butuh waktu istirahat usai meninggalkan Manchester City.",
       "related_clubs": [
         {
-          "name": "Al Nassr",
-          "slug": "al-nassr"
+          "name": "Manchester City",
+          "slug": "manchester-city"
         }
       ],
-      "category": "AFC Champions League Elite",
+      "category": "Tim Nasional",
       "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/p0ltw9pc0",
-      "published_at": "2026-11-24T20:36:19.356000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-p45aeyfr.jpg",
+      "source_url": "https://indonesian.ajel.sa/olahraga/po7mble16",
+      "published_at": "2026-11-25T15:00:14.945000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/غوارديولا-roVMaBUF.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Gol Salto Joao Felix Pastikan Kemenangan Al Nassr Atas Al Sadd",
-        "lead": "Al Nassr sukses mengamankan kemenangan tipis 2-1 saat menjamu Al Sadd dalam pertandingan pekan kelima fase grup wilayah barat Liga Champions Asia elite di Stadion Al Awwal Park, Riyadh.",
-        "paragraphs": [
-          "Cristiano Ronaldo membawa tuan rumah memimpin lebih dulu melalui eksekusi penalti kaki kanan pada menit ke-13, sebelum Al Sadd menyamakan skor sembilan menit berselang lewat sepakan kaki kiri Mohammed Waad dari dalam kotak penalti menyambut umpan Akram Afif. Al Nassr sempat mencetak gol kedua melalui Ronaldo pada menit ke-35, namun dianulir oleh VAR, sementara Al Sadd harus bermain dengan sepuluh orang setelah Mohammed Waad diganjar kartu merah langsung menjelang akhir babak pertama.",
-          "Keunggulan jumlah pemain tersebut dimanfaatkan dengan baik oleh Al Nassr usai jeda, di mana Joao Felix mencetak gol penentu kemenangan pada menit ke-52 lewat tendangan salto indah memanfaatkan umpan sundulan Angelo Gabriel. Tambahan tiga poin ini membawa Al Nassr naik ke peringkat kelima klasemen grup wilayah barat dengan koleksi 9 poin, sedangkan Al Sadd tertahan di posisi keempat dengan raihan dua poin."
-        ]
-      },
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/p0ltw9pc0"
+        "url": "https://indonesian.ajel.sa/olahraga/po7mble16"
       },
       "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id"
+      "license_source": "Ajel Wire Usage and Attribution Policy"
     },
     {
-      "id": "0b40e61278ee6665",
-      "title": "Jesus Owono Kembali Berlatih Usai Absen Akibat Insiden Tragis De Miguel",
-      "source_title": "Kiper Andorra Kembali Berlatih Usai Tragedi Meninggalnya De Miguel",
-      "summary": "Penjaga gawang tim nasional Guinea Khatulistiwa, Jesus Owono, akhirnya kembali turun ke lapangan untuk menjalani latihan fisik secara mandiri setelah beberapa pekan harus menepi demi pemulihan psikologis.",
-      "related_clubs": [],
-      "category": "Berita Pemain",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/ds1d6wosm",
-      "published_at": "2026-11-24T19:34:05.666000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-gWpwzqEb.jpg",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Jesus Owono Kembali Berlatih Usai Absen Akibat Insiden Tragis De Miguel",
-        "lead": "Penjaga gawang tim nasional Guinea Khatulistiwa, Jesus Owono, akhirnya kembali turun ke lapangan untuk menjalani latihan fisik secara mandiri setelah beberapa pekan harus menepi demi pemulihan psikologis.",
-        "paragraphs": [
-          "Berdasarkan laporan surat kabar Spanyol Marca, kiper berusia 24 tahun itu memulai sesi latihan individunya di Stadion Komunal pada hari Senin. Sebelumnya, ia sempat terlihat di fasilitas klub pada pekan lalu serta hadir menyaksikan pertandingan timnya melawan Leganes pada Jumat tanggal 20 November, di mana rekan-rekan setimnya terus memberikan dukungan selama masa absennya.",
-          "Meskipun sudah mulai berlatih fisik secara mandiri, Owono masih harus menjalani sanksi larangan bertanding sebanyak 12 pertandingan yang diputuskan oleh Komite Disiplin Federasi Sepak Bola Spanyol pada 13 November menyusul peristiwa dalam laga melawan Tenerife. Pihak klub Andorra juga belum memastikan kapan ia bisa kembali bergabung dengan skuad utama atau merumput kembali karena proses pemulihan mental dan kondisi psikologisnya masih menjadi prioritas utama dengan didampingi para ahli.",
-          "Tragedi tersebut bermula pada 2 November 2026 dalam pertandingan Divisi Dua Liga Spanyol antara Andorra dan Tenerife, saat lutut Owono berbenturan dengan dada penyerang Jesus De Miguel dalam perebutan bola. Akibat benturan itu, De Miguel mengalami henti jantung dan pernapasan sebelum menghembuskan napas terakhirnya di rumah sakit keesokan harinya pada usia 30 tahun."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/ds1d6wosm"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id"
-    },
-    {
-      "id": "609e75320e3f54a5",
-      "title": "CAF Hormati Keputusan CAS Kembalikan Gelar Piala Afrika 2025 ke Senegal",
-      "source_title": "CAF Hormati Putusan CAS Kembalikan Gelar Piala Afrika ke Senegal",
-      "summary": "Konfederasi Sepak Bola Afrika (CAF) secara resmi menyatakan sikap untuk menghormati dan siap menjalankan putusan Pengadilan Arbitrase Olahraga (CAS) yang memulihkan status Senegal sebagai juara Piala Afrika 2025.",
-      "related_clubs": [],
-      "category": "Africa Cup of Nations",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/gemcbr8j0",
-      "published_at": "2026-11-24T18:34:44.904000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-rAtVyVj5.jpg",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "CAF Hormati Keputusan CAS Kembalikan Gelar Piala Afrika 2025 ke Senegal",
-        "lead": "Konfederasi Sepak Bola Afrika (CAF) secara resmi menyatakan sikap untuk menghormati dan siap menjalankan putusan Pengadilan Arbitrase Olahraga (CAS) yang memulihkan status Senegal sebagai juara Piala Afrika 2025.",
-        "paragraphs": [
-          "Berdasarkan putusan CAS, ketetapan Komite Banding tertanggal 17 Maret 2026 yang sebelumnya memberikan gelar kepada Maroko resmi dibatalkan. Pengadilan mengembalikan keputusan Komite Disiplin yang mengesahkan kemenangan 1-0 Senegal atas Maroko lewat babak tambahan waktu pada laga final.",
-          "Partai puncak yang berlangsung pada 18 Januari 2026 tersebut sempat diwarnai drama, termasuk kegagalan penalti gaya Panenka oleh pemain Maroko, Ibrahim Diaz, di akhir waktu normal, serta aksi protes pemain Senegal yang sempat meninggalkan lapangan sebelum kembali melanjutkan pertandingan.",
-          "Sebelum putusan CAS diumumkan, sempat muncul protes dari Federasi Sepak Bola Maroko terkait dugaan komunikasi antara salah satu hakim perkara dengan Ketua Federasi Sepak Bola Senegal, yang kemudian langsung dibantah oleh pihak Senegal."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/gemcbr8j0"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id"
-    },
-    {
-      "id": "0300b6434677e2cc",
-      "title": "Al Nassr Jamu Al Sadd Qatar di Liga Champions Asia",
-      "source_title": "Hari Ini, Al Nassr Hadapi Al Sadd Qatar di Liga Champions Asia",
-      "summary": "Al Nassr dijadwalkan menjamu klub asal Qatar, Al Sadd, dalam pertandingan kelima ajang Liga Champions Asia untuk elite musim 2026-2027.",
+      "id": "6d0a86a06ca2655f",
+      "title": "Bayern Munich Ungkap Kondisi Kesehatan Jamal Musiala, Tegaskan Keselamatan Pemain Prioritas",
+      "source_title": "Bayern Munich Ungkap Kondisi Kesehatan Jamal Musiala, Tegaskan Keselamatan Pemain Prioritas",
+      "summary": "Bayern Munich mengumumkan perkembangan terbaru soal kondisi Jamal Musiala dan menegaskan keselamatan sang pemain menjadi prioritas utama klub.",
       "related_clubs": [
         {
-          "name": "Al Nassr",
-          "slug": "al-nassr"
+          "name": "Bayern Munich",
+          "slug": "bayern-munich"
         }
       ],
-      "category": "AFC Champions League Elite",
+      "category": "Berita Sepak Bola",
       "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/xiyamg9o2",
-      "published_at": "2026-11-24T04:55:45.770000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/النصر-والسد-القطري-areaCB4b.png",
+      "source_url": "https://indonesian.ajel.sa/olahraga/3bxjdcq2j",
+      "published_at": "2026-11-25T14:00:06.753000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/QD7wDOxz4X-1795512228-crop-99WkrIeD.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Al Nassr Jamu Al Sadd Qatar di Liga Champions Asia",
-        "lead": "Al Nassr dijadwalkan menjamu klub asal Qatar, Al Sadd, dalam pertandingan kelima ajang Liga Champions Asia untuk elite musim 2026-2027.",
-        "paragraphs": [
-          "Pertandingan antara kedua kesebelasan berlangsung di Stadion Al Awwal Park, Riyadh, hari ini. Baik Al Nassr maupun Al Sadd sama-sama mengusung target mendulang hasil maksimal guna memperbaiki posisi mereka di turnamen ini.",
-          "Sebelumnya, Al Nassr sukses bangkit usai menelan kekalahan dari Al Ain pada pertandingan pembuka. Skuad tuan rumah mengantongi dua kemenangan beruntun serta memiliki satu pertandingan tunda.",
-          "Berdasarkan klasemen saat ini, Al Nassr menduduki peringkat ketujuh dengan perolehan 6 poin. Di sisi lain, Al Sadd tertinggal di posisi kelima belas setelah baru mengumpulkan 2 poin."
-        ]
-      },
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/xiyamg9o2"
+        "url": "https://indonesian.ajel.sa/olahraga/3bxjdcq2j"
       },
       "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id"
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
+      "id": "703439e3fa2d810a",
+      "title": "Real Madrid kalahkan Eindhoven 5-1, puncaki Liga Champions",
+      "source_title": "Real Madrid kalahkan Eindhoven 5-1, puncaki Liga Champions",
+      "summary": "Real Madrid menundukkan Eindhoven 5-1 pada laga kelima fase grup Liga Champions Eropa, Selasa malam.",
+      "related_clubs": [
+        {
+          "name": "Real Madrid",
+          "slug": "real-madrid"
+        }
+      ],
+      "category": "LaLiga",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/agzqeayvg",
+      "published_at": "2026-11-25T03:02:03.774000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-o0x5NJNz.png",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/agzqeayvg"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
+      "id": "458265eeae98cbd9",
+      "title": "Real Madrid umumkan Endrick cedera dan absen tanpa batas waktu",
+      "source_title": "Real Madrid umumkan Endrick cedera dan absen tanpa batas waktu",
+      "summary": "Real Madrid mengumumkan penyerang asal Brasil, Endrick, mengalami cedera otot kaki kiri dan belum diketahui kapan ia akan kembali bermain.",
+      "related_clubs": [
+        {
+          "name": "Real Madrid",
+          "slug": "real-madrid"
+        }
+      ],
+      "category": "Berita Sepak Bola",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/3kl8gxw7w",
+      "published_at": "2026-11-23T12:56:07.269000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-prphO5J3.jpg",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/3kl8gxw7w"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
+      "id": "01d8ff3359d0a534",
+      "title": "Barcelona Umumkan Lamine Yamal Absen di Liga Champions karena Cedera",
+      "source_title": "Barcelona Umumkan Lamine Yamal Absen di Liga Champions karena Cedera",
+      "summary": "Lamine Yamal dipastikan absen membela Barcelona melawan Sabah di Liga Champions, Rabu, akibat cedera ringan di pergelangan kaki kanannya.",
+      "related_clubs": [
+        {
+          "name": "Barcelona",
+          "slug": "barcelona"
+        }
+      ],
+      "category": "Berita Sepak Bola",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/f4anvypda",
+      "published_at": "2026-11-23T12:08:06.891000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-10/لامين-يامال-3LvJcqVF.jpg",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/f4anvypda"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
+      "id": "2e41d52e50b64da5",
+      "title": "Cedera Ligamen Doi Picu Pertanyaan soal Hubungan Masalah Gigi dan Cedera Olahraga",
+      "source_title": "Cedera Ligamen Doi Picu Pertanyaan soal Hubungan Masalah Gigi dan Cedera Olahraga",
+      "summary": "Cedera ligamen anterior penyerang Paris Saint-Germain, Désiré Doué, memicu perdebatan soal kemungkinan kaitannya dengan cedera gigi yang dialaminya sebelumnya.",
+      "related_clubs": [
+        {
+          "name": "Paris Saint-Germain",
+          "slug": "paris-saint-germain"
+        }
+      ],
+      "category": "Berita Sepak Bola",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/ktifkp132",
+      "published_at": "2026-11-23T10:35:22.373000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/ديزيري-دوي-MfEpjvMt.webp",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/ktifkp132"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
+      "id": "50e807b16fc1fb6c",
+      "title": "Tiga Pencuri Coba Bobol Rumah Pemain PSG Désiré Doué",
+      "source_title": "Tiga Pencuri Coba Bobol Rumah Pemain PSG Désiré Doué",
+      "summary": "Rumah Désiré Doué, pemain Paris Saint-Germain, menjadi sasaran percobaan pencurian saat ia sedang berada di luar kota.",
+      "related_clubs": [
+        {
+          "name": "Paris Saint-Germain",
+          "slug": "paris-saint-germain"
+        }
+      ],
+      "category": "Berita Sepak Bola",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/vqcc9grp3",
+      "published_at": "2026-11-23T10:35:07.400000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/HDKkJT9hUS-1795385521-crop-upbA6e14.jpg",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/vqcc9grp3"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
     },
     {
       "id": "212164f803bcdbcd",
@@ -956,6 +822,66 @@
       "source_language": "id"
     },
     {
+      "id": "b6495f77316bec3e",
+      "title": "Manchester United Catat Pertahanan Terlemah di Liga Top Eropa dengan 34 Kebobolan",
+      "source_title": "Manchester United Catat Pertahanan Terlemah di Liga Top Eropa dengan 34 Kebobolan",
+      "summary": "Pertahanan Manchester United menjadi yang terburuk di lima liga top Eropa musim 2026-2027, setelah kebobolan 34 gol dalam 15 laga.",
+      "related_clubs": [
+        {
+          "name": "Manchester United",
+          "slug": "manchester-united"
+        }
+      ],
+      "category": "Berita Sepak Bola",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/3p2j6hejx",
+      "published_at": "2026-11-22T20:38:17.880000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/HXv8qqubkAEdSmo-aZAs90kq.jpg",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/3p2j6hejx"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
+      "id": "aea6db6b873607fb",
+      "title": "Setelah Yamal Gagal Penalti Lawan Villarreal, Flick Pertimbangkan Ubah Sistem Eksekutor Penalti Barcelona",
+      "source_title": "Setelah Yamal Gagal Penalti Lawan Villarreal, Flick Pertimbangkan Ubah Sistem Eksekutor Penalti Barcelona",
+      "summary": "Pelatih Barcelona Hansi Flick mempertimbangkan perubahan sistem pemilihan eksekutor penalti setelah Lamine Yamal gagal mengeksekusi penalti saat melawan Villarreal.",
+      "related_clubs": [
+        {
+          "name": "Villarreal",
+          "slug": "villarreal"
+        },
+        {
+          "name": "Barcelona",
+          "slug": "barcelona"
+        }
+      ],
+      "category": "Berita Sepak Bola",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/x4z2zyu8s",
+      "published_at": "2026-11-22T20:27:09.476000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-b0nZYZgN.jpg",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/x4z2zyu8s"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
       "id": "05419ed2be3aab1b",
       "title": "AC Milan Gilas Frosinone 5-1 di Liga Italia",
       "source_title": "AC Milan menang telak 5-1 atas Frosinone di Liga Italia",
@@ -1028,6 +954,38 @@
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
       "source_language": "id"
+    },
+    {
+      "id": "5b2e931ed1015e09",
+      "title": "Barcelona bangkit dan kalahkan Villarreal 3-2 di babak kedua",
+      "source_title": "Barcelona bangkit dan kalahkan Villarreal 3-2 di babak kedua",
+      "summary": "Barcelona membalikkan ketertinggalan dua gol dan menang 3-2 atas Villarreal yang bermain dengan sepuluh orang dalam lanjutan Liga Spanyol hari ini.",
+      "related_clubs": [
+        {
+          "name": "Barcelona",
+          "slug": "barcelona"
+        },
+        {
+          "name": "Villarreal",
+          "slug": "villarreal"
+        }
+      ],
+      "category": "LaLiga",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/002cmqah3",
+      "published_at": "2026-11-22T17:20:17.073000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-crop-flMXyWBR.jpg",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/002cmqah3"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
     },
     {
       "id": "2e4c55345f8b0d62",
