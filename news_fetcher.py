@@ -205,29 +205,30 @@ COMPETITION_CATEGORIES = {
     "UEFA Champions League": [
         "uefa champions league", "champions league europe",
         "champions league eropa", "liga champions eropa",
-        "liga champions uefa"
+        "liga champions uefa", "دوري أبطال أوروبا"
     ],
     "Premier League": [
-        "premier league", "liga inggris"
+        "premier league", "liga inggris", "الدوري الإنجليزي الممتاز"
     ],
     "LaLiga": [
-        "laliga", "la liga", "liga spanyol"
+        "laliga", "la liga", "liga spanyol", "الدوري الإسباني"
     ],
     "Serie A": [
-        "serie a", "liga italia"
+        "serie a", "liga italia", "الدوري الإيطالي"
     ],
     "Bundesliga": [
-        "bundesliga", "liga jerman"
+        "bundesliga", "liga jerman", "الدوري الألماني"
     ],
     "Ligue 1": [
-        "ligue 1", "liga prancis"
+        "ligue 1", "liga prancis", "الدوري الفرنسي"
     ],
     "Europa League": [
-        "uefa europa league", "europa league", "liga europa"
+        "uefa europa league", "europa league", "liga europa",
+        "الدوري الأوروبي"
     ],
     "Conference League": [
         "uefa conference league", "conference league",
-        "liga konferensi eropa"
+        "liga konferensi eropa", "دوري المؤتمر الأوروبي"
     ],
     "Liga 1 Indonesia": [
         "bri super league", "super league indonesia",
@@ -329,7 +330,18 @@ FOOTBALL_CONTEXT_KEYWORDS = [
     "الدوري الإسباني", "الدوري الإيطالي", "الدوري الألماني",
     "الدوري الفرنسي", "دوري أبطال أوروبا", "الدوري الأوروبي",
     "مباراة", "مباريات", "هدف", "أهداف", "لاعب", "مدرب",
-    "انتقالات", "نادي", "فريق"
+    "انتقالات", "نادي", "فريق",
+    # Nama klub/pemain dan kompetisi membantu RSS Inggris yang
+    # judulnya tidak selalu menyebut kata football atau soccer.
+    "arsenal", "manchester city", "manchester united", "liverpool",
+    "chelsea", "tottenham", "nottingham forest", "newcastle united",
+    "real madrid", "barcelona", "atletico madrid", "juventus", "como",
+    "bayern", "borussia dortmund", "bayer leverkusen", "rb leipzig",
+    "paris saint-germain", "psg", "inter milan", "ac milan", "napoli",
+    "feyenoord", "ajax", "deportivo", "cristiano ronaldo",
+    "jamal musiala", "premier league", "laliga", "la liga", "serie a",
+    "bundesliga", "ligue 1", "champions league", "europa league",
+    "conference league", "u-17 world cup", "fifa world cup"
 ]
 
 
