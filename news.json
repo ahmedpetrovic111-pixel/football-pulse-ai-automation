@@ -1,6 +1,6 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-11-30T19:06:56.314186+00:00",
+  "updated_at": "2026-11-30T19:23:18.619632+00:00",
   "total": 30,
   "sources_checked": 4,
   "articles": [
@@ -531,9 +531,9 @@
     },
     {
       "id": "6e131379f8674db4",
-      "title": "Guardiola minta Portugal beri perpisahan layak untuk Ronaldo",
+      "title": "Guardiola Desak Portugal Beri Perpisahan Layak untuk Cristiano Ronaldo",
       "source_title": "Guardiola minta Portugal beri perpisahan layak untuk Ronaldo",
-      "summary": "Pelatih Pep Guardiola meminta Federasi Sepak Bola Portugal menyiapkan perpisahan yang layak bagi Cristiano Ronaldo atas jasa dan prestasinya bersama tim nasional.",
+      "summary": "Pelatih asal Spanyol, Pep Guardiola, mendesak Federasi Sepak Bola Portugal agar menyusun perpisahan yang pantas bagi Cristiano Ronaldo sebagai bentuk penghargaan atas pencapaian dan jasa sang penyerang di tim nasional.",
       "related_clubs": [],
       "category": "Tim Nasional",
       "source": "Ajel",
@@ -542,21 +542,30 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-09/رونالدو-AU18AdqG.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Guardiola Desak Portugal Beri Perpisahan Layak untuk Cristiano Ronaldo",
+        "lead": "Pelatih asal Spanyol, Pep Guardiola, mendesak Federasi Sepak Bola Portugal agar menyusun perpisahan yang pantas bagi Cristiano Ronaldo sebagai bentuk penghargaan atas pencapaian dan jasa sang penyerang di tim nasional.",
+        "paragraphs": [
+          "Dalam perbincangannya bersama mantan pemain Brasil, Romario, Guardiola menyampaikan bahwa pihak federasi dan Ronaldo perlu berkolaborasi supaya sang kapten Al Nassr dapat mengakhiri perjalanan internasionalnya dengan cara yang layak dan sesuai reputasinya.",
+          "Guardiola menilai bahwa figur seperti Ronaldo tidak hanya mengharumkan nama negara, tetapi juga memotivasi generasi penerus sepak bola Portugal, sehingga akhir kariernya tidak boleh direduksi oleh konflik singkat maupun masalah dengan pihak tertentu.",
+          "Pelatih tersebut juga mengimbau agar Ronaldo berinisiatif meredakan berbagai kesalahpahaman, seraya menekankan bahwa penghormatan damai bagi legenda olahraga amat penting untuk melestarikan warisan mereka sekaligus menjadi teladan bagi generasi muda."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/pct2hgah4"
       },
       "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id"
     },
     {
       "id": "e3a93ad4b0e0be65",
-      "title": "Guardiola Ungkap Alasan Tolak Latih Timnas Italia",
+      "title": "Pep Guardiola Ungkap Alasan Tolak Tawaran Melatih Timnas Italia",
       "source_title": "Guardiola Ungkap Alasan Tolak Latih Timnas Italia",
-      "summary": "Pep Guardiola mengaku merasa canggung menolak tawaran melatih tim nasional Italia, namun ia menilai butuh waktu istirahat usai meninggalkan Manchester City.",
+      "summary": "Pelatih sepak bola Pep Guardiola membeberkan alasan di balik keputusannya untuk menolak kesempatan menangani skuad tim nasional Italia.",
       "related_clubs": [
         {
           "name": "Manchester City",
@@ -570,21 +579,30 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/غوارديولا-roVMaBUF.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Pep Guardiola Ungkap Alasan Tolak Tawaran Melatih Timnas Italia",
+        "lead": "Pelatih sepak bola Pep Guardiola membeberkan alasan di balik keputusannya untuk menolak kesempatan menangani skuad tim nasional Italia.",
+        "paragraphs": [
+          "Guardiola menyatakan bahwa dirinya merasa canggung ketika harus mengatakan tidak pada pinangan untuk membesut Gli Azzurri. Kendati demikian, ia menegaskan bahwa dirinya memerlukan waktu rehat terlebih dahulu setelah resmi berpisah dari Manchester City.",
+          "Panggilan kerja sama tersebut datang dari Paolo Maldini dan Leonardo yang bertindak atas nama Federasi Sepak Bola Italia. Pendekatan itu dilakukan menyusul kegagalan Italia mengamankan tiket ke putaran final Piala Dunia dalam tiga edisi beruntun.",
+          "Bagi Guardiola, tawaran dari federasi sepak bola negara tersebut merupakan sebuah pencapaian yang sangat besar dalam perjalanan kariernya di dunia kepelatihan."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/po7mble16"
       },
       "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id"
     },
     {
       "id": "6d0a86a06ca2655f",
-      "title": "Bayern Munich Ungkap Kondisi Kesehatan Jamal Musiala, Tegaskan Keselamatan Pemain Prioritas",
+      "title": "Bayern Munich Utamakan Keselamatan Jamal Musiala di Tengah Perdebatan Kontrak",
       "source_title": "Bayern Munich Ungkap Kondisi Kesehatan Jamal Musiala, Tegaskan Keselamatan Pemain Prioritas",
-      "summary": "Bayern Munich mengumumkan perkembangan terbaru soal kondisi Jamal Musiala dan menegaskan keselamatan sang pemain menjadi prioritas utama klub.",
+      "summary": "Bayern Munich memberikan pengumuman resmi mengenai situasi kesehatan Jamal Musiala serta menegaskan bahwa perlindungan terhadap sang pemain adalah hal yang paling utama bagi klub.",
       "related_clubs": [
         {
           "name": "Bayern Munich",
@@ -598,21 +616,31 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/QD7wDOxz4X-1795512228-crop-99WkrIeD.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Bayern Munich Utamakan Keselamatan Jamal Musiala di Tengah Perdebatan Kontrak",
+        "lead": "Bayern Munich memberikan pengumuman resmi mengenai situasi kesehatan Jamal Musiala serta menegaskan bahwa perlindungan terhadap sang pemain adalah hal yang paling utama bagi klub.",
+        "paragraphs": [
+          "Pernyataan dari pihak klub dikeluarkan pada hari Rabu menyusul reaksi keras publik terhadap komentar para pejabat Bayern terkait rencana peninjauan ulang kompensasi finansial pemain berusia 23 tahun tersebut. Gaji Musiala yang berada di kisaran 25 juta euro per tahun serta performanya yang terganggu sempat memicu perbincangan mengenai kontraknya.",
+          "Berdasarkan keterangan klub, pemeriksaan medis awal telah dilakukan pada 22 April 2025 usai terdeteksinya gejala yang menyerupai hilangnya kesadaran. Pertemuan antara pihak manajemen dan perwakilan Musiala juga telah dilangsungkan pada hari Selasa untuk membahas kelanjutan proses pemulihan secara tertutup.",
+          "Musiala diketahui menderita masalah neurologis yang mengakibatkan ia pingsan beberapa kali dan harus melewatkan sejumlah laga awal musim. Meskipun sempat merumput kembali, ia kembali mengalami serangan serupa sehingga harus berada di bawah pengawasan medis yang intensif.",
+          "Karl-Heinz Rummenigge memberikan pembelaan atas sikap para petinggi klub, menyebut diskusi bersama pemain, keluarga, serta agen sebagai tindakan yang bertanggung jawab. Ia juga melontarkan pandangan bahwa kecil kemungkinan klub lain tertarik mendatangkan Musiala dengan kondisi kesehatan saat ini."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/3bxjdcq2j"
       },
       "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id"
     },
     {
       "id": "703439e3fa2d810a",
-      "title": "Real Madrid kalahkan Eindhoven 5-1, puncaki Liga Champions",
+      "title": "Real Madrid Bantai Eindhoven 5-1 dan Kuasai Puncak Klasemen Liga Champions",
       "source_title": "Real Madrid kalahkan Eindhoven 5-1, puncaki Liga Champions",
-      "summary": "Real Madrid menundukkan Eindhoven 5-1 pada laga kelima fase grup Liga Champions Eropa, Selasa malam.",
+      "summary": "Real Madrid sukses mengamankan kemenangan telak atas tamunya, Eindhoven, dengan skor akhir 5-1 dalam pertandingan pekan kelima fase grup Liga Champions Eropa yang berlangsung pada Selasa malam.",
       "related_clubs": [
         {
           "name": "Real Madrid",
@@ -626,21 +654,30 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-o0x5NJNz.png",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Real Madrid Bantai Eindhoven 5-1 dan Kuasai Puncak Klasemen Liga Champions",
+        "lead": "Real Madrid sukses mengamankan kemenangan telak atas tamunya, Eindhoven, dengan skor akhir 5-1 dalam pertandingan pekan kelima fase grup Liga Champions Eropa yang berlangsung pada Selasa malam.",
+        "paragraphs": [
+          "Tim tamu sempat memimpin lebih dulu setelah Ivan Perišić mencetak gol lewat titik putih penalti pada menit ke-32. Namun, Real Madrid bangkit dan membalas lewat gol Federico Valverde pada menit ke-50 serta Jude Bellingham pada menit ke-60.",
+          "Keunggulan tuan rumah semakin menjauh berkat dua gol tambahan dari Kylian Mbappé pada menit ke-64 dan ke-84, sebelum Vinícius Júnior menutup pesta gol lewat aksinya di menit ke-87.",
+          "Hasil positif ini membawa Real Madrid naik ke puncak klasemen sementara dengan perolehan 15 poin, sementara Eindhoven tertinggal di peringkat ke-28 dengan koleksi empat poin."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/agzqeayvg"
       },
       "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id"
     },
     {
       "id": "458265eeae98cbd9",
-      "title": "Real Madrid umumkan Endrick cedera dan absen tanpa batas waktu",
+      "title": "Real Madrid Konfirmasi Penyerang Endrick Alami Cedera Otot Kaki Kiri",
       "source_title": "Real Madrid umumkan Endrick cedera dan absen tanpa batas waktu",
-      "summary": "Real Madrid mengumumkan penyerang asal Brasil, Endrick, mengalami cedera otot kaki kiri dan belum diketahui kapan ia akan kembali bermain.",
+      "summary": "Klub raksasa Spanyol, Real Madrid, mengonfirmasi bahwa penyerang asal Brasil, Endrick, menderita cedera otot pada bagian kaki kiri.",
       "related_clubs": [
         {
           "name": "Real Madrid",
@@ -654,15 +691,24 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-prphO5J3.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Real Madrid Konfirmasi Penyerang Endrick Alami Cedera Otot Kaki Kiri",
+        "lead": "Klub raksasa Spanyol, Real Madrid, mengonfirmasi bahwa penyerang asal Brasil, Endrick, menderita cedera otot pada bagian kaki kiri.",
+        "paragraphs": [
+          "Pihak klub menyatakan lewat pernyataan resmi bahwa hasil pemeriksaan medis memperkuat temuan cedera tersebut, dan perkiraan waktu kembalinya sang pemain belum bisa dipastikan.",
+          "Sebelum pengumuman ini, sang penyerang sudah tidak terlihat dalam sesi latihan terakhir di Valdebebas guna mempersiapkan diri menghadapi PSV Eindhoven di ajang Liga Champions Eropa.",
+          "Media Spanyol memperkirakan proses pemulihan penyerang yang musim ini telah mencatatkan satu gol dan satu assist tersebut memakan waktu sekitar dua hingga tiga pekan."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/3kl8gxw7w"
       },
       "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id"
     },
     {
       "id": "01d8ff3359d0a534",
