@@ -1,6 +1,6 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-11-30T17:06:00.423563+00:00",
+  "updated_at": "2026-11-30T17:09:50.727685+00:00",
   "total": 30,
   "sources_checked": 2,
   "articles": [
@@ -16,7 +16,7 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/مباراة-بلجيكا-والسعودية-في-مونديال-تحت-17-عاما-K9PSkkYg.webp",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "needs_review",
+      "editorial_status": "published",
       "editorial_content": {
         "title": "Timnas U-17 Arab Saudi Tersingkir dari Piala Dunia Usai Takluk 0-2 dari Belgia",
         "lead": "Perjalanan tim nasional U-17 Arab Saudi pada ajang Piala Dunia 2026 di Qatar resmi terhenti di babak 32 besar setelah takluk dari Belgia dengan skor dua gol tanpa balas.",
@@ -51,7 +51,7 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-10/لامين-يامال-3LvJcqVF.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "needs_review",
+      "editorial_status": "published",
       "editorial_content": {
         "title": "Lamine Yamal Ukir Dua Rekor Bersejarah Usai Barcelona Bungkam Deportivo La Coruña",
         "lead": "Pemain muda Barcelona, Lamine Yamal, kembali menorehkan tinta emas dalam kariernya setelah mengukir dua rekor baru ketika timnya meraih kemenangan meyakinkan 5-1 atas Deportivo La Coruña di kompetisi La Liga Spanyol.",
@@ -91,7 +91,7 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-wmNSHfRg.jpg",
       "language": "en",
       "status": "source_only",
-      "editorial_status": "needs_review",
+      "editorial_status": "published",
       "editorial_content": {
         "title": "Manchester City Minta Penjelasan PGMOL Usai Imbang Kontroversial Kontra Arsenal",
         "lead": "Manchester City berencana mengirimkan surat resmi kepada badan wasit sepak bola Inggris untuk meminta klarifikasi terkait sejumlah keputusan pengadil lapangan dalam laga imbang melawan Arsenal.",
@@ -126,7 +126,7 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-_8YowLVx.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "needs_review",
+      "editorial_status": "published",
       "editorial_content": {
         "title": "Ronaldo Junior Jalani Latihan Perdana Bersama Tim Utama Al Nassr",
         "lead": "Putra Cristiano Ronaldo, Ronaldo Junior, mendapat panggilan dari jajaran pelatih untuk mengikuti sesi latihan pertama bersama skuad utama Al Nassr pada hari Senin pagi.",
@@ -157,7 +157,7 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/الأخضر-تحت-17-عاما-3QF-4-7c.png",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "needs_review",
+      "editorial_status": "published",
       "editorial_content": {
         "title": "Timnas U-17 Arab Saudi Siap Ladeni Belgia di 32 Besar Piala Dunia U-17 2026",
         "lead": "Skuad muda Timnas U-17 Arab Saudi bersiap melakoni laga penting melawan Belgia dalam babak 32 besar ajang Piala Dunia U-17 2026 yang diselenggarakan di Qatar.",
@@ -187,8 +187,16 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/الأخضر-تحت-17-عاما-3QF-4-7c.png",
       "language": "en",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Timnas U-17 Arab Saudi Tantang Belgia di Babak 32 Besar Piala Dunia U-17",
+        "lead": "Tim nasional U-17 Arab Saudi bersiap menghadapi Belgia pada hari Selasa dalam pertandingan babak 32 besar Piala Dunia U-17 FIFA 2026 yang berlangsung di Doha, Qatar.",
+        "paragraphs": [
+          "Pertemuan kedua tim dijadwalkan berlangsung pukul 16.30 di Stadion Aspire Academy 5, Doha.",
+          "Skuad asuhan pelatih kepala Ahmed Al-Hanfoosh beserta stafnya telah merampungkan persiapan mereka melalui sesi latihan yang berfokus pada materi taktik dan latihan bola mati.",
+          "Arab Saudi melaju ke fase 32 besar setelah mengamankan posisi sebagai runner-up Grup D, yang dihuni oleh Prancis, Uruguay, dan Haiti."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Source: Ajel",
@@ -209,8 +217,16 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/كأس-العالم-تحت-17-عاما-في-قطر-GC2gilu8.png",
       "language": "en",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Penyisihan Grup Piala Dunia U-17 di Qatar Sedot Lebih dari 96 Ribu Penonton",
+        "lead": "Fase penyisihan grup Piala Dunia U-17 Qatar berhasil mencatatkan angka kehadiran penonton yang melampaui 96.000 orang di komplek kompetisi Aspire Zone.",
+        "paragraphs": [
+          "Ajang kelompok umur ini menampilkan persaingan dari talenta-talenta muda dunia dengan total 268 gol tercipta selama babak grup berlangsung. Dua pemain Spanyol, Rafa Cruz dan Guillermo Trochiliano, memimpin daftar pencetak gol terbanyak dengan koleksi lima gol masing-masing.",
+          "Turnamen edisi tahun ini merupakan bagian dari rangkaian lima penyelenggaraan beruntun di Qatar hingga 2029. Kompetisi mempertemukan 48 tim, termasuk delapan negara debutan seperti Yunani, Mozambik, Vietnam, Republik Dominika, Montenegro, Rumania, Serbia, dan Tanzania.",
+          "Seluruh rangkaian pertandingan fase grup dipusatkan di delapan stadion dalam area Aspire Zone, sementara partai puncak dijadwalkan berlangsung di Stadion Ahmad Bin Ali. Selain pertandingan, panitia juga menyediakan berbagai fasilitas inklusif, tiket terusan, serta area hiburan bagi para penonton."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Source: Ajel",
@@ -236,7 +252,7 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/فياريال-7MYT23VS.png",
       "language": "en",
       "status": "source_only",
-      "editorial_status": "needs_review",
+      "editorial_status": "published",
       "editorial_content": {
         "title": "Villarreal Taklukkan Celta Vigo 2-1 di La Liga",
         "lead": "Villarreal sukses memetik kemenangan tipis 2-1 saat bertamu ke markas Celta Vigo di Stadion Balaídos dalam rangkaian pekan ke-14 Liga Spanyol.",
@@ -266,7 +282,7 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-4WMW6Eyp.png",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "needs_review",
+      "editorial_status": "published",
       "editorial_content": {
         "title": "Damak dan Al-Jeel Berbagi Poin Usai Imbang 2-2 di Liga Divisi Satu",
         "lead": "Pertandingan pekan ke-13 Liga Divisi Satu Arab Saudi antara tuan rumah Damak dan Al-Jeel di Stadion Damak, Khamis Mushait, harus berakhir dengan skor sama kuat 2-2.",
@@ -304,7 +320,7 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-wmNSHfRg.jpg",
       "language": "en",
       "status": "source_only",
-      "editorial_status": "needs_review",
+      "editorial_status": "published",
       "editorial_content": {
         "title": "Arsenal dan Manchester City Berbagi Poin Lewat Hasil Imbang 2-2",
         "lead": "Pertandingan sengit tersaji di ajang Premier League saat Arsenal dan Manchester City harus puas berbagi satu angka setelah bermain imbang dalam duel yang penuh drama.",
@@ -342,7 +358,7 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-wmNSHfRg.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "needs_review",
+      "editorial_status": "published",
       "editorial_content": {
         "title": "Arsenal dan Manchester City Berbagi Poin Usai Imbang 2-2",
         "lead": "Pertandingan sengit Liga Inggris antara Arsenal dan Manchester City berakhir dengan skor sama kuat 2-2 dalam duel penuh aksi yang diwarnai saling kejar gol hingga detik-detik akhir.",
@@ -377,7 +393,7 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-10/برشلونة-1FgsWX59.png",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "needs_review",
+      "editorial_status": "published",
       "editorial_content": {
         "title": "Barcelona Mantap di Puncak La Liga Usai Gilas Deportivo La Coruña 5-1",
         "lead": "Barcelona semakin kokoh di singgasana klasemen sementara La Liga Spanyol usai memetik kemenangan besar 5-1 atas tuan rumah Deportivo La Coruña pada pekan ke-14 kompetisi tersebut.",
@@ -412,7 +428,7 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-09/فليك-QN7XHFSu.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "needs_review",
+      "editorial_status": "published",
       "editorial_content": {
         "title": "Hansi Flick Hibahkan Bonus Juara La Liga untuk Puluhan Pegawai Barcelona",
         "lead": "Pelatih Barcelona, Hansi Flick, memutuskan untuk memberikan bonus finansial dari keberhasilan menjuarai La Liga kepada puluhan pegawai klub.",
@@ -447,7 +463,7 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-09/فليك-QN7XHFSu.jpg",
       "language": "en",
       "status": "source_only",
-      "editorial_status": "needs_review",
+      "editorial_status": "published",
       "editorial_content": {
         "title": "Hansi Flick Donasikan Bonus La Liga kepada 35 Staf Barcelona",
         "lead": "Pelatih Barcelona, Hansi Flick, memutuskan untuk menyerahkan bonus juara La Liga miliknya kepada para staf klub sebagai bentuk apresiasi.",
@@ -486,7 +502,7 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/HYPBZtrXYAA1AN0-crop-cg4fao4Y.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "needs_review",
+      "editorial_status": "published",
       "editorial_content": {
         "title": "Pyramids Kalahkan Maghreb Fes 2-0 di Liga Champions Afrika",
         "lead": "Klub asal Mesir, Pyramids, sukses mengamankan kemenangan meyakinkan dengan skor 2-0 atas tamunya Maghreb Fes pada pertandingan pembuka Grup D ajang Liga Champions Afrika.",
@@ -520,7 +536,7 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/غوارديولا-roVMaBUF.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "needs_review",
+      "editorial_status": "published",
       "editorial_content": {
         "title": "Pep Guardiola Pastikan Tidak Akan Pulang ke Barcelona",
         "lead": "Pelatih asal Spanyol, Pep Guardiola, memastikan bahwa dirinya tidak akan pernah kembali untuk menangani Barcelona karena periode tugasnya di sana sudah selesai.",
@@ -558,7 +574,7 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/رونالدو-uEahrCxX.jpg",
       "language": "en",
       "status": "source_only",
-      "editorial_status": "needs_review",
+      "editorial_status": "published",
       "editorial_content": {
         "title": "Ronaldo Ungkap Alasan Finansial di Balik Kepindahannya dari Barcelona ke Inter Milan",
         "lead": "Legenda sepak bola asal Brasil, Ronaldo Nazário, membeberkan bahwa faktor keuangan menjadi pemicu utamanya meninggalkan Barcelona pada tahun 1997 untuk bergabung dengan Inter Milan.",
@@ -597,8 +613,16 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/فريق-العلا-M03_8gBQ.png",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "AlUla Mantap di Puncak Liga Yelo Usai Bekuk Al-Adalah Tiga Gol Tanpa Balas",
+        "lead": "AlUla semakin kokoh memimpin klasemen sementara Liga Yelo setelah sukses meraih kemenangan meyakinkan atas Al-Adalah dalam lanjutan pekan ke-12 kompetisi kasta kedua Liga Arab Saudi tersebut.",
+        "paragraphs": [
+          "Pertandingan yang dilangsungkan di Stadion Pangeran Mohammed bin Abdulaziz, Madinah, itu berakhir dengan skor 3-0 untuk keunggulan AlUla. Smeihan Al-Nabit menjadi pembuka jalan kemenangan lewat golnya pada menit ke-30.",
+          "Keunggulan tersebut kemudian diperbesar oleh Abdel Fattah Adam ketika pertandingan memasuki menit ke-84. Romell Quioto akhirnya memastikan kemenangan mutlak tuan rumah lewat tambahan gol pada menit 90+4.",
+          "Hasil positif ini membuat AlUla mengoleksi 31 poin di puncak klasemen dengan keunggulan empat angka dari tim peringkat kedua, sekaligus memperpanjang catatan belum terkalahkan mereka serta masih menyisakan satu pertandingan tunda kontra Al-Jeel."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -624,8 +648,16 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-GegocTJx.png",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Al-Taawoun Ditahan Imbang Tanpa Gol oleh Al-Nahda Oman di Liga Champions Asia 2",
+        "lead": "Pertandingan pekan kelima Liga Champions Asia 2 antara tuan rumah Al-Taawoun dan Al-Nahda Oman selesai tanpa pemenang.",
+        "paragraphs": [
+          "Duel yang berlangsung di Stadion Kota Raja Abdullah bin Abdulaziz, Buraidah, tersebut berakhir imbang dengan skor kaca mata.",
+          "Sepanjang jalannya pertandingan dalam dua babak, kedua kesebelasan sama-sama tidak mampu memecah kebuntuan ataupun mencetak gol.",
+          "Berdasarkan hasil pertandingan ini, Al-Taawoun kini mengoleksi total 11 poin sedangkan Al-Nahda Oman mengantongi perolehan dua poin."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -655,8 +687,16 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-10/باريس-سان-جيرمان-V3QcT2oh.png",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Susunan Pemain Paris Saint-Germain vs Roma di Liga Champions",
+        "lead": "Paris Saint-Germain bersiap menjamu Roma dalam pertandingan lanjutan pekan kelima fase grup Liga Champions Eropa.",
+        "paragraphs": [
+          "PSG saat ini telah mengumpulkan 12 poin dan berpeluang merebut puncak klasemen dari Real Madrid melalui keunggulan selisih gol, dengan syarat mampu menaklukkan wakil asal Italia tersebut.",
+          "Berikut adalah daftar susunan pemain Paris Saint-Germain yang diturunkan, dengan Matvey Safonov di posisi penjaga gawang, didukung barisan belakang Achraf Hakimi, Zabarnyi, Willian Pacho, serta Nuno Mendes. Lini tengah diisi Joao Neves, Vitinha, dan Fabian Ruiz, sementara lini depan dipercayakan kepada Magnus Akliouche, Ferran Torres, dan Seny Malolo.",
+          "Sementara itu, kubu Roma mengandalkan Mil Svilar di bawah mistar gawang, dengan lini pertahanan yang diisi Gianluca Mancini, Ivan Ndicka, dan Mario Hermoso. Sektor tengah diperkuat oleh Nahuel Molina, Martín de Roon, Manu Koné, Matías Soulé, serta Wesley França, sedangkan lini serang diisi oleh Nicolo Bissoli dan Santiago Castro."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
