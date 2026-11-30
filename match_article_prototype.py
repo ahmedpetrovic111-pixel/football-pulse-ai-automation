@@ -56,7 +56,9 @@ Tanggal UTC: {match.get("utcDate", "")}
 
 Verifikasi skor, pencetak gol, menit gol, stadion, dan peristiwa penting.
 Jangan menebak, mengarang statistik/kutipan, atau menggunakan pengetahuan
-sendiri bila fakta tidak ditemukan. Buat artikel orisinal Bahasa Indonesia,
+sendiri bila fakta tidak ditemukan. Jika sumber resmi berbeda tentang menit gol,
+kosongkan menit yang diperselisihkan dan jelaskan perbedaannya di verification_notes.
+Buat artikel orisinal Bahasa Indonesia,
 parafrase substansial, tanpa mengklaim 7.SPORT hadir di stadion.
 Fakta tidak terverifikasi harus kosong dan dijelaskan di verification_notes.
 
