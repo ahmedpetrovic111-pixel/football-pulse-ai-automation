@@ -28,13 +28,13 @@ jobs:
           python-version: "3.11"
       - name: Run isolated match article test
         env:
-          GEMINI_API_KEY: \${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: gemini-3.5-flash-lite
-        run: python match_article_prototype.py --match-id "\${{ inputs.match_id }}"
+        run: python match_article_prototype.py --match-id "${{ inputs.match_id || '558511' }}"
       - name: Upload private workflow artifact
         uses: actions/upload-artifact@v4
         with:
-          name: 7sport-match-draft-\${{ inputs.match_id }}
+          name: 7sport-match-draft-${{ inputs.match_id }}
           path: match_news_drafts.json
           if-no-files-found: error
           retention-days: 7
