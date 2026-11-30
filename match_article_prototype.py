@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Manual-only 7.SPORT match article prototype. Never writes news.json."""
-# Controlled first-run revision: workflow remains manual-only apart from this script-change test.
+# Controlled first-run revision: this file change triggers one isolated CI test.
 from __future__ import annotations
 import argparse, html, json, os, re, sys, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
