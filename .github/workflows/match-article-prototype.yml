@@ -1,6 +1,9 @@
 name: 7.SPORT Match Article Prototype (Manual Only)
 
 on:
+  push:
+    paths:
+      - "match_article_prototype.py"
   workflow_dispatch:
     inputs:
       match_id:
