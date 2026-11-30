@@ -188,6 +188,7 @@ def main():
     provider_attempts = []
     selected_provider = ""
     article = {}
+    problems = []
     try:
         report, sources, search_html = gemini_grounded_report(match)
         problems = verify_report(match,report,sources)
@@ -205,7 +206,7 @@ def main():
     except Exception as exc:
         report, sources, search_html = locals().get("report", {}), locals().get("sources", []), locals().get("search_html", "")
         generation_error = clean(exc)[:1600]
-        if not problems if "problems" in locals() else True:
+        if not problems:
             problems = ["Riset fakta atau penulisan AI belum berhasil; draft ditahan untuk pemeriksaan ulang."]
         provider_attempts = locals().get("provider_attempts", [])
     photo = find_commons_stadium_photo()
