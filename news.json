@@ -1,6 +1,6 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-11-30T17:19:21.333371+00:00",
+  "updated_at": "2026-11-30T17:20:37.024401+00:00",
   "total": 30,
   "sources_checked": 1,
   "articles": [
@@ -645,8 +645,8 @@
     },
     {
       "id": "ad59b46066e79d92",
-      "title": "Al Ahly Mesir tunjuk Sami Qomsan sebagai pelatih sementara",
-      "summary": "Klub Al Ahly Mesir menunjuk Sami Qomsan sebagai pelatih sementara tim utama mulai hari ini hingga ditunjuk pelatih asing baru.",
+      "title": "Al Ahly Tunjuk Sami Qomsan sebagai Pelatih Sementara Gantikan Hussein Ammouta",
+      "summary": "Klub sepak bola asal Mesir, Al Ahly, resmi mengangkat Sami Qomsan untuk memegang kendali tim utama sebagai juru taktik sementara menggantikan Hussein Ammouta mulai hari ini.",
       "related_clubs": [],
       "category": "Berita Klub",
       "source": "Ajel",
@@ -655,15 +655,24 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/987987987-crop-faEe1m_a.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Al Ahly Tunjuk Sami Qomsan sebagai Pelatih Sementara Gantikan Hussein Ammouta",
+        "lead": "Klub sepak bola asal Mesir, Al Ahly, resmi mengangkat Sami Qomsan untuk memegang kendali tim utama sebagai juru taktik sementara menggantikan Hussein Ammouta mulai hari ini.",
+        "paragraphs": [
+          "Sami Qomsan langsung mengemban tugas barunya dan menyatakan kesiapan serta rasa terima kasihnya, sembari menegaskan bahwa dirinya selalu bersedia menjawab panggilan klub dalam kapasitas apa pun yang diberikan.",
+          "Pihak klub mengonfirmasi bahwa penunjukan sementara ini akan berlangsung sampai manajemen berhasil mendatangkan pelatih kepala asing yang baru untuk memimpin skuad.",
+          "Selain itu, Al Ahly memastikan bahwa Qomsan nantinya akan tetap dipertahankan di dalam jajaran staf kepelatihan setelah kehadiran juru taktik asing tersebut sebagai bagian dari struktur teknis ke depan."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/lkgnkujsa"
       },
       "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_title": "Al Ahly Mesir tunjuk Sami Qomsan sebagai pelatih sementara"
     },
     {
       "id": "fb89075db1468e9e",
@@ -677,7 +686,7 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/الاتحاد-وباختاكور-nM6tIoNV.webp",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
+      "editorial_status": "generation_failed",
       "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
@@ -822,8 +831,8 @@
     },
     {
       "id": "0b40e61278ee6665",
-      "title": "Kiper Andorra Kembali Berlatih Usai Tragedi Meninggalnya De Miguel",
-      "summary": "Kiper Andorra, Jesus Owono, kembali menjalani latihan individu setelah absen beberapa minggu akibat insiden yang menewaskan striker Tenerife, Jesus De Miguel.",
+      "title": "Jesus Owono Kembali Berlatih Usai Absen Akibat Insiden Tragis De Miguel",
+      "summary": "Penjaga gawang tim nasional Guinea Khatulistiwa, Jesus Owono, akhirnya kembali turun ke lapangan untuk menjalani latihan fisik secara mandiri setelah beberapa pekan harus menepi demi pemulihan psikologis.",
       "related_clubs": [],
       "category": "Berita Pemain",
       "source": "Ajel",
@@ -832,15 +841,24 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-gWpwzqEb.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Jesus Owono Kembali Berlatih Usai Absen Akibat Insiden Tragis De Miguel",
+        "lead": "Penjaga gawang tim nasional Guinea Khatulistiwa, Jesus Owono, akhirnya kembali turun ke lapangan untuk menjalani latihan fisik secara mandiri setelah beberapa pekan harus menepi demi pemulihan psikologis.",
+        "paragraphs": [
+          "Berdasarkan laporan surat kabar Spanyol Marca, kiper berusia 24 tahun itu memulai sesi latihan individunya di Stadion Komunal pada hari Senin. Sebelumnya, ia sempat terlihat di fasilitas klub pada pekan lalu serta hadir menyaksikan pertandingan timnya melawan Leganes pada Jumat tanggal 20 November, di mana rekan-rekan setimnya terus memberikan dukungan selama masa absennya.",
+          "Meskipun sudah mulai berlatih fisik secara mandiri, Owono masih harus menjalani sanksi larangan bertanding sebanyak 12 pertandingan yang diputuskan oleh Komite Disiplin Federasi Sepak Bola Spanyol pada 13 November menyusul peristiwa dalam laga melawan Tenerife. Pihak klub Andorra juga belum memastikan kapan ia bisa kembali bergabung dengan skuad utama atau merumput kembali karena proses pemulihan mental dan kondisi psikologisnya masih menjadi prioritas utama dengan didampingi para ahli.",
+          "Tragedi tersebut bermula pada 2 November 2026 dalam pertandingan Divisi Dua Liga Spanyol antara Andorra dan Tenerife, saat lutut Owono berbenturan dengan dada penyerang Jesus De Miguel dalam perebutan bola. Akibat benturan itu, De Miguel mengalami henti jantung dan pernapasan sebelum menghembuskan napas terakhirnya di rumah sakit keesokan harinya pada usia 30 tahun."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/ds1d6wosm"
       },
       "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_title": "Kiper Andorra Kembali Berlatih Usai Tragedi Meninggalnya De Miguel"
     },
     {
       "id": "609e75320e3f54a5",
@@ -875,8 +893,8 @@
     },
     {
       "id": "0300b6434677e2cc",
-      "title": "Hari Ini, Al Nassr Hadapi Al Sadd Qatar di Liga Champions Asia",
-      "summary": "Al Nassr menjamu Al Sadd Qatar hari ini di Riyadh pada laga kelima Liga Champions Asia 2026-2027, dengan kedua tim berupaya meraih hasil positif.",
+      "title": "Al Nassr Jamu Al Sadd Qatar di Liga Champions Asia",
+      "summary": "Al Nassr dijadwalkan menjamu klub asal Qatar, Al Sadd, dalam pertandingan kelima ajang Liga Champions Asia untuk elite musim 2026-2027.",
       "related_clubs": [
         {
           "name": "Al Nassr",
@@ -890,20 +908,29 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/النصر-والسد-القطري-areaCB4b.png",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Al Nassr Jamu Al Sadd Qatar di Liga Champions Asia",
+        "lead": "Al Nassr dijadwalkan menjamu klub asal Qatar, Al Sadd, dalam pertandingan kelima ajang Liga Champions Asia untuk elite musim 2026-2027.",
+        "paragraphs": [
+          "Pertandingan antara kedua kesebelasan berlangsung di Stadion Al Awwal Park, Riyadh, hari ini. Baik Al Nassr maupun Al Sadd sama-sama mengusung target mendulang hasil maksimal guna memperbaiki posisi mereka di turnamen ini.",
+          "Sebelumnya, Al Nassr sukses bangkit usai menelan kekalahan dari Al Ain pada pertandingan pembuka. Skuad tuan rumah mengantongi dua kemenangan beruntun serta memiliki satu pertandingan tunda.",
+          "Berdasarkan klasemen saat ini, Al Nassr menduduki peringkat ketujuh dengan perolehan 6 poin. Di sisi lain, Al Sadd tertinggal di posisi kelima belas setelah baru mengumpulkan 2 poin."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/xiyamg9o2"
       },
       "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_title": "Hari Ini, Al Nassr Hadapi Al Sadd Qatar di Liga Champions Asia"
     },
     {
       "id": "d4763098009a8f36",
-      "title": "Hari Ini, Pekan ke-12 Liga Divisi Satu Profesional Dimulai",
-      "summary": "Pekan ke-12 Liga Divisi Satu Profesional sepak bola Arab Saudi dimulai hari ini, dengan laga penting bagi tim-tim papan atas dan persaingan menuju zona play-off.",
+      "title": "Pekan ke-12 Liga Divisi Satu Profesional Arab Saudi Resmi Dimulai Hari Ini",
+      "summary": "Rangkaian pertandingan pekan ke-12 Liga Divisi Satu Profesional sepak bola Arab Saudi resmi dimulai pada hari Senin ini, menyajikan duel krusial bagi tim-tim papan atas serta persaingan ketat menuju zona play-off.",
       "related_clubs": [],
       "category": "Saudi First Division",
       "source": "Ajel",
@@ -912,20 +939,29 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-08/دوري-الدرجة-الأولي-دوري-يلو-Nh_LeDiF.png",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Pekan ke-12 Liga Divisi Satu Profesional Arab Saudi Resmi Dimulai Hari Ini",
+        "lead": "Rangkaian pertandingan pekan ke-12 Liga Divisi Satu Profesional sepak bola Arab Saudi resmi dimulai pada hari Senin ini, menyajikan duel krusial bagi tim-tim papan atas serta persaingan ketat menuju zona play-off.",
+        "paragraphs": [
+          "Peta persaingan klasemen sementara dipimpin oleh Al-Ula yang mengemas 28 poin dan menyimpan satu laga tunda. Mereka berada di depan Al-Jabalain yang mengoleksi 24 poin, Al-Wehda dengan 21 poin, serta Al-Najma di tangga keempat yang memiliki 19 poin dan unggul selisih gol atas Damak. Adapun Al-Zulfi menempati posisi keenam sebagai batas akhir zona play-off dengan 18 poin, disusul Al-Anwar di tempat ketujuh dengan 15 poin serta satu laga tunda, sementara Al-Saqr, Al-Adalah, dan Al-Tai mengisi peringkat berikutnya.",
+          "Agenda hari pertama pekan ini dibuka dengan dua pertandingan, mempertemukan Al-Jeel yang menjamu Al-Saqr serta lawatan Damak menghadapi Jeddah. Lanjutan kompetisi esok hari akan menyajikan empat partai menarik, termasuk duel papan atas antara Al-Jabalain kontra Al-Zulfi, Al-Raed versus Al-Okhdood, perjalanan tandang Al-Najma ke markas Al-Orobah, serta pertemuan Hajar melawan Al-Tai.",
+          "Rangkaian pertandingan pekan ini akan rampung pada hari Rabu melalui tiga laga penutup. Al-Wehda dijadwalkan bertandang ke markas Al-Bukayriyah, Al-Anwar bermain sebagai tuan rumah kala menjamu Al-Jandal, dan pemuncak klasemen Al-Ula akan melakoni laga di Madinah menghadapi Al-Adalah."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/pjywr95aj"
       },
       "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_title": "Hari Ini, Pekan ke-12 Liga Divisi Satu Profesional Dimulai"
     },
     {
       "id": "212164f803bcdbcd",
-      "title": "Werder Bremen Dekati Empat Besar Usai Kalahkan Hamburg 3-0 di Bundesliga",
-      "summary": "Werder Bremen semakin dekat ke posisi empat besar Bundesliga setelah menang 3-0 atas Hamburg pada penutupan pekan ke-10.",
+      "title": "Werder Bremen Tempel Empat Besar Bundesliga Usai Bekuk Hamburg 3-0",
+      "summary": "Werder Bremen sukses memangkas jarak dengan zona empat besar klasemen sementara Bundesliga setelah mengamankan kemenangan telak atas Hamburg.",
       "related_clubs": [],
       "category": "Bundesliga",
       "source": "Ajel",
@@ -934,15 +970,24 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/بريمن-JP5lMzY_.png",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Werder Bremen Tempel Empat Besar Bundesliga Usai Bekuk Hamburg 3-0",
+        "lead": "Werder Bremen sukses memangkas jarak dengan zona empat besar klasemen sementara Bundesliga setelah mengamankan kemenangan telak atas Hamburg.",
+        "paragraphs": [
+          "Bermain di kandang pada laga penutup pekan ke-10, Werder Bremen memastikan kemenangan tiga gol tanpa balas atas tim tamu Hamburg. Seluruh gol yang tercipta bagi tuan rumah dicetak pada paruh kedua pertandingan.",
+          "Marco Friedl membuka keunggulan lebih dulu bagi Bremen pada menit ke-55. Setelah gol tersebut, Justin Njinmah memperbesar keunggulan lewat dua gol cepat yang dicetaknya secara berturut-turut pada menit ke-66 dan menit ke-70.",
+          "Tambahan tiga poin ini membuat Werder Bremen kini menempati peringkat keenam dengan total 18 angka dari lima kemenangan, tiga hasil imbang, dan dua kekalahan. Di sisi lain, kekalahan keenam musim ini menempatkan Hamburg di posisi ke-12 dengan perolehan 12 poin."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/83ywjiv1h"
       },
       "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_title": "Werder Bremen Dekati Empat Besar Usai Kalahkan Hamburg 3-0 di Bundesliga"
     },
     {
       "id": "019576e15efb1c67",
