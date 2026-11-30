@@ -50,6 +50,11 @@ AJEL_RSS_FEEDS = {
         "url": "https://english.ajel.sa/rss.xml",
         "source": "Ajel English",
         "attribution_text": "Source: Ajel"
+    },
+    "ar": {
+        "url": "https://ajel.sa/rss.xml",
+        "source": "Ajel Sport (Arabic)",
+        "attribution_text": "المصدر: صحيفة عاجل"
     }
 }
 
@@ -109,7 +114,9 @@ WOMENS_FOOTBALL_KEYWORDS = [
     "tim sepakbola putri",
     "liga sepak bola wanita", "liga sepak bola putri",
     "pemain wanita", "pemain putri",
-    "pesepak bola wanita", "pesepak bola putri"
+    "pesepak bola wanita", "pesepak bola putri",
+    "كرة القدم النسائية", "كرة القدم للسيدات",
+    "دوري السيدات", "منتخب السيدات"
 ]
 
 SAUDI_PRO_LEAGUE_KEYWORDS = [
@@ -317,7 +324,12 @@ FOOTBALL_CONTEXT_KEYWORDS = [
     "pelatih", "manajer", "transfer pemain", "bursa transfer",
     "timnas", "tim nasional", "liga champions", "premier league",
     "laliga", "la liga", "serie a", "bundesliga", "ligue 1",
-    "europa league", "conference league", "liga 1 indonesia"
+    "europa league", "conference league", "liga 1 indonesia",
+    "كرة القدم", "كرة القدم الأوروبية", "الدوري الإنجليزي",
+    "الدوري الإسباني", "الدوري الإيطالي", "الدوري الألماني",
+    "الدوري الفرنسي", "دوري أبطال أوروبا", "الدوري الأوروبي",
+    "مباراة", "مباريات", "هدف", "أهداف", "لاعب", "مدرب",
+    "انتقالات", "نادي", "فريق"
 ]
 
 
@@ -576,7 +588,8 @@ def is_saudi_pro_league_story(text):
         "menang", "kalah", "imbang", "hasil pertandingan",
         "klasemen", "poin", "pekan ke", "matchday",
         "league match", "liga domestik", "domestic league",
-        "saudi league", "liga saudi"
+        "saudi league", "liga saudi",
+        "الدوري السعودي", "دوري روشن", "دوري المحترفين السعودي"
     ]
     return contains_any(text, domestic_match_context)
 
@@ -962,6 +975,8 @@ def preserve_existing_editorials(news, existing_path=None):
         if status in {"approved", "needs_review", "published"} and isinstance(content, dict):
             article["editorial_status"] = "approved" if status == "approved" else "published"
             article["editorial_content"] = content
+            article["source_language"] = article.get("source_language") or article.get("language") or "id"
+            article["language"] = "id"
             if content.get("title"):
                 article["source_title"] = article.get("source_title") or article.get("title")
                 article["title"] = content["title"]
@@ -995,6 +1010,8 @@ def prepare_editorial_drafts(news):
             article["source_title"] = article.get("source_title") or article.get("title", "")
             article["editorial_content"] = draft
             article["editorial_status"] = "published"
+            article["source_language"] = article.get("source_language") or article.get("language") or "id"
+            article["language"] = "id"
             article["title"] = draft["title"]
             article["summary"] = draft["lead"]
             generated += 1
@@ -1372,6 +1389,7 @@ def normalize_rss_article(item, language, feed_config):
         # Karena itu gambar RSS tidak digunakan otomatis.
         "image_url": "",
         "language": language,
+        "source_language": language,
         "status": "source_only",
         "editorial_status": "insufficient_source_material",
         "editorial_content": None,
@@ -1386,13 +1404,11 @@ def normalize_rss_article(item, language, feed_config):
 
 
 def fetch_ajel_rss_news():
-    """Ambil RSS Ajel berbahasa Indonesia sebagai fallback."""
+    """Ambil RSS resmi Ajel Indonesia, Inggris, dan Arab sebagai sumber tambahan."""
     collected = []
     successful_feeds = 0
 
     for language, config in AJEL_RSS_FEEDS.items():
-        if language != "id":
-            continue
         log.info("Mengambil RSS %s: %s", config["source"], config["url"])
 
         request = urllib.request.Request(
@@ -1730,31 +1746,32 @@ def write_news_json(news, feeds_checked):
 # ==========================================
 
 def main():
+    # API tetap mengambil edisi Indonesia karena section API telah divalidasi
+    # untuk bahasa tersebut. RSS resmi menambah edisi Inggris dan Arab.
+    api_articles = []
+    api_feeds_checked = 0
     try:
-        articles, feeds_checked = fetch_ajel_news()
-
-        if not articles:
-            log.warning(
-                "Ajel Wire API berhasil dihubungi tetapi tidak menghasilkan "
-                "berita yang lolos; mencoba RSS resmi sebagai fallback."
-            )
-            articles, feeds_checked = fetch_ajel_rss_news()
-
+        api_articles, api_feeds_checked = fetch_ajel_news()
     except Exception as error:
         log.exception("Pengambilan Ajel Wire API gagal: %s", error)
-        log.warning("Mencoba RSS resmi Ajel sebagai fallback...")
-        try:
-            articles, feeds_checked = fetch_ajel_rss_news()
-        except Exception as rss_error:
-            log.exception("Pengambilan RSS Ajel juga gagal: %s", rss_error)
-            log.error("news.json lama dipertahankan.")
+
+    try:
+        rss_articles, rss_feeds_checked = fetch_ajel_rss_news()
+    except Exception as rss_error:
+        log.exception("Pengambilan Ajel RSS gagal: %s", rss_error)
+        if not api_articles:
+            log.error("API dan seluruh RSS gagal; news.json lama dipertahankan.")
             raise SystemExit(1)
+        rss_articles, rss_feeds_checked = [], 0
 
-    # Hanya berita berbahasa Indonesia yang boleh masuk ke portal publik.
-    # Ini mencegah versi Inggris dari peristiwa sama menjadi kartu terpisah.
-    news = filter_indonesian_articles(articles)
+    articles = api_articles + rss_articles
+    feeds_checked = api_feeds_checked + rss_feeds_checked
+    if not articles:
+        log.error("Tidak ada berita Ajel yang berhasil diambil; news.json lama dipertahankan.")
+        raise SystemExit(1)
 
-    # Hilangkan URL yang benar-benar sama sebelum deduplikasi kemiripan.
+    # Artikel Inggris/Arab hanya tampil setelah naskah editorial Indonesia
+    # berhasil dibuat. Artikel mentah tidak ditampilkan sebagai kartu publik.
     unique_by_url = {}
     for article in articles:
         key = canonical_url(article.get("source_url", ""))
