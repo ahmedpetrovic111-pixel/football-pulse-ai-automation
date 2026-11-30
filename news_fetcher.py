@@ -1006,7 +1006,7 @@ def _find_article_body(value):
 def fetch_source_material(article):
     """
     Ambil bahan dari field body API atau halaman penerbit.
-    Tidak menyimpan teks sumber mentah ke news.json.
+    Diagnostik hanya mencatat status dan panjang teks, bukan isi artikel.
     """
     if not isinstance(article, dict):
         return ""
@@ -1014,33 +1014,46 @@ def fetch_source_material(article):
     for key in ("content_text", "content", "body", "article_body", "full_text"):
         value = clean_text(article.get(key) or "")
         if len(value) >= 10:
+            log.info(
+                "[SUMBER][API] %s | field=%s | karakter=%s",
+                article.get("source_url", ""), key, len(value)
+            )
             return value[:16000]
 
     source_url = article.get("source_url") or ""
     if not source_url.startswith("https://"):
+        log.info("[SUMBER][SKIP] URL sumber tidak valid: %s", source_url)
         return ""
 
     request = urllib.request.Request(
         source_url,
         headers={
             "Accept": "text/html,application/xhtml+xml",
+            "Accept-Language": "id,en;q=0.9,ar;q=0.8",
             "User-Agent": USER_AGENT
         },
         method="GET"
     )
     try:
-        with urllib.request.urlopen(request, timeout=15) as response:
-            raw = response.read(2_000_000)
+        with urllib.request.urlopen(request, timeout=20) as response:
+            status = getattr(response, "status", 200)
+            content_type = response.headers.get("Content-Type", "")
             charset = response.headers.get_content_charset() or "utf-8"
+            raw = response.read(2_000_000)
         page = raw.decode(charset, errors="replace")
+        log.info(
+            "[SUMBER][HTTP] %s | status=%s | type=%s | bytes=%s",
+            source_url, status, content_type[:80], len(raw)
+        )
     except Exception as error:
-        log.info("Tidak dapat mengambil isi sumber %s: %s", source_url, error)
+        log.warning("[SUMBER][HTTP-GAGAL] %s | %s", source_url, error)
         return ""
 
     scripts = re.findall(
-        r"<script[^>]*type=['\\\"]application/ld\\+json['\\\"][^>]*>(.*?)</script>",
+        r"<script\\b[^>]*type=['\\\"]application/ld\\+json['\\\"][^>]*>(.*?)</script>",
         page, flags=re.IGNORECASE | re.DOTALL
     )
+    jsonld_count = len(scripts)
     for script in scripts:
         try:
             structured = json.loads(html.unescape(script))
@@ -1048,30 +1061,48 @@ def fetch_source_material(article):
             continue
         body = _find_article_body(structured)
         if body:
+            log.info(
+                "[SUMBER][JSON-LD] %s | scripts=%s | karakter=%s",
+                source_url, jsonld_count, len(body)
+            )
             return body[:16000]
+    log.info(
+        "[SUMBER][JSON-LD-KOSONG] %s | scripts=%s",
+        source_url, jsonld_count
+    )
 
     article_match = re.search(
-        r"<article\\b[^>]*>(.*?)</article>",
+        r"<article\\b[^>]*>(.*?)</article\\s*>",
         page, flags=re.IGNORECASE | re.DOTALL
     )
     if article_match:
         fragment = re.sub(
-            r"<(script|style|nav|footer|header|aside)\\b[^>]*>.*?</\\1>",
+            r"<(script|style|nav|footer|header|aside)\\b[^>]*>.*?</\\1\\s*>",
             " ", article_match.group(1), flags=re.IGNORECASE | re.DOTALL
         )
         fragment = re.sub(r"<[^>]+>", " ", fragment)
         text_value = clean_text(fragment)
+        log.info(
+            "[SUMBER][ARTICLE] %s | karakter=%s",
+            source_url, len(text_value)
+        )
         if len(text_value) >= 10:
             return text_value[:16000]
+    else:
+        log.info("[SUMBER][ARTICLE-TIDAK-DITEMUKAN] %s", source_url)
 
     parser = ArticleTextParser()
     try:
         parser.feed(page)
-    except Exception:
+    except Exception as error:
+        log.warning("[SUMBER][PARSER-GAGAL] %s | %s", source_url, error)
         return ""
     text_value = clean_text(" ".join(parser.parts))
+    log.info(
+        "[SUMBER][PARSER] %s | karakter=%s",
+        source_url, len(text_value)
+    )
     return text_value[:16000] if len(text_value) >= 10 else ""
-
 
 def _parse_gemini_json(response_data):
     candidates = response_data.get("candidates") or []
