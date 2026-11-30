@@ -1,6 +1,6 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-11-30T18:24:10.369033+00:00",
+  "updated_at": "2026-11-30T18:24:55.470524+00:00",
   "total": 30,
   "sources_checked": 4,
   "articles": [
@@ -39,8 +39,8 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_title": "Akankah 'tarian terakhir' Cristiano Ronaldo terjadi bersama putranya di Al Nassr?",
-      "source_language": "id"
+      "source_language": "id",
+      "source_title": "Akankah 'tarian terakhir' Cristiano Ronaldo terjadi bersama putranya di Al Nassr?"
     },
     {
       "id": "c4560dab7a6da1b2",
@@ -468,8 +468,8 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_title": "Ronaldo Legenda Brasil: Uang Jadi Alasan Tinggalkan Barcelona",
-      "source_language": "id"
+      "source_language": "id",
+      "source_title": "Ronaldo Legenda Brasil: Uang Jadi Alasan Tinggalkan Barcelona"
     },
     {
       "id": "a5142a1290aa2432",
@@ -967,13 +967,13 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_title": "Liverpool kalahkan Manchester United 4-0 di pekan ke-11 Liga Inggris",
-      "source_language": "id"
+      "source_language": "id",
+      "source_title": "Liverpool kalahkan Manchester United 4-0 di pekan ke-11 Liga Inggris"
     },
     {
       "id": "05419ed2be3aab1b",
-      "title": "AC Milan menang telak 5-1 atas Frosinone di Liga Italia",
-      "summary": "AC Milan meraih kemenangan besar 5-1 atas Frosinone pada pekan ke-12 Liga Italia, membuat Milan kini mengoleksi 27 poin di posisi keempat klasemen.",
+      "title": "AC Milan Gilas Frosinone 5-1 di Liga Italia",
+      "summary": "AC Milan sukses mengamankan kemenangan meyakinkan 5-1 saat menjamu Frosinone dalam pertandingan pekan ke-12 kompetisi Liga Italia.",
       "related_clubs": [
         {
           "name": "AC Milan",
@@ -987,15 +987,25 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/images1-crop-amvMrRoj.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "AC Milan Gilas Frosinone 5-1 di Liga Italia",
+        "lead": "AC Milan sukses mengamankan kemenangan meyakinkan 5-1 saat menjamu Frosinone dalam pertandingan pekan ke-12 kompetisi Liga Italia.",
+        "paragraphs": [
+          "Kemenangan besar ini mendongkrak perolehan angka Rossoneri menjadi 27 poin, sekaligus menempatkan mereka di tangga keempat klasemen sementara. Posisi tersebut membuat Milan hanya terpaut satu angka saja dari Inter Milan yang menghuni peringkat ketiga dan dijadwalkan menghadapi Atalanta dalam rangkaian pekan yang sama.",
+          "Di sisi lain, kekalahan ini membuat Frosinone tertahan di posisi ketujuh klasemen dengan mengantongi total 20 poin.",
+          "Pesta gol Milan diawali dari gol bunuh diri pemain Frosinone, Gabriel Calfani, pada menit ke-4, yang kemudian digandakan oleh Gonzalo Ramos pada menit ke-19. Frosinone sempat membalas lewat Patrice Massini di menit ke-25, sebelum akhirnya Milan memperlebar keunggulan melalui Ardon Gashari pada menit ke-48, Alvado Cissé di menit ke-60, serta ditutup oleh gol kelima dari Christian Pulisic pada menit ke-68."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/g68zgd1cm"
       },
       "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_title": "AC Milan menang telak 5-1 atas Frosinone di Liga Italia",
+      "source_language": "id"
     },
     {
       "id": "019576e15efb1c67",
@@ -1036,8 +1046,8 @@
     },
     {
       "id": "2e4c55345f8b0d62",
-      "title": "Juventus Bungkam Venesia 4-0 di Liga Italia",
-      "summary": "Juventus meraih kemenangan telak 4-0 atas tamunya Venesia pada pekan ke-12 Liga Italia, sehingga mengumpulkan 21 poin.",
+      "title": "Juventus Gilas Venesia 4-0 Tanpa Balas di Liga Italia",
+      "summary": "Juventus sukses mengamankan kemenangan meyakinkan 4-0 saat menjamu Venesia pada pertandingan pekan ke-12 kompetisi Serie A.",
       "related_clubs": [
         {
           "name": "Juventus",
@@ -1051,15 +1061,26 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/HXu2V-SW4AA9cNi-crop-M6cw8c2f.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Juventus Gilas Venesia 4-0 Tanpa Balas di Liga Italia",
+        "lead": "Juventus sukses mengamankan kemenangan meyakinkan 4-0 saat menjamu Venesia pada pertandingan pekan ke-12 kompetisi Serie A.",
+        "paragraphs": [
+          "Meskipun paruh pertama laga ditutup tanpa adanya gol dari kedua kubu, skuad asuhan tuan rumah mengamuk dengan membobol gawang lawan sebanyak empat kali pada jalannya babak kedua.",
+          "Pemain asal Jerman, Nikolaus Woltemade, memecah kebuntuan lewat gol pembuka pada menit ke-53 yang kemudian disusul oleh torehan Teun Koopmeiners asal Belanda enam menit berselang.",
+          "Juan Cabal asal Kolombia memperbesar keunggulan pada menit ke-65 sebelum Randal Kolo Muani asal Prancis memastikan pesta gol ditutup pada menit ke-71.",
+          "Tambahan tiga angka ini membawa Juventus mengoleksi total 21 poin dan menempati posisi keenam, sedangkan Venesia tertahan di peringkat kedua dari bawah dengan perolehan enam poin."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/a7ulh0ocr"
       },
       "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_title": "Juventus Bungkam Venesia 4-0 di Liga Italia",
+      "source_language": "id"
     }
   ]
 }
