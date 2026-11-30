@@ -1,6 +1,6 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-11-30T18:39:21.527453+00:00",
+  "updated_at": "2026-11-30T18:40:07.967344+00:00",
   "total": 30,
   "sources_checked": 4,
   "articles": [
@@ -95,7 +95,7 @@
       "source": "Ajel English",
       "source_url": "https://english.ajel.sa/sports/a63ayqz5z",
       "published_at": "2026-11-30T16:19:35+00:00",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Aberdeen_Football_Stadium_on_Pittodrie_Street_-_geograph.org.uk_-_2079699.jpg/960px-Aberdeen_Football_Stadium_on_Pittodrie_Street_-_geograph.org.uk_-_2079699.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Dugouts_by_Wroxton_football_pitch_-_geograph.org.uk_-_3467766.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
       "language": "id",
       "source_language": "en",
       "status": "source_only",
@@ -116,10 +116,10 @@
       },
       "attribution_required": true,
       "license_source": "Ajel Official Syndication and Attribution Policy",
-      "image_credit": "Foto: Iain Lees · CC BY-SA 2.0 · Wikimedia Commons",
+      "image_credit": "Foto: Richard Green · CC BY-SA 2.0 · Wikimedia Commons",
       "image_license": "CC BY-SA 2.0",
       "image_license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Aberdeen_Football_Stadium_on_Pittodrie_Street_-_geograph.org.uk_-_2079699.jpg",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Dugouts_by_Wroxton_football_pitch_-_geograph.org.uk_-_3467766.jpg",
       "image_source": "Wikimedia Commons"
     },
     {
