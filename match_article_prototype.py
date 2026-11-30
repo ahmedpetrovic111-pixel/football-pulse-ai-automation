@@ -143,7 +143,7 @@ def verify_report(match, result, sources):
 
 def find_commons_stadium_photo():
     params = {"action":"query","format":"json","generator":"search",
-        "gsrsearch":'filetype:bitmap "Stadio Giuseppe Sinigaglia"',"gsrnamespace":6,
+        "gsrsearch":'filetype:bitmap "Stadio Sinigaglia Distinti 2025"',"gsrnamespace":6,
         "gsrlimit":15,"prop":"imageinfo","iiprop":"url|extmetadata","iiurlwidth":1200}
     url = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(params)
     try:
