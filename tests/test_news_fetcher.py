@@ -1,5 +1,8 @@
 import unittest
 import json
+import os
+import tempfile
+from unittest.mock import patch
 
 import news_fetcher
 
@@ -201,6 +204,31 @@ class FootballPulseClassificationTests(unittest.TestCase):
             "Premier League"
         )
 
+    def test_valid_gemini_article_is_published_automatically(self):
+        article = {"id": "auto-publish-1", "source_url": "https://example.com/story", "editorial_status": "insufficient_source_material"}
+        draft = {"title": "Judul berita", "lead": "L" * 90, "paragraphs": ["P" * 100, "Q" * 100]}
+        with patch.object(news_fetcher, "GEMINI_API_KEY", "test-key"), patch.object(news_fetcher, "fetch_source_material", return_value="S" * 600), patch.object(news_fetcher, "generate_editorial_draft", return_value=draft):
+            news_fetcher.prepare_editorial_drafts([article])
+        self.assertEqual(article["editorial_status"], "published")
+        self.assertEqual(article["editorial_content"], draft)
+
+    def test_insufficient_source_material_is_not_published(self):
+        article = {"id": "auto-publish-2", "source_url": "https://example.com/story", "editorial_status": "source_material_available_needs_review"}
+        with patch.object(news_fetcher, "GEMINI_API_KEY", "test-key"), patch.object(news_fetcher, "fetch_source_material", return_value="Too short"):
+            news_fetcher.prepare_editorial_drafts([article])
+        self.assertEqual(article["editorial_status"], "insufficient_source_material")
+        self.assertNotIn("editorial_content", article)
+
+    def test_existing_needs_review_drafts_migrate_to_published(self):
+        previous = {"articles": [{"id": "old-draft", "editorial_status": "needs_review", "editorial_content": {"title": "Judul lama", "lead": "L" * 80, "paragraphs": ["P" * 80, "Q" * 80]}}, {"id": "approved-old", "editorial_status": "approved", "editorial_content": {"title": "Judul disetujui", "lead": "L" * 80, "paragraphs": ["P" * 80, "Q" * 80]}}]}
+        with tempfile.TemporaryDirectory() as temp_dir:
+            previous_path = os.path.join(temp_dir, "news.json")
+            with open(previous_path, "w", encoding="utf-8") as handle:
+                json.dump(previous, handle)
+            current = [{"id": "old-draft"}, {"id": "approved-old"}]
+            news_fetcher.preserve_existing_editorials(current, previous_path)
+        self.assertEqual(current[0]["editorial_status"], "published")
+        self.assertEqual(current[1]["editorial_status"], "approved")
 
 if __name__ == "__main__":
     unittest.main()
