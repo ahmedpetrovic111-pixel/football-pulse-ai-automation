@@ -554,30 +554,54 @@ def _plain_metadata(value):
 
 def find_commons_image(article):
     """
-    Cari foto alternatif di Wikimedia Commons hanya jika lisensinya
-    mengizinkan penggunaan ulang komersial. Lisensi NC/ND ditolak.
+    Cari foto Wikimedia Commons dengan lisensi yang dapat digunakan ulang
+    secara komersial. Hasil wajib punya kecocokan konteks dengan berita;
+    foto lapangan generik atau hasil yang tidak relevan tidak digunakan.
     """
     clubs = article.get("related_clubs") or []
     club_names = [
         str(item.get("name", "")).strip()
         for item in clubs if isinstance(item, dict) and item.get("name")
     ]
-    source_title = str(article.get("source_title") or article.get("title") or "").strip()
+    source_title = str(
+        article.get("source_title") or article.get("title") or ""
+    ).strip()
+
     queries = []
     if club_names:
-        queries.append(f'"{club_names[0]}" football stadium')
+        queries.extend(
+            [f'"{club_names[0]}" football', f'"{club_names[0]}"']
+        )
     if source_title:
-        queries.append(source_title[:100])
-    queries.append("association football pitch")
+        queries.append(source_title[:120])
 
     accepted_prefixes = ("cc by", "cc0", "public domain", "pdm")
+    stop_words = {
+        "the", "and", "for", "with", "from", "after", "before", "over",
+        "under", "into", "onto", "their", "his", "her", "its", "they",
+        "them", "that", "this", "who", "what", "when", "where", "how",
+        "closer", "edges", "dream", "playing", "alongside", "son",
+        "exit", "defeat", "following", "match", "football", "soccer",
+        "news", "report", "latest", "in", "on", "at", "to", "of", "a",
+        "an", "is", "are", "was", "were", "be", "as", "by"
+    }
+
+    def words(value):
+        normalized = unicodedata.normalize("NFKD", value).casefold()
+        return {
+            token for token in re.findall(r"[a-z0-9]+", normalized)
+            if len(token) >= 3 and token not in stop_words
+        }
+
+    title_terms = words(source_title)
     api = "https://commons.wikimedia.org/w/api.php"
+    checked_titles = set()
 
     for query in queries[:3]:
         params = {
             "action": "query", "format": "json", "generator": "search",
             "gsrsearch": f"filetype:bitmap {query}", "gsrnamespace": 6,
-            "gsrlimit": 8, "prop": "imageinfo",
+            "gsrlimit": 12, "prop": "imageinfo",
             "iiprop": "url|extmetadata", "iiurlwidth": 960
         }
         request = urllib.request.Request(
@@ -588,11 +612,31 @@ def find_commons_image(article):
             with urllib.request.urlopen(request, timeout=15) as response:
                 payload = json.loads(response.read().decode("utf-8"))
         except Exception as error:
-            log.warning("Pencarian Wikimedia Commons gagal untuk '%s': %s", query, error)
+            log.warning(
+                "Pencarian Wikimedia Commons gagal untuk '%s': %s",
+                query, error
+            )
             continue
 
         pages = (payload.get("query") or {}).get("pages") or {}
         for page in pages.values():
+            page_title = str(page.get("title") or "")
+            if page_title in checked_titles:
+                continue
+            checked_titles.add(page_title)
+
+            # Relevansi dinilai dari nama klub atau kata bermakna pada judul
+            # sumber. Nama klub yang sama sudah cukup; tanpa klub, perlu
+            # sedikitnya dua kata kunci agar foto generik tidak lolos.
+            page_normalized = normalize_text(page_title.replace("_", " "))
+            club_match = any(
+                normalize_text(name) in page_normalized
+                for name in club_names if len(name.strip()) >= 3
+            )
+            title_overlap = title_terms & words(page_title.replace("_", " "))
+            if not club_match and len(title_overlap) < 2:
+                continue
+
             info_list = page.get("imageinfo") or []
             if not info_list:
                 continue
@@ -601,26 +645,38 @@ def find_commons_image(article):
             license_name = _plain_metadata(
                 (metadata.get("LicenseShortName") or {}).get("value")
             )
-            license_lower = license_name.lower()
-            if not any(license_lower.startswith(prefix) for prefix in accepted_prefixes):
+            license_lower = license_name.casefold()
+            if not any(
+                license_lower.startswith(prefix)
+                for prefix in accepted_prefixes
+            ):
                 continue
             if "noncommercial" in license_lower or "no derivatives" in license_lower:
                 continue
 
             image_url = info.get("thumburl") or info.get("url") or ""
             page_url = info.get("descriptionurl") or (
-                "https://commons.wikimedia.org/wiki/" + page.get("title", "").replace(" ", "_")
+                "https://commons.wikimedia.org/wiki/"
+                + page_title.replace(" ", "_")
             )
             if not image_url.startswith("https://") or not page_url.startswith("https://"):
                 continue
 
-            artist = _plain_metadata((metadata.get("Artist") or {}).get("value"))
-            credit = _plain_metadata((metadata.get("Credit") or {}).get("value"))
+            artist = _plain_metadata(
+                (metadata.get("Artist") or {}).get("value")
+            )
+            credit = _plain_metadata(
+                (metadata.get("Credit") or {}).get("value")
+            )
             author = artist or credit or "Kontributor Wikimedia Commons"
-            license_url = _plain_metadata((metadata.get("LicenseUrl") or {}).get("value"))
+            license_url = _plain_metadata(
+                (metadata.get("LicenseUrl") or {}).get("value")
+            )
             return {
                 "image_url": image_url,
-                "image_credit": f"Foto: {author} · {license_name} · Wikimedia Commons",
+                "image_credit": (
+                    f"Foto: {author} · {license_name} · Wikimedia Commons"
+                ),
                 "image_license": license_name,
                 "image_license_url": license_url,
                 "image_page_url": page_url,
@@ -628,7 +684,6 @@ def find_commons_image(article):
             }
 
     return None
-
 
 def add_fallback_images(articles):
     """Lengkapi foto artikel Ajel tanpa gambar dengan foto Commons berlisensi."""
