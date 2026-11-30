@@ -568,7 +568,7 @@ def find_commons_image(article):
         queries.append(f'"{club_names[0]}" football stadium')
     if source_title:
         queries.append(source_title[:100])
-    queries.append("association football stadium")
+    queries.append("association football pitch")
 
     accepted_prefixes = ("cc by", "cc0", "public domain", "pdm")
     api = "https://commons.wikimedia.org/w/api.php"
