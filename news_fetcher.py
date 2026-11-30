@@ -350,6 +350,55 @@ FOOTBALL_CONTEXT_KEYWORDS = [
 ]
 
 
+# Prioritas editorial 7.SPORT: berita sepak bola Eropa.
+# Artikel harus sudah lolos filter sepak bola umum dan filter pengecualian.
+EUROPEAN_FOOTBALL_KEYWORDS = [
+    # Kompetisi Eropa
+    "premier league", "english premier league", "laliga", "la liga",
+    "serie a", "bundesliga", "ligue 1", "championship",
+    "scottish premiership", "eredivisie", "primeira liga",
+    "liga portugal", "super lig", "jupiler pro league",
+    "uefa champions league", "champions league", "europa league",
+    "conference league", "uefa super cup", "uefa nations league",
+    "euro 2028", "european championship", "piala eropa",
+    "liga inggris", "liga spanyol", "liga italia", "liga jerman",
+    "liga prancis", "liga belanda", "liga portugal",
+    "liga konferensi eropa", "liga europa", "liga champions eropa",
+    "دوري أبطال أوروبا", "الدوري الأوروبي", "الدوري الإنجليزي",
+    "الدوري الإسباني", "الدوري الإيطالي", "الدوري الألماني",
+    "الدوري الفرنسي",
+
+    # Klub Eropa (termasuk di luar lima liga utama)
+    "arsenal", "chelsea", "liverpool", "manchester united",
+    "manchester city", "tottenham", "nottingham forest", "newcastle",
+    "aston villa", "everton", "brighton", "west ham", "fulham",
+    "crystal palace", "brentford", "bournemouth", "real madrid",
+    "barcelona", "atletico madrid", "atlético madrid", "sevilla",
+    "real sociedad", "villarreal", "real betis", "girona",
+    "inter milan", "internazionale", "ac milan", "juventus",
+    "napoli", "roma", "lazio", "atalanta", "fiorentina", "bologna",
+    "bayern munich", "bayern münchen", "borussia dortmund",
+    "bayer leverkusen", "rb leipzig", "eintracht frankfurt",
+    "paris saint-germain", "psg", "marseille", "monaco", "lyon",
+    "lille", "ajax", "psv", "feyenoord", "benfica", "porto",
+    "sporting cp", "celtic", "rangers", "galatasaray", "fenerbahce",
+    "fenerbahçe", "besiktas", "beşiktaş", "club brugge",
+    "olympiacos", "shakhtar donetsk", "dinamo zagreb",
+
+    # Negara/tim nasional Eropa
+    "england", "scotland", "wales", "northern ireland", "ireland",
+    "france", "germany", "spain", "italy", "portugal", "netherlands",
+    "holland", "belgium", "switzerland", "austria", "denmark",
+    "sweden", "norway", "finland", "poland", "croatia", "serbia",
+    "bosnia", "slovenia", "slovakia", "czech republic", "czechia",
+    "ukraine", "turkey", "romania", "greece", "hungary", "albania",
+    "georgia", "iceland", "montenegro", "north macedonia",
+    "timnas inggris", "timnas prancis", "timnas jerman",
+    "timnas spanyol", "timnas italia", "timnas portugal",
+    "timnas belanda", "timnas belgia", "timnas kroasia"
+]
+
+
 # ==========================================
 # UTILITAS TEKS, TANGGAL, DAN URL
 # ==========================================
@@ -1797,86 +1846,48 @@ def remove_similar_duplicates(articles, threshold=0.91,
 # PEMILIHAN BERITA BERIMBANG ANTAR KOMPETISI
 # ==========================================
 
+def is_european_football_article(article):
+    """True jika judul/isi artikel menunjukkan sepak bola Eropa."""
+    content = normalize_text(
+        f"{article.get('title', '')} {article.get('summary', '')}"
+    )
+    return contains_any(content, EUROPEAN_FOOTBALL_KEYWORDS)
+
+
 def select_balanced_news(articles, limit=MAX_NEWS):
     """
-    Pilih berita terbaru dengan distribusi kompetisi yang lebih seimbang.
-    Ini mencegah satu liga/sumber mendominasi 30 slot hanya karena
-    timestamp-nya lebih baru. Semua artikel tetap berasal dari sumber
-    yang lolos pemeriksaan izin dan filter sebelumnya.
+    Prioritaskan berita sepak bola Eropa untuk seluruh kuota 30 kartu.
+    Semua berita Eropa yang lolos filter dipilih lebih dahulu berdasarkan
+    waktu terbit terbaru. Sumber/kompetisi lain hanya mengisi slot tersisa
+    jika jumlah berita Eropa kurang dari batas.
     """
-    priority_categories = [
-        "Premier League",
-        "LaLiga",
-        "Serie A",
-        "Bundesliga",
-        "Ligue 1",
-        "UEFA Champions League",
-        "Europa League",
-        "Conference League",
-        "Africa Cup of Nations",
-        "CAF Champions League",
-        "AFC Champions League Elite",
-        "AFC Champions League Two",
-        "Liga 1 Indonesia",
-        "Tim Nasional",
-        "Sepak Bola Usia Muda",
-        "Berita Klub",
-        "Berita Pemain",
-        "Berita Sepak Bola"
-    ]
-
-    buckets = {}
-    for article in articles:
-        category = article.get("category") or "Berita Sepak Bola"
-        buckets.setdefault(category, []).append(article)
-
-    # Setiap bucket sudah mengikuti urutan terbaru karena input diurutkan
-    # berdasarkan tanggal publikasi sebelum fungsi ini dipanggil.
-    category_order = [
-        category for category in priority_categories if category in buckets
-    ]
-    category_order.extend(
-        category for category in buckets if category not in category_order
-    )
-
-    selected = []
-    selected_ids = set()
-    round_number = 0
-
-    # Ambil satu berita per kategori pada setiap putaran agar cakupan liga
-    # lebih merata, bukan mengambil 30 berita berurutan dari satu kategori.
-    while len(selected) < limit:
-        added_this_round = False
-
-        for category in category_order:
-            bucket = buckets.get(category, [])
-            if round_number < len(bucket) and len(selected) < limit:
-                article = bucket[round_number]
-                article_id = article.get("id") or article.get("source_url")
-                if article_id not in selected_ids:
-                    selected.append(article)
-                    selected_ids.add(article_id)
-                    added_this_round = True
-
-        if not added_this_round:
-            break
-        round_number += 1
-
-    # Jika ada kategori yang tidak masuk daftar prioritas atau slot tersisa,
-    # isi dengan artikel terbaru berikutnya tanpa mengulang artikel.
-    if len(selected) < limit:
-        for article in articles:
-            article_id = article.get("id") or article.get("source_url")
-            if article_id not in selected_ids:
-                selected.append(article)
-                selected_ids.add(article_id)
-                if len(selected) >= limit:
-                    break
-
-    selected.sort(
+    ordered = sorted(
+        articles,
         key=lambda item: date_timestamp(item.get("published_at", "")),
         reverse=True
     )
+
+    european = []
+    other = []
+    for article in ordered:
+        (european if is_european_football_article(article) else other).append(article)
+
+    selected = european[:limit]
+    european_selected = len(selected)
+
+    if len(selected) < limit:
+        selected_ids = {
+            article.get("id") or article.get("source_url")
+            for article in selected
+        }
+        for article in other:
+            article_id = article.get("id") or article.get("source_url")
+            if article_id in selected_ids:
+                continue
+            selected.append(article)
+            selected_ids.add(article_id)
+            if len(selected) >= limit:
+                break
 
     distribution = {}
     for article in selected:
@@ -1884,8 +1895,11 @@ def select_balanced_news(articles, limit=MAX_NEWS):
         distribution[category] = distribution.get(category, 0) + 1
 
     log.info(
-        "Distribusi %s berita terpilih: %s",
-        len(selected), json.dumps(distribution, ensure_ascii=False)
+        "Prioritas Eropa: %s berita Eropa dipilih dari %s kandidat; "
+        "%s slot diisi berita non-Eropa. Distribusi: %s",
+        european_selected, len(european),
+        len(selected) - european_selected,
+        json.dumps(distribution, ensure_ascii=False)
     )
     return selected
 
