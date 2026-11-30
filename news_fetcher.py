@@ -945,7 +945,7 @@ def has_substantial_source_material(article):
         or ""
     )
     material = clean_text(candidates)
-    return len(material) >= 500
+    return len(material) >= 10
 
 
 class ArticleTextParser(HTMLParser):
@@ -989,7 +989,7 @@ def _find_article_body(value):
     """Cari articleBody dalam JSON-LD tanpa mempercayai struktur tunggal."""
     if isinstance(value, dict):
         body = value.get("articleBody")
-        if isinstance(body, str) and len(clean_text(body)) >= 500:
+        if isinstance(body, str) and len(clean_text(body)) >= 10:
             return clean_text(body)
         for child in value.values():
             found = _find_article_body(child)
@@ -1013,7 +1013,7 @@ def fetch_source_material(article):
 
     for key in ("content_text", "content", "body", "article_body", "full_text"):
         value = clean_text(article.get(key) or "")
-        if len(value) >= 500:
+        if len(value) >= 10:
             return value[:16000]
 
     source_url = article.get("source_url") or ""
@@ -1061,7 +1061,7 @@ def fetch_source_material(article):
         )
         fragment = re.sub(r"<[^>]+>", " ", fragment)
         text_value = clean_text(fragment)
-        if len(text_value) >= 500:
+        if len(text_value) >= 10:
             return text_value[:16000]
 
     parser = ArticleTextParser()
@@ -1070,7 +1070,7 @@ def fetch_source_material(article):
     except Exception:
         return ""
     text_value = clean_text(" ".join(parser.parts))
-    return text_value[:16000] if len(text_value) >= 500 else ""
+    return text_value[:16000] if len(text_value) >= 10 else ""
 
 
 def _parse_gemini_json(response_data):
@@ -1111,7 +1111,7 @@ def generate_editorial_draft(article, source_material, api_key=None, model=None)
     """Buat naskah Indonesia dari bahan sumber; hasil selalu perlu review."""
     api_key = (api_key or GEMINI_API_KEY).strip()
     model = (model or GEMINI_MODEL).strip()
-    if not api_key or len(clean_text(source_material)) < 500:
+    if not api_key or len(clean_text(source_material)) < 10:
         return None
 
     prompt = f'''Anda adalah editor berita sepak bola profesional untuk 7.SPORT.
@@ -1225,7 +1225,7 @@ def prepare_editorial_drafts(news):
             continue
 
         material = fetch_source_material(article)
-        if len(material) < 500:
+        if len(material) < 10:
             article["editorial_status"] = "insufficient_source_material"
             continue
 
