@@ -1,6 +1,6 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-11-29T23:25:40.295073+00:00",
+  "updated_at": "2026-11-30T04:46:44.181012+00:00",
   "total": 30,
   "sources_checked": 2,
   "articles": [
@@ -365,8 +365,15 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/HYPBZtrXYAA1AN0-crop-cg4fao4Y.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "needs_review",
+      "editorial_content": {
+        "title": "Pyramids Kalahkan Maghreb Fes 2-0 di Liga Champions Afrika",
+        "lead": "Klub asal Mesir, Pyramids, sukses mengamankan kemenangan meyakinkan dengan skor 2-0 atas tamunya Maghreb Fes pada pertandingan pembuka Grup D ajang Liga Champions Afrika.",
+        "paragraphs": [
+          "Duel perdana penyisihan grup tersebut dilangsungkan di Stadion Pertahanan Udara yang terletak di Kairo. Melalui hasil positif ini, Pyramids berhasil mengamankan tiga angka pertama mereka di grup tersebut, sembari menantikan jalannya laga antara Al Hilal Sudan kontra Horoya Guinea.",
+          "Pada agenda pertandingan berikutnya di grup yang sama, Maghreb Fes dijadwalkan menjamu Al Hilal Sudan pada hari Sabtu. Sementara itu, Pyramids akan melakoni laga tandang menghadapi Horoya Guinea pada hari Minggu."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -392,8 +399,16 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/رونالدو-2-iqumUWjN.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "needs_review",
+      "editorial_content": {
+        "title": "Cristiano Ronaldo Junior Cetak Dua Gol dan Tiru Selebrasi Ikonik Ayahnya di Al Nassr",
+        "lead": "Cristiano Ronaldo Junior kembali mencuri perhatian setelah berhasil menyumbangkan dua gol untuk tim U-17 Al Nassr.",
+        "paragraphs": [
+          "Berdasarkan laporan dari berbagai media Spanyol, penampilan gemilang putra bintang Portugal tersebut diwarnai dengan aksi perayaan gol yang meniru gaya khas sang ayah.",
+          "Momen tersebut turut disorot oleh jurnalis asal Italia, Fabrizio Romano, yang membagikan potret Ronaldo Junior saat melakukan selebrasi ikonik tersebut setelah membobol gawang lawan.",
+          "Sebelum penampilan impresifnya di level klub junior ini, nama Ronaldo Junior juga sempat masuk dalam daftar 23 pemain timnas Portugal U-17 yang diumumkan oleh pelatih Filipe Ramos pada awal November lalu."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -419,8 +434,15 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/غوارديولا-roVMaBUF.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "needs_review",
+      "editorial_content": {
+        "title": "Pep Guardiola Pastikan Tidak Akan Pulang ke Barcelona",
+        "lead": "Pelatih asal Spanyol, Pep Guardiola, memastikan bahwa dirinya tidak akan pernah kembali untuk menangani Barcelona karena periode tugasnya di sana sudah selesai.",
+        "paragraphs": [
+          "Pernyataan tegas tersebut disampaikan Guardiola dan dikutip oleh jurnalis asal Italia yang juga pakar transfer, Fabrizio Romano, melalui majalah \"Bundesliga Magazine\". Ia menegaskan secara tersurat bahwa dirinya tidak akan kembali memimpin skuad Blaugrana sebagai juru taktik.",
+          "Sebelumnya, sejarah mencatat bahwa Barcelona merupakan tempat awal bagi Guardiola dalam meniti karier di dunia kepelatihan profesional. Selama menukangi klub asal Katalan tersebut dalam kurun waktu empat musim, ia sukses mempersembahkan seluruh gelar juara yang tersedia dan menorehkan prestasi yang sangat ikonik."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -450,8 +472,16 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/رونالدو-uEahrCxX.jpg",
       "language": "en",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "needs_review",
+      "editorial_content": {
+        "title": "Ronaldo Ungkap Alasan Finansial di Balik Kepindahannya dari Barcelona ke Inter Milan",
+        "lead": "Legenda sepak bola asal Brasil, Ronaldo Nazário, membeberkan bahwa faktor keuangan menjadi pemicu utamanya meninggalkan Barcelona pada tahun 1997 untuk bergabung dengan Inter Milan.",
+        "paragraphs": [
+          "Dalam siniar 'Stick to Football', Ronaldo menjelaskan bahwa klub raksasa Italia tersebut menyodorkan bayaran yang jauh lebih besar dibandingkan pendapatannya saat memperkuat Camp Nou. Inter Milan memberikan tawaran gaji empat kali lipat lebih tinggi dari yang ia terima di Barcelona.",
+          "Ronaldo merinci bahwa Barcelona sebelumnya merekrut dirinya dengan nilai 20 juta dan ia mendapatkan bagian yang layak dari jumlah tersebut. Saat itu, ia mengantongi dua juta euro per tahun di Barcelona, sedangkan Inter berani membayarnya delapan juta euro yang membuatnya memutuskan untuk pindah.",
+          "Selain membahas masa lalunya di level klub, Ronaldo turut mengenang skuad tim nasional Brasil yang menjuarai Piala Dunia 2002 sebagai tim terbaik yang pernah ia bela. Ia menyebut skuad tersebut memiliki kekuatan luar biasa karena diperkuat para pemain papan atas seperti Roberto Carlos, Ronaldinho, Rivaldo, Edmílson, dan Gilberto Silva."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Source: Ajel",
@@ -472,8 +502,16 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-lJNCpscB.jpg",
       "language": "en",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "needs_review",
+      "editorial_content": {
+        "title": "Tim Muda Arab Saudi Dinilai Punya Potensi Besar Menurut Pengamat",
+        "lead": "Pengamat sepak bola Hamad Al-Dubaikhi memberikan apresiasi terhadap penampilan tim nasional usia muda Arab Saudi yang dinilai tampil solid di lini belakang maupun depan.",
+        "paragraphs": [
+          "Dalam keterangannya kepada Al Arabiya FM, Al-Dubaikhi menyoroti peran penting staf pelatih dalam proses pemilihan pemain yang disesuaikan dengan kebutuhan tim serta kemampuan individu. Ia menilai skuad saat ini memiliki talenta yang menjanjikan, khususnya dalam transisi menyerang dan bertahan, serta berharap tim dapat melangkah lebih jauh di kompetisi.",
+          "Menurutnya, pengalaman dan rasa percaya diri para pemain akan semakin meningkat seiring keikutsertaan mereka di berbagai ajang. Kehadiran pelatih juga dinilai memudahkan pemantauan pemain yang dapat diandalkan pada masa mendatang, ditunjang dengan investasi pembinaan usia muda yang kian berkembang.",
+          "Al-Dubaikhi menyebutkan contoh klub Al-Ettifaq yang pendanaan sektor mudanya telah melampaui 22 juta riyal demi menghasilkan pemain berkualitas bagi tim utama. Secara keseluruhan, sektor pembinaan usia muda kini dikelola secara lebih profesional, sehingga peluang menemukan talenta unggul untuk masa depan semakin terbuka."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Source: Ajel",
