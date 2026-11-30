@@ -1,6 +1,6 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-11-30T19:23:18.619632+00:00",
+  "updated_at": "2026-11-30T19:31:25.017323+00:00",
   "total": 30,
   "sources_checked": 4,
   "articles": [
@@ -712,9 +712,9 @@
     },
     {
       "id": "01d8ff3359d0a534",
-      "title": "Barcelona Umumkan Lamine Yamal Absen di Liga Champions karena Cedera",
+      "title": "Barcelona Tanpa Lamine Yamal Kontra Sabah di Liga Champions",
       "source_title": "Barcelona Umumkan Lamine Yamal Absen di Liga Champions karena Cedera",
-      "summary": "Lamine Yamal dipastikan absen membela Barcelona melawan Sabah di Liga Champions, Rabu, akibat cedera ringan di pergelangan kaki kanannya.",
+      "summary": "Pemain sayap Barcelona, Lamine Yamal, dipastikan tidak dapat memperkuat timnya saat menghadapi Sabah dalam ajang Liga Champions pada Rabu mendatang karena mengalami masalah pada pergelangan kaki kanannya.",
       "related_clubs": [
         {
           "name": "Barcelona",
@@ -728,21 +728,30 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-10/لامين-يامال-3LvJcqVF.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Barcelona Tanpa Lamine Yamal Kontra Sabah di Liga Champions",
+        "lead": "Pemain sayap Barcelona, Lamine Yamal, dipastikan tidak dapat memperkuat timnya saat menghadapi Sabah dalam ajang Liga Champions pada Rabu mendatang karena mengalami masalah pada pergelangan kaki kanannya.",
+        "paragraphs": [
+          "Berdasarkan keterangan resmi klub asal Katalan tersebut, gangguan fisik yang dialami pemain berusia 19 tahun ini tergolong ringan. Keputusan memarkir Yamal diambil sebagai tindakan pencegahan agar ia bisa pulih tepat waktu untuk pertandingan Liga Spanyol melawan Deportivo La Coruña pada hari Minggu berikutnya.",
+          "Yamal diketahui mulai merasakan nyeri pada bagian pergelangan kakinya saat menjalani sesi pemanasan menjelang pertandingan melawan Villarreal. Walau sempat bermain penuh dalam laga yang dimenangkan Barcelona dengan skor 3-2 itu, tim medis akhirnya memutuskan untuk mengistirahatkannya pada pertandingan Eropa mendatang agar kondisinya tidak semakin memburuk.",
+          "Sebelumnya, pemain asal Spanyol ini tampil cemerlang dalam kemenangan atas Villarreal meskipun sempat gagal mencetak gol dari titik penalti pada awal pertandingan. Kontribusinya terlihat saat ia memberikan umpan matang yang berbuah gol penyeimbang oleh Fermín López serta mengirimkan umpan tumit yang berujung pada gol penentuan kemenangan oleh Eric García."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/f4anvypda"
       },
       "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id"
     },
     {
       "id": "2e41d52e50b64da5",
-      "title": "Cedera Ligamen Doi Picu Pertanyaan soal Hubungan Masalah Gigi dan Cedera Olahraga",
+      "title": "Cedera Ligamen Désiré Doué di PSG Picu Diskusi Soal Masalah Gigi",
       "source_title": "Cedera Ligamen Doi Picu Pertanyaan soal Hubungan Masalah Gigi dan Cedera Olahraga",
-      "summary": "Cedera ligamen anterior penyerang Paris Saint-Germain, Désiré Doué, memicu perdebatan soal kemungkinan kaitannya dengan cedera gigi yang dialaminya sebelumnya.",
+      "summary": "Penyerang Paris Saint-Germain, Désiré Doué, harus menepi akibat cedera ligamen anterior yang memunculkan pembahasan mengenai dugaan keterkaitan dengan masalah gigi yang sempat dialaminya.",
       "related_clubs": [
         {
           "name": "Paris Saint-Germain",
@@ -756,21 +765,31 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/ديزيري-دوي-MfEpjvMt.webp",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Cedera Ligamen Désiré Doué di PSG Picu Diskusi Soal Masalah Gigi",
+        "lead": "Penyerang Paris Saint-Germain, Désiré Doué, harus menepi akibat cedera ligamen anterior yang memunculkan pembahasan mengenai dugaan keterkaitan dengan masalah gigi yang sempat dialaminya.",
+        "paragraphs": [
+          "Doué mendapatkan masalah pada lututnya ketika melawan Nice usai menyumbangkan gol kedua bagi Paris Saint-Germain, yang membuatnya harus ditarik keluar lapangan. Situasi ini menambah daftar pemain PSG yang cedera setelah sebelumnya Khvicha Kvaratskhelia juga mengalami masalah serupa sekitar satu bulan sebelumnya.",
+          "Berdasarkan informasi RMC Sport, insiden tersebut muncul berselang beberapa hari usai Doué harus mencabut giginya akibat benturan melawan pemain Italia, Davide Frattesi, pada tanggal 12 November. Kondisi ini lantas memicu tanda tanya seputar potensi dampak masalah gigi terhadap kondisi fisik pemain.",
+          "Kend demikian, para ahli kesehatan gigi seperti Pascal Demarche dan Raphael Pétache menyatakan keraguan mereka dan menilai tidak terdapat kaitan langsung antara pencabutan gigi dengan robeknya ligamen. Mereka berpandangan bahwa cedera tersebut lebih dipengaruhi oleh faktor mekanis seperti posisi kaki serta tekanan berat badan, sementara pelindung gigi yang dipakai juga disebut tidak memicu perubahan signifikan pada tubuh atlet.",
+          "Pihak Paris Saint-Germain menyatakan bahwa sang penyerang mengalami robek ligamen dan dijadwalkan menjalani operasi sebelum penghujung November, yang kemudian dilanjutkan dengan proses pemulihan panjang."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/ktifkp132"
       },
       "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id"
     },
     {
       "id": "50e807b16fc1fb6c",
-      "title": "Tiga Pencuri Coba Bobol Rumah Pemain PSG Désiré Doué",
+      "title": "Rumah Gelandang PSG Désiré Doué Nyaris Disatroni Maling",
       "source_title": "Tiga Pencuri Coba Bobol Rumah Pemain PSG Désiré Doué",
-      "summary": "Rumah Désiré Doué, pemain Paris Saint-Germain, menjadi sasaran percobaan pencurian saat ia sedang berada di luar kota.",
+      "summary": "Kediaman milik penggawa Paris Saint-Germain, Désiré Doué, menjadi target aksi pembobolan ketika sang atlet sedang tidak berada di lokasi.",
       "related_clubs": [
         {
           "name": "Paris Saint-Germain",
@@ -784,15 +803,24 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/HDKkJT9hUS-1795385521-crop-upbA6e14.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Rumah Gelandang PSG Désiré Doué Nyaris Disatroni Maling",
+        "lead": "Kediaman milik penggawa Paris Saint-Germain, Désiré Doué, menjadi target aksi pembobolan ketika sang atlet sedang tidak berada di lokasi.",
+        "paragraphs": [
+          "Berdasarkan informasi yang dihimpun dari Le Parisien, sebanyak tiga orang pelaku kedapatan mencoba menyusup ke area taman kediaman Doué yang terletak di kawasan Yvelines. Meski sempat memanjat gerbang, para pelaku gagal membobol masuk ke dalam bangunan maupun merampas harta benda karena keburu kabur sebelum aparat kepolisian datang ke tempat kejadian.",
+          "Doué sendiri baru mengetahui insiden tersebut sesampainya ia di kediamannya sekembali dari pertandingan melawan Nice, di mana ia mendapati petugas keamanan sudah berjaga. Saksi mata menyebutkan bahwa para pelaku yang diduga berusia muda itu tampak berada di bawah pengaruh alkohol saat melancarkan percobaan pencurian tersebut.",
+          "Peristiwa kriminal ini datang bersamaan dengan musibah cedera robek ligamen anterior lutut yang diderita Doué dalam laga kontra Nice. Pihak klub menyatakan bahwa pemain asal Prancis tersebut harus segera menjalani tindakan operasi sebelum bulan ini berakhir dan diprediksi harus absen merumput hingga pengujung musim."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/vqcc9grp3"
       },
       "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id"
     },
     {
       "id": "212164f803bcdbcd",
@@ -869,9 +897,9 @@
     },
     {
       "id": "b6495f77316bec3e",
-      "title": "Manchester United Catat Pertahanan Terlemah di Liga Top Eropa dengan 34 Kebobolan",
+      "title": "Manchester United Pegang Rekor Pertahanan Terburuk di Lima Liga Top Eropa",
       "source_title": "Manchester United Catat Pertahanan Terlemah di Liga Top Eropa dengan 34 Kebobolan",
-      "summary": "Pertahanan Manchester United menjadi yang terburuk di lima liga top Eropa musim 2026-2027, setelah kebobolan 34 gol dalam 15 laga.",
+      "summary": "Manchester United mengalami musim 2026-2027 yang berat setelah lini belakang mereka tercatat sebagai yang paling rapuh di antara klub-klub dari lima liga utama Eropa.",
       "related_clubs": [
         {
           "name": "Manchester United",
@@ -885,21 +913,30 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/HXv8qqubkAEdSmo-aZAs90kq.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Manchester United Pegang Rekor Pertahanan Terburuk di Lima Liga Top Eropa",
+        "lead": "Manchester United mengalami musim 2026-2027 yang berat setelah lini belakang mereka tercatat sebagai yang paling rapuh di antara klub-klub dari lima liga utama Eropa.",
+        "paragraphs": [
+          "Klub berjuluk \"Setan Merah\" ini telah kemasukan 34 gol dari 15 pertandingan dalam berbagai ajang, yang menghasilkan rata-rata lebih dari dua kali kebobolan per pertandingan. Catatan negatif tersebut bertambah menyusul hasil negatif 0-4 saat bertandang ke markas Liverpool di Stadion Anfield pada hari Minggu malam. Dalam laga itu, skuad Manchester United sempat tertinggal jumlah pemain akibat kartu merah yang diterima Leni Yoro ketika pertandingan baru berjalan delapan menit.",
+          "Berdasarkan data kebobolan di liga top Eropa, posisi kedua tertburuk ditempati Crystal Palace dan Union Berlin yang sama-sama kemasukan 33 gol. Di bawah mereka, Sassuolo, Lens, Racing Santander, serta Villarreal mencatatkan 34 atau tepatnya 32 gol. Situasi ini menempatkan posisi Manchester United di tangga ke-19 klasemen sementara Liga Inggris atau menghuni zona dua terbawah.",
+          "Melihat kondisi tersebut, mantan pemain Manchester United, Gary Neville, menyampaikan kritik tajam terhadap kinerja barisan pertahanan tim. Melalui ulasannya di Sky Sports, Neville menyatakan keterkejutannya atas rentetan kesalahan yang terjadi dan mendesak klub agar segera merekrut pemain anyar pada bursa transfer Januari guna memperbaiki kualitas skuad serta menghindari ancaman degradasi."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/3p2j6hejx"
       },
       "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id"
     },
     {
       "id": "aea6db6b873607fb",
-      "title": "Setelah Yamal Gagal Penalti Lawan Villarreal, Flick Pertimbangkan Ubah Sistem Eksekutor Penalti Barcelona",
+      "title": "Flick Berencana Ubah Sistem Penalti Barcelona Usai Kegagalan Yamal",
       "source_title": "Setelah Yamal Gagal Penalti Lawan Villarreal, Flick Pertimbangkan Ubah Sistem Eksekutor Penalti Barcelona",
-      "summary": "Pelatih Barcelona Hansi Flick mempertimbangkan perubahan sistem pemilihan eksekutor penalti setelah Lamine Yamal gagal mengeksekusi penalti saat melawan Villarreal.",
+      "summary": "Pelatih Barcelona Hansi Flick berniat mengevaluasi ulang mekanisme penentuan algojo penalti klub setelah Lamine Yamal gagal menjalankan tugasnya saat menghadapi Villarreal.",
       "related_clubs": [
         {
           "name": "Villarreal",
@@ -917,15 +954,24 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-b0nZYZgN.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Flick Berencana Ubah Sistem Penalti Barcelona Usai Kegagalan Yamal",
+        "lead": "Pelatih Barcelona Hansi Flick berniat mengevaluasi ulang mekanisme penentuan algojo penalti klub setelah Lamine Yamal gagal menjalankan tugasnya saat menghadapi Villarreal.",
+        "paragraphs": [
+          "Dalam pertandingan lanjutan Liga Spanyol tersebut, Barcelona sempat tertinggal dua gol dan Yamal gagal memanfaatkan peluang penalti untuk memperkecil ketertinggalan. Meskipun demikian, Blaugrana mampu bangkit pada paruh kedua dengan mencetak tiga gol dan memastikan kemenangan 3-2, yang membawa mereka memimpin klasemen dengan keunggulan tiga poin atas Real Madrid.",
+          "Bagi Yamal, kegagalan di laga kontra Villarreal bukanlah yang pertama di ajang liga musim ini, setelah sebelumnya ia juga gagal saat melawan Racing Santander, meskipun sempat sukses ketika menghadapi Levante. Selama ini, Flick menyerahkan keputusan penentuan algojo penalti kepada para pemain serta staf pelatih di lapangan tanpa menetapkan nama khusus.",
+          "Menanggapi situasi ini, juru taktik asal Jerman tersebut membuka peluang untuk menetapkan sistem yang lebih terstruktur dan berencana untuk berdiskusi dengan Yamal serta Raphinha yang juga dinilai cakap dalam mengeksekusi penalti."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/x4z2zyu8s"
       },
       "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy"
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id"
     },
     {
       "id": "05419ed2be3aab1b",
