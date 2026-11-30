@@ -1,31 +1,116 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-11-30T18:23:22.918050+00:00",
+  "updated_at": "2026-11-30T18:24:10.369033+00:00",
   "total": 30,
   "sources_checked": 4,
   "articles": [
     {
-      "id": "1ae0cea8b4c59f94",
-      "title": "هل تكون «الرقصة الأخيرة» لكريستيانو رونالدو بجانب نجله جونيور في النصر؟",
-      "summary": "اقترب كريستيانو رونالدو، قائد النصر، خطوة جديدة من تحقيق أحد أحلامه المؤجلة في كرة القدم، بعدما انضم نجله كريستيانو رونالدو جونيور، البالغ 16 عاما، للمرة الأولى إلى تدريبات الفريق الأول، في خطوة تفتح…",
-      "related_clubs": [],
+      "id": "5479710e661ae9f4",
+      "title": "Peluang Cristiano Ronaldo Main Bareng Sang Putra di Al Nassr Makin Terbuka",
+      "summary": "Cristiano Ronaldo semakin mendekati cita-citanya untuk satu lapangan dengan anaknya setelah sang buah hati ikut berlatih bersama skuad utama klub Arab Saudi tersebut.",
+      "related_clubs": [
+        {
+          "name": "Al Nassr",
+          "slug": "al-nassr"
+        }
+      ],
       "category": "Berita Sepak Bola",
-      "source": "Ajel Sport (Arabic)",
-      "source_url": "https://ajel.sa/sports/q6ov4lvwu",
-      "published_at": "2026-11-30T17:30:55+00:00",
-      "image_url": "",
-      "language": "ar",
-      "source_language": "ar",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/qaegf3zmf",
+      "published_at": "2026-11-30T17:31:08.174000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/كريستيانو-رونالدو-جونيور-cbZY1zav.webp",
+      "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Peluang Cristiano Ronaldo Main Bareng Sang Putra di Al Nassr Makin Terbuka",
+        "lead": "Cristiano Ronaldo semakin mendekati cita-citanya untuk satu lapangan dengan anaknya setelah sang buah hati ikut berlatih bersama skuad utama klub Arab Saudi tersebut.",
+        "paragraphs": [
+          "Remaja berusia 16 tahun, Cristiano Ronaldo Jr., mendapat kesempatan berlatih dengan tim utama Al Nassr di markas klub yang berlokasi di Riyadh atas instruksi juru taktik asal Australia, Ange Postecoglou. Kesempatan ini menandai babak baru bagi sang anak setelah sebelumnya menempa kemampuan bersama tim junior Al Nassr.",
+          "Keinginan untuk merumput bersama anaknya di level profesional pernah disampaikan oleh sang bintang asal Portugal tersebut dalam sebuah wawancara pada Februari 2025. Pada usianya yang kini menginjak 41 tahun, faktor waktu menjadi tantangan utama bagi pemain senior tersebut untuk bisa mewujudkan momen bersejarah ini sebelum ia gantung sepatu.",
+          "Walaupun sudah mengikuti sesi latihan bersama skuad senior, Ronaldo Jr. belum diresmikan sebagai pemain profesional sehingga belum bisa langsung turun di pertandingan resmi. Berdasarkan laporan media Spanyol AS, penyerang muda itu masih harus melalui proses penandatanganan kontrak profesional sebelum bisa tampil mendampingi sang ayah di laga kompetitif.",
+          "Perjalanan karier Ronaldo Jr. sendiri dibangun melalui tahapan di berbagai akademi, mulai dari Juventus, Manchester United, hingga bergabung dengan akademi Al Nassr pada tahun 2023. Ia juga baru saja mencatatkan debut di timnas Portugal U-17 serta menunjukkan performa gemilang dengan mencetak dua gol untuk Al Nassr U-17 saat melawan Al Ittihad."
+        ]
+      },
       "attribution": {
-        "brand": "Ajel",
-        "text": "المصدر: صحيفة عاجل",
-        "url": "https://ajel.sa/sports/q6ov4lvwu"
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/qaegf3zmf"
       },
       "attribution_required": true,
-      "license_source": "Ajel Official Syndication and Attribution Policy"
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_title": "Akankah 'tarian terakhir' Cristiano Ronaldo terjadi bersama putranya di Al Nassr?",
+      "source_language": "id"
+    },
+    {
+      "id": "c4560dab7a6da1b2",
+      "title": "Peluang Cristiano Ronaldo Main Bareng Anaknya di Al-Nassr Semakin Dekat",
+      "summary": "Peluang Cristiano Ronaldo untuk mewujudkan impian tampil bersama putranya di lapangan hijau kini semakin mendekati kenyataan setelah sang anak mulai berlatih bersama tim utama Al-Nassr.",
+      "related_clubs": [
+        {
+          "name": "Al Nassr",
+          "slug": "al-nassr"
+        }
+      ],
+      "category": "Berita Sepak Bola",
+      "source": "Ajel English",
+      "source_url": "https://english.ajel.sa/sports/czpihg8nq",
+      "published_at": "2026-11-30T17:31:08+00:00",
+      "image_url": "",
+      "language": "id",
+      "source_language": "en",
+      "status": "source_only",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Peluang Cristiano Ronaldo Main Bareng Anaknya di Al-Nassr Semakin Dekat",
+        "lead": "Peluang Cristiano Ronaldo untuk mewujudkan impian tampil bersama putranya di lapangan hijau kini semakin mendekati kenyataan setelah sang anak mulai berlatih bersama tim utama Al-Nassr.",
+        "paragraphs": [
+          "Cristiano Ronaldo Jr., yang kini berusia 16 tahun, mendapat kesempatan berlatih bersama skuad utama Al-Nassr untuk pertama kalinya. Sesi latihan tersebut dipimpin oleh pelatih kepala asal Australia, Ange Postecoglou, di markas klub yang terletak di Riyadh.",
+          "Sebelumnya, keinginan untuk bermain bersama sang anak di level profesional pernah diungkapkan oleh sang penyerang Portugal dalam acara televisi Prancis \"Téléfoot\" pada Februari 2025. Kapten Al-Nassr yang kini berusia 41 tahun tersebut menyadari bahwa tantangan terbesar untuk mewujudkan rencana ini adalah faktor waktu dan durasi kariernya.",
+          "Kendati sudah mengikuti sesi latihan bersama tim senior, media Spanyol AS melaporkan bahwa sang penyerang muda belum meneken kontrak profesional. Hal tersebut membuat Ronaldo Jr. belum langsung memenuhi syarat untuk tampil dalam pertandingan resmi kompetisi bersama sang ayah.",
+          "Perjalanan karier Ronaldo Jr. mencakup masa-masa di akademi Juventus dan Manchester United sebelum bergabung dengan akademi Al-Nassr pada tahun 2023 hingga mencapai tim U-17. Selain itu, ia juga baru saja mencatatkan debut bersama tim nasional U-17 Portugal dalam kualifikasi Kejuaraan Eropa U-17."
+        ]
+      },
+      "attribution": {
+        "brand": "Ajel",
+        "text": "Source: Ajel",
+        "url": "https://english.ajel.sa/sports/czpihg8nq"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Official Syndication and Attribution Policy",
+      "source_title": "Cristiano Ronaldo edges closer to dream of playing alongside son at Al-Nassr"
+    },
+    {
+      "id": "cfac10344d2d1afe",
+      "title": "Timnas U-17 Arab Saudi Tersingkir Usai Takluk dari Belgia",
+      "summary": "Langkah tim nasional U-17 Arab Saudi dalam ajang Piala Dunia U-17 di Qatar harus terhenti di babak 32 besar menyusul kekalahan dua gol tanpa balas dari Belgia pada hari Senin di Aspire Academy 5 Stadium.",
+      "related_clubs": [],
+      "category": "Sepak Bola Usia Muda",
+      "source": "Ajel English",
+      "source_url": "https://english.ajel.sa/sports/a63ayqz5z",
+      "published_at": "2026-11-30T16:19:35+00:00",
+      "image_url": "",
+      "language": "id",
+      "source_language": "en",
+      "status": "source_only",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Timnas U-17 Arab Saudi Tersingkir Usai Takluk dari Belgia",
+        "lead": "Langkah tim nasional U-17 Arab Saudi dalam ajang Piala Dunia U-17 di Qatar harus terhenti di babak 32 besar menyusul kekalahan dua gol tanpa balas dari Belgia pada hari Senin di Aspire Academy 5 Stadium.",
+        "paragraphs": [
+          "Sebelum tersingkir, skuad muda Arab Saudi melaju ke fase gugur sebagai runner-up grup dengan koleksi enam poin, hasil dari kemenangan atas Prancis serta Haiti serta satu kekalahan dari Uruguay. Sementara itu, Belgia juga mengumpulkan enam poin di babak grup berkat kemenangan kontra Vietnam dan Selandia Baru serta kekalahan dari Mali.",
+          "Dalam pertandingan babak 32 besar tersebut, Yari Driesen memecah kebuntuan untuk Belgia pada menit ke-34 setelah memanfaatkan kesalahan di lini pertahanan Arab Saudi. Tertinggal satu gol, para pemain Arab Saudi berusaha keras membalas, namun lini belakang Belgia tetap solid hingga babak pertama usai.",
+          "Memasuki paruh kedua, Arab Saudi meningkatkan intensitas serangan untuk mencari gol penyeimbang, sementara Belgia memanfaatkan celah pertahanan lawan melalui skema serangan balik cepat. Pada menit ke-57, Xander Dierckx memperbesar keunggulan Belgia menjadi 2-0 di tengah dominasi permainan Arab Saudi, sekaligus memastikan kemenangan yang membawa wakil Eropa tersebut melaju ke babak 16 besar untuk menghadapi Italia."
+        ]
+      },
+      "attribution": {
+        "brand": "Ajel",
+        "text": "Source: Ajel",
+        "url": "https://english.ajel.sa/sports/a63ayqz5z"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Official Syndication and Attribution Policy",
+      "source_title": "Saudi Arabia exit U-17 World Cup after 2-0 defeat to Belgium"
     },
     {
       "id": "5e8e1391f5219bd8",
@@ -58,52 +143,6 @@
       "license_source": "Ajel Wire Usage and Attribution Policy",
       "source_language": "id",
       "source_title": "Timnas U-17 Arab Saudi tersingkir dari Piala Dunia usai kalah dari Belgia"
-    },
-    {
-      "id": "ae51edaef1786388",
-      "title": "بايرن ينصح جمال موسيالا بمغادرة ميونيخ للتعافي نفسيًا",
-      "summary": "نصحت إدارة نادي بايرن ميونيخ الألماني نجم الفريق جمال موسيالا بمغادرة مدينة ميونيخ لفترة مؤقتة، في محاولة لمساعدته على تجاوز الضغوط النفسية المصاحبة لفترة غيابه الطويلة عن الملاعب، بحسب ما ذكرته صحيفة «تي زد» الألمانية.",
-      "related_clubs": [],
-      "category": "Berita Sepak Bola",
-      "source": "Ajel Sport (Arabic)",
-      "source_url": "https://ajel.sa/sports/qphzwvnbd",
-      "published_at": "2026-11-30T12:43:00+00:00",
-      "image_url": "",
-      "language": "ar",
-      "source_language": "ar",
-      "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
-      "attribution": {
-        "brand": "Ajel",
-        "text": "المصدر: صحيفة عاجل",
-        "url": "https://ajel.sa/sports/qphzwvnbd"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Official Syndication and Attribution Policy"
-    },
-    {
-      "id": "efa6688a69c7bc63",
-      "title": "نزع السلاح وتأمين المساعدات يتصدران أهداف القوة الدولية في غزة",
-      "summary": "تتصدر إجراءات دعم استقرار البيئة الأمنية في غزة، والإشراف على عملية نزع السلاح، وتأمين إيصال المساعدات الإنسانية، والمساهمة في حماية المدنيين، مهام القوة الدولية في قطاع غزة.",
-      "related_clubs": [],
-      "category": "Berita Sepak Bola",
-      "source": "Ajel Sport (Arabic)",
-      "source_url": "https://ajel.sa/international/bp0jywdmg",
-      "published_at": "2026-11-30T12:25:00+00:00",
-      "image_url": "",
-      "language": "ar",
-      "source_language": "ar",
-      "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
-      "attribution": {
-        "brand": "Ajel",
-        "text": "المصدر: صحيفة عاجل",
-        "url": "https://ajel.sa/international/bp0jywdmg"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Official Syndication and Attribution Policy"
     },
     {
       "id": "701357186f691738",
@@ -239,38 +278,6 @@
       "source_title": "Damak dan Al-Jeel Bermain Imbang 2-2 di Liga Divisi Satu"
     },
     {
-      "id": "ec0bb3d3e6a2c29c",
-      "title": "Marwan Al-Yami Tegaskan Kesiapan Arab Saudi Tantang Belgia di Piala Dunia U-17",
-      "summary": "Bek tim nasional U-17 Arab Saudi, Marwan Al-Yami, menyatakan kesiapan skuadnya untuk menghadapi Belgia pada pertandingan babak 32 besar Piala Dunia U-17 2026 dengan ambisi merebut tiket lolos ke fase berikutnya.",
-      "related_clubs": [],
-      "category": "Tim Nasional",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/tqv5cgv62",
-      "published_at": "2026-11-29T21:16:41.171000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/مروان-اليامي-ucfs39cM.png",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Marwan Al-Yami Tegaskan Kesiapan Arab Saudi Tantang Belgia di Piala Dunia U-17",
-        "lead": "Bek tim nasional U-17 Arab Saudi, Marwan Al-Yami, menyatakan kesiapan skuadnya untuk menghadapi Belgia pada pertandingan babak 32 besar Piala Dunia U-17 2026 dengan ambisi merebut tiket lolos ke fase berikutnya.",
-        "paragraphs": [
-          "Pertandingan penentuan antara Arab Saudi dan Belgia dijadwalkan berlangsung pada Senin sore di Stadion Aspire Academy 5 dalam rangkaian babak 32 besar turnamen tersebut.",
-          "Dalam keterangannya usai sesi latihan utama, Al-Yami menyebut bahwa lawannya merupakan tim tangguh dengan deretan pemain berkualitas. Ia menyadari bahwa laga sistem gugur tidak memberikan ruang untuk melakukan kesalahan dan bertekad mengerahkan kemampuan terbaik demi membahagiakan para pendukung.",
-          "Langkah Arab Saudi ke babak gugur diraih dengan modal kepercayaan diri yang tinggi usai mengumpulkan enam poin di fase grup. Setelah menelan kekalahan pada laga pembuka dari Uruguay, tim asuhan tersebut bangkit melalui dua kemenangan beruntun atas Prancis dan Haiti."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/tqv5cgv62"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id",
-      "source_title": "Marwan Al-Yami: Siap Hadapi Belgia, Target Lolos ke Babak Berikutnya"
-    },
-    {
       "id": "7f5f4b100d313233",
       "title": "Arsenal dan Manchester City Berbagi Poin Usai Imbang 2-2",
       "summary": "Pertandingan sengit Liga Inggris antara Arsenal dan Manchester City berakhir dengan skor sama kuat 2-2 dalam duel penuh aksi yang diwarnai saling kejar gol hingga detik-detik akhir.",
@@ -389,43 +396,6 @@
       "source_title": "Pyramids Mesir kalahkan Maghreb Fès 2-0 di Liga Champions Afrika"
     },
     {
-      "id": "0b7e810a2dd29d8b",
-      "title": "Cristiano Ronaldo Junior Cetak Dua Gol dan Tiru Selebrasi Ikonik Ayahnya",
-      "summary": "Cristiano Ronaldo Junior kembali menjadi sorotan setelah berhasil melesakkan dua gol bagi skuad muda Al Nassr U-17.",
-      "related_clubs": [
-        {
-          "name": "Al Nassr",
-          "slug": "al-nassr"
-        }
-      ],
-      "category": "Sepak Bola Usia Muda",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/cj0v3wlti",
-      "published_at": "2026-11-28T09:47:27.458000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/رونالدو-2-iqumUWjN.jpg",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Cristiano Ronaldo Junior Cetak Dua Gol dan Tiru Selebrasi Ikonik Ayahnya",
-        "lead": "Cristiano Ronaldo Junior kembali menjadi sorotan setelah berhasil melesakkan dua gol bagi skuad muda Al Nassr U-17.",
-        "paragraphs": [
-          "Aksi gemilang tersebut diwarnai dengan perayaan gol yang memperagakan gaya khas sang ayah, sebagaimana diwartakan oleh berbagai media asal Spanyol.",
-          "Momen perayaan gol ikonik itu turut disebarluaskan oleh jurnalis asal Italia, Fabrizio Romano, melalui unggahan foto yang menampilkan Ronaldo Junior.",
-          "Sebelum penampilan impresif ini, pelatih tim nasional Portugal U-17, Filipe Ramos, sempat memanggil Ronaldo Junior untuk masuk ke dalam skuad berisi 23 pemain pada awal bulan November lalu."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/cj0v3wlti"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id",
-      "source_title": "Ronaldo Junior Cetak Dua Gol untuk Tim Junior Al Nassr, Rayakan dengan Gaya Sang Ayah"
-    },
-    {
       "id": "a5029fc2c764189c",
       "title": "Pep Guardiola Pastikan Tidak Akan Pulang ke Barcelona",
       "summary": "Pelatih asal Spanyol, Pep Guardiola, memastikan bahwa dirinya tidak akan pernah kembali untuk menangani Barcelona karena periode tugasnya di sana sudah selesai.",
@@ -460,6 +430,46 @@
       "license_source": "Ajel Wire Usage and Attribution Policy",
       "source_language": "id",
       "source_title": "Guardiola Tegaskan Tidak Akan Kembali Latih Barcelona"
+    },
+    {
+      "id": "0fcf95b9c34dcaf5",
+      "title": "Alasan Ronaldo Tinggalkan Barcelona Demi Inter Milan",
+      "summary": "Mantan penyerang tajam tim nasional Brasil, Ronaldo Nazario, membeberkan faktor finansial di balik kepindahannya dari Barcelona menuju Inter Milan pada tahun 1997.",
+      "related_clubs": [
+        {
+          "name": "Barcelona",
+          "slug": "barcelona"
+        },
+        {
+          "name": "Inter Milan",
+          "slug": "inter-milan"
+        }
+      ],
+      "category": "Berita Pemain",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/9m9kjmotk",
+      "published_at": "2026-11-28T06:39:14.807000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/رونالدو-uEahrCxX.jpg",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Alasan Ronaldo Tinggalkan Barcelona Demi Inter Milan",
+        "lead": "Mantan penyerang tajam tim nasional Brasil, Ronaldo Nazario, membeberkan faktor finansial di balik kepindahannya dari Barcelona menuju Inter Milan pada tahun 1997.",
+        "paragraphs": [
+          "Menurut pengakuan sang legenda sepak bola dalam siniar \"Stick to Football\", kubu Nerazzurri memberikan tawaran bayaran yang jauh lebih tinggi ketimbang yang ia dapatkan selama berkarier di Camp Nou. Ia menyebutkan bahwa Inter berani membayarnya delapan juta euro per tahun, atau empat kali lipat dari gaji lamanya yang sebesar dua juta euro per tahun.",
+          "Selain membahas masa lalu di level klub, peraih trofi Piala Dunia itu turut mengenang skuad tim nasional Brasil tahun 2002 sebagai tim terhebat yang pernah ia perkuat. Dirinya merasa skuad tersebut memiliki kekuatan kolektif yang luar biasa berkat kehadiran pemain-pemain hebat seperti Roberto Carlos, Ronaldinho, Rivaldo, Edmilson, serta Gilberto Silva."
+        ]
+      },
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/9m9kjmotk"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_title": "Ronaldo Legenda Brasil: Uang Jadi Alasan Tinggalkan Barcelona",
+      "source_language": "id"
     },
     {
       "id": "a5142a1290aa2432",
@@ -648,38 +658,6 @@
       "license_source": "Ajel Wire Usage and Attribution Policy",
       "source_language": "id",
       "source_title": "Al Ahly Mesir tunjuk Sami Qomsan sebagai pelatih sementara"
-    },
-    {
-      "id": "fb89075db1468e9e",
-      "title": "Hasil Lengkap Pekan Kelima Liga Champions Asia Elite 2026-2027 bagi Klub Saudi",
-      "summary": "Pekan kelima kompetisi Liga Champions Asia Elite musim 2026-2027 yang melibatkan wakil-wakil Arab Saudi tuntas digelar dengan catatan tiga kemenangan, satu hasil imbang, serta satu kekalahan.",
-      "related_clubs": [],
-      "category": "Berita Klub",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/ix1wlr1mu",
-      "published_at": "2026-11-25T02:41:38.433000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/الاتحاد-وباختاكور-nM6tIoNV.webp",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Hasil Lengkap Pekan Kelima Liga Champions Asia Elite 2026-2027 bagi Klub Saudi",
-        "lead": "Pekan kelima kompetisi Liga Champions Asia Elite musim 2026-2027 yang melibatkan wakil-wakil Arab Saudi tuntas digelar dengan catatan tiga kemenangan, satu hasil imbang, serta satu kekalahan.",
-        "paragraphs": [
-          "Rangkaian pertandingan tersebut menyajikan hasil positif bagi Al-Qadisiyah yang membungkam Shabab Al Ahli 5-1 untuk mengamankan peringkat kedua dengan 11 poin. Selain itu, Al-Nassr menaklukkan Al Sadd 2-1 sehingga naik ke posisi kelima dengan 9 poin dan menyimpan satu laga tunda, sementara Al-Ittihad mengatasi perlawanan Pakhtakor 2-0 untuk mengumpulkan 7 poin di tempat kesembilan.",
-          "Wakil Saudi lainnya, Al-Hilal, harus puas berbagi poin usai ditahan imbang 2-2 oleh Neftchi sehingga tetap berada di tangga ketiga dengan raihan 10 poin. Di sisi lain, Al-Ahli harus mengakui keunggulan Al Shamal 2-3 dan tertahan di peringkat ketujuh dengan mengantongi 8 poin.",
-          "Menyongsong laga pekan berikutnya, Al-Ittihad akan bertandang ke markas Al Wasl, Al-Qadisiyah menjamu Al Shamal, Al-Hilal menghadapi Al Ain di kandang, Al-Nassr melawat ke kandang Al Gharafa, dan Al-Ahli menjamu Shabab Al Ahli. Seluruh klub Saudi bertekad melanjutkan tren positif demi mengamankan tiket melaju ke babak 16 besar."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/ix1wlr1mu"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id",
-      "source_title": "Tiga Kemenangan, Satu Imbang, dan Satu Kekalahan Klub Saudi di Akhir Pekan Kelima Elite Asia"
     },
     {
       "id": "8a946a11dac959bb",
@@ -920,38 +898,6 @@
       "source_title": "Hari Ini, Al Nassr Hadapi Al Sadd Qatar di Liga Champions Asia"
     },
     {
-      "id": "d4763098009a8f36",
-      "title": "Pekan ke-12 Liga Divisi Satu Profesional Arab Saudi Resmi Dimulai Hari Ini",
-      "summary": "Rangkaian pertandingan pekan ke-12 Liga Divisi Satu Profesional sepak bola Arab Saudi resmi dimulai pada hari Senin ini, menyajikan duel krusial bagi tim-tim papan atas serta persaingan ketat menuju zona play-off.",
-      "related_clubs": [],
-      "category": "Saudi First Division",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/pjywr95aj",
-      "published_at": "2026-11-23T10:34:35.820000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-08/دوري-الدرجة-الأولي-دوري-يلو-Nh_LeDiF.png",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Pekan ke-12 Liga Divisi Satu Profesional Arab Saudi Resmi Dimulai Hari Ini",
-        "lead": "Rangkaian pertandingan pekan ke-12 Liga Divisi Satu Profesional sepak bola Arab Saudi resmi dimulai pada hari Senin ini, menyajikan duel krusial bagi tim-tim papan atas serta persaingan ketat menuju zona play-off.",
-        "paragraphs": [
-          "Peta persaingan klasemen sementara dipimpin oleh Al-Ula yang mengemas 28 poin dan menyimpan satu laga tunda. Mereka berada di depan Al-Jabalain yang mengoleksi 24 poin, Al-Wehda dengan 21 poin, serta Al-Najma di tangga keempat yang memiliki 19 poin dan unggul selisih gol atas Damak. Adapun Al-Zulfi menempati posisi keenam sebagai batas akhir zona play-off dengan 18 poin, disusul Al-Anwar di tempat ketujuh dengan 15 poin serta satu laga tunda, sementara Al-Saqr, Al-Adalah, dan Al-Tai mengisi peringkat berikutnya.",
-          "Agenda hari pertama pekan ini dibuka dengan dua pertandingan, mempertemukan Al-Jeel yang menjamu Al-Saqr serta lawatan Damak menghadapi Jeddah. Lanjutan kompetisi esok hari akan menyajikan empat partai menarik, termasuk duel papan atas antara Al-Jabalain kontra Al-Zulfi, Al-Raed versus Al-Okhdood, perjalanan tandang Al-Najma ke markas Al-Orobah, serta pertemuan Hajar melawan Al-Tai.",
-          "Rangkaian pertandingan pekan ini akan rampung pada hari Rabu melalui tiga laga penutup. Al-Wehda dijadwalkan bertandang ke markas Al-Bukayriyah, Al-Anwar bermain sebagai tuan rumah kala menjamu Al-Jandal, dan pemuncak klasemen Al-Ula akan melakoni laga di Madinah menghadapi Al-Adalah."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/pjywr95aj"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id",
-      "source_title": "Hari Ini, Pekan ke-12 Liga Divisi Satu Profesional Dimulai"
-    },
-    {
       "id": "212164f803bcdbcd",
       "title": "Werder Bremen Tempel Empat Besar Bundesliga Usai Bekuk Hamburg 3-0",
       "summary": "Werder Bremen sukses memangkas jarak dengan zona empat besar klasemen sementara Bundesliga setelah mengamankan kemenangan telak atas Hamburg.",
@@ -982,6 +928,74 @@
       "license_source": "Ajel Wire Usage and Attribution Policy",
       "source_language": "id",
       "source_title": "Werder Bremen Dekati Empat Besar Usai Kalahkan Hamburg 3-0 di Bundesliga"
+    },
+    {
+      "id": "b00fbfba17a570f9",
+      "title": "Liverpool Bungkam Manchester United Empat Gol Tanpa Balas di Anfield",
+      "summary": "Bermain di Stadion Anfield, Liverpool sukses meraih kemenangan telak 4-0 atas Manchester United dalam pertandingan puncak pekan ke-11 Liga Inggris.",
+      "related_clubs": [
+        {
+          "name": "Liverpool",
+          "slug": "liverpool"
+        },
+        {
+          "name": "Manchester United",
+          "slug": "manchester-united"
+        }
+      ],
+      "category": "Premier League",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/9prze0zvc",
+      "published_at": "2026-11-22T21:41:11.427000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-myD3_zbI.png",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Liverpool Bungkam Manchester United Empat Gol Tanpa Balas di Anfield",
+        "lead": "Bermain di Stadion Anfield, Liverpool sukses meraih kemenangan telak 4-0 atas Manchester United dalam pertandingan puncak pekan ke-11 Liga Inggris.",
+        "paragraphs": [
+          "Laga ini menjadi pertandingan perdana Manchester United di bawah arahan pelatih baru asal Argentina, Mauricio Pochettino. Tim tamu harus bermain dengan sepuluh orang setelah bek asal Prancis, Leny Yoro, diganjar kartu merah pada menit kedelapan.",
+          "Liverpool langsung memanfaatkan situasi tersebut dengan mencetak dua gol cepat melalui Dominik Szoboszlai pada menit kesepuluh dan Florian Wirtz pada menit ketiga belas. Keunggulan tuan rumah kemudian diperbesar oleh Rio Ngomouha pada menit ke-66 yang menorehkan sejarah sebagai pencetak gol termuda dalam duel kedua tim, sebelum Victor Muñoz menutup pesta gol lewat aksinya di menit ke-82.",
+          "Tambahan tiga poin membawa Liverpool naik ke posisi keempat klasemen sementara dengan perolehan 21 poin. Sebaliknya, Manchester United tertahan di peringkat ke-19 zona degradasi dengan koleksi delapan poin."
+        ]
+      },
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/9prze0zvc"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_title": "Liverpool kalahkan Manchester United 4-0 di pekan ke-11 Liga Inggris",
+      "source_language": "id"
+    },
+    {
+      "id": "05419ed2be3aab1b",
+      "title": "AC Milan menang telak 5-1 atas Frosinone di Liga Italia",
+      "summary": "AC Milan meraih kemenangan besar 5-1 atas Frosinone pada pekan ke-12 Liga Italia, membuat Milan kini mengoleksi 27 poin di posisi keempat klasemen.",
+      "related_clubs": [
+        {
+          "name": "AC Milan",
+          "slug": "ac-milan"
+        }
+      ],
+      "category": "Serie A",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/g68zgd1cm",
+      "published_at": "2026-11-22T20:14:14.402000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/images1-crop-amvMrRoj.jpg",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/g68zgd1cm"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
     },
     {
       "id": "019576e15efb1c67",
@@ -1019,6 +1033,33 @@
       "license_source": "Ajel Wire Usage and Attribution Policy",
       "source_language": "id",
       "source_title": "Hull City kalahkan Brighton 2-0 lewat gol di masa injury time"
+    },
+    {
+      "id": "2e4c55345f8b0d62",
+      "title": "Juventus Bungkam Venesia 4-0 di Liga Italia",
+      "summary": "Juventus meraih kemenangan telak 4-0 atas tamunya Venesia pada pekan ke-12 Liga Italia, sehingga mengumpulkan 21 poin.",
+      "related_clubs": [
+        {
+          "name": "Juventus",
+          "slug": "juventus"
+        }
+      ],
+      "category": "Serie A",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/a7ulh0ocr",
+      "published_at": "2026-11-22T14:28:19.157000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/HXu2V-SW4AA9cNi-crop-M6cw8c2f.jpg",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/a7ulh0ocr"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
     }
   ]
 }
