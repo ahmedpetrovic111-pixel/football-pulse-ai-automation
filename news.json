@@ -1,6 +1,6 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-11-30T17:09:50.727685+00:00",
+  "updated_at": "2026-11-30T17:10:57.411665+00:00",
   "total": 30,
   "sources_checked": 2,
   "articles": [
@@ -722,8 +722,16 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-6KGULkep.png",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Al Nassr Tundukkan Al Sadd 2-1 di Liga Champions Asia Elite",
+        "lead": "Bermain di Stadion Al Awwal Park, Riyadh, Al Nassr sukses mengamankan kemenangan tipis 2-1 atas tim tamu Al Sadd Qatar dalam lanjutan pekan kelima Liga Champions Asia Elite musim 2026-2027.",
+        "paragraphs": [
+          "Sang kapten, Cristiano Ronaldo, membawa tuan rumah memimpin lebih dahulu ketika pertandingan berjalan 13 menit. Namun, Al Sadd mampu merespons dan menyamakan skor sembilan menit berselang melalui aksi Mohamed Waad.",
+          "Memasuki paruh kedua, tepatnya pada menit ke-52, Joao Felix mencetak gol penentu kemenangan bagi Al Nassr yang memastikan raihan tiga poin di kandang.",
+          "Tambahan angka ini membuat Al Nassr mengoleksi total 9 poin dari satu pertandingan tunda dan bertengger di peringkat kelima, sedangkan Al Sadd tertahan di posisi ke-14 dengan perolehan dua poin dalam fase liga turnamen ini."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -744,8 +752,16 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/1000019664-crop-gLuJt7Kn.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Al-Ettifaq Taklukkan Ajman dan Amankan Puncak Klasemen Grup C",
+        "lead": "Al-Ettifaq sukses membawa pulang kemenangan tipis 2-1 saat bertamu ke markas Ajman di Stadion Rashid bin Saeed dalam lanjutan pekan keempat Grup C Liga Champions Teluk.",
+        "paragraphs": [
+          "Tim tamu langsung unggul cepat ketika pertandingan baru berjalan empat menit melalui aksi Sultan Haroun. Tuan rumah Ajman kemudian berhasil menyamakan kedudukan pada menit ke-24 lewat gol yang dicetak oleh Victor Henrique.",
+          "Jelang babak pertama berakhir atau tepatnya pada menit ke-46, Sultan Haroun kembali mencatatkan namanya di papan skor untuk membawa Al-Ettifaq kembali memimpin sekaligus memastikan kemenangan timnya.",
+          "Tambahan tiga poin ini membuat Al-Ettifaq bertengger di puncak klasemen sementara Grup C dengan raihan sembilan poin, sedangkan Ajman tertahan di peringkat ketiga dengan koleksi enam poin. Pada laga pekan kelima berikutnya, Al-Ettifaq dijadwalkan bertanding melawan wakil Kuwait, Kazma, pada 8 Desember."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -766,8 +782,16 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/1000019663-crop-mkbPlf9A.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Neom Takluk 2-3 dari Al Duhail di Liga Champions Klub Teluk",
+        "lead": "Klub asal Arab Saudi, Neom, harus menelan kekalahan tipis saat bertandang menghadapi wakil Qatar, Al Duhail, dalam lanjutan pekan keempat ajang Liga Champions Klub Teluk.",
+        "paragraphs": [
+          "Pertandingan yang mempertemukan kedua tim tersebut berlangsung di Stadion Abdullah bin Khalifa, Doha, dan berakhir dengan skor akhir 3-2 untuk kemenangan Al Duhail.",
+          "Berkat kemenangan di kandang ini, Al Duhail sukses menguasai puncak klasemen sementara Grup A dengan perolehan sembilan poin, sedangkan Neom berada tepat di bawahnya pada peringkat kedua dengan mengantongi enam poin.",
+          "Selepas hasil pertandingan ini, Neom dijadwalkan melakoni laga pekan kelima turnamen dengan bertandang ke markas klub asal Yaman, Syabab Hadramaut, pada tanggal 9 Desember mendatang."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -793,8 +817,15 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-p45aeyfr.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Gol Salto Joao Felix Pastikan Kemenangan Al Nassr Atas Al Sadd",
+        "lead": "Al Nassr sukses mengamankan kemenangan tipis 2-1 saat menjamu Al Sadd dalam pertandingan pekan kelima fase grup wilayah barat Liga Champions Asia elite di Stadion Al Awwal Park, Riyadh.",
+        "paragraphs": [
+          "Cristiano Ronaldo membawa tuan rumah memimpin lebih dulu melalui eksekusi penalti kaki kanan pada menit ke-13, sebelum Al Sadd menyamakan skor sembilan menit berselang lewat sepakan kaki kiri Mohammed Waad dari dalam kotak penalti menyambut umpan Akram Afif. Al Nassr sempat mencetak gol kedua melalui Ronaldo pada menit ke-35, namun dianulir oleh VAR, sementara Al Sadd harus bermain dengan sepuluh orang setelah Mohammed Waad diganjar kartu merah langsung menjelang akhir babak pertama.",
+          "Keunggulan jumlah pemain tersebut dimanfaatkan dengan baik oleh Al Nassr usai jeda, di mana Joao Felix mencetak gol penentu kemenangan pada menit ke-52 lewat tendangan salto indah memanfaatkan umpan sundulan Angelo Gabriel. Tambahan tiga poin ini membawa Al Nassr naik ke peringkat kelima klasemen grup wilayah barat dengan koleksi 9 poin, sedangkan Al Sadd tertahan di posisi keempat dengan raihan dua poin."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
@@ -815,7 +846,7 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-gWpwzqEb.jpg",
       "language": "en",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
+      "editorial_status": "generation_failed",
       "editorial_content": null,
       "attribution": {
         "brand": "صحيفة عاجل",
@@ -837,8 +868,16 @@
       "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-rAtVyVj5.jpg",
       "language": "id",
       "status": "source_only",
-      "editorial_status": "insufficient_source_material",
-      "editorial_content": null,
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "CAF Hormati Keputusan CAS Kembalikan Gelar Piala Afrika 2025 ke Senegal",
+        "lead": "Konfederasi Sepak Bola Afrika (CAF) secara resmi menyatakan sikap untuk menghormati dan siap menjalankan putusan Pengadilan Arbitrase Olahraga (CAS) yang memulihkan status Senegal sebagai juara Piala Afrika 2025.",
+        "paragraphs": [
+          "Berdasarkan putusan CAS, ketetapan Komite Banding tertanggal 17 Maret 2026 yang sebelumnya memberikan gelar kepada Maroko resmi dibatalkan. Pengadilan mengembalikan keputusan Komite Disiplin yang mengesahkan kemenangan 1-0 Senegal atas Maroko lewat babak tambahan waktu pada laga final.",
+          "Partai puncak yang berlangsung pada 18 Januari 2026 tersebut sempat diwarnai drama, termasuk kegagalan penalti gaya Panenka oleh pemain Maroko, Ibrahim Diaz, di akhir waktu normal, serta aksi protes pemain Senegal yang sempat meninggalkan lapangan sebelum kembali melanjutkan pertandingan.",
+          "Sebelum putusan CAS diumumkan, sempat muncul protes dari Federasi Sepak Bola Maroko terkait dugaan komunikasi antara salah satu hakim perkara dengan Ketua Federasi Sepak Bola Senegal, yang kemudian langsung dibantah oleh pihak Senegal."
+        ]
+      },
       "attribution": {
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
