@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse, html, json, os, re, sys, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
+from ai_provider_fallback import generate_with_fallback
 
 FIXTURES_URL = "https://raw.githubusercontent.com/ahmedpetrovic111-pixel/football-pulse-ai-automation/main/fixtures.json"
 OUTPUT = Path("match_news_drafts.json")
@@ -137,10 +138,6 @@ def verify_report(match, result, sources):
         problems.append("Sumber resmi klub/kompetisi belum ditemukan di referensi Gemini.")
     if not independent:
         problems.append("Sumber media independen belum ditemukan di referensi Gemini.")
-    if not clean(article.get("title")) or not clean(article.get("lead")):
-        problems.append("Judul atau lead artikel kosong.")
-    if not isinstance(article.get("paragraphs"),list) or len(article.get("paragraphs",[])) < 2:
-        problems.append("Artikel belum memiliki minimal dua paragraf.")
     return problems
 
 def find_commons_stadium_photo():
@@ -188,13 +185,29 @@ def main():
     match = load_match(args.match_id)
     print("Match found:",(match.get("homeTeam") or {}).get("name"),(match.get("score") or {}).get("fullTime"),(match.get("awayTeam") or {}).get("name"))
     generation_error = ""
+    provider_attempts = []
+    selected_provider = ""
+    article = {}
     try:
         report, sources, search_html = gemini_grounded_report(match)
         problems = verify_report(match,report,sources)
+        if not problems:
+            article, selected_provider, provider_attempts = generate_with_fallback(
+                match,
+                report.get("match_facts") or {},
+                sources,
+                report.get("article") or {},
+            )
+            if not clean(article.get("title")) or not clean(article.get("lead")):
+                problems.append("Judul atau lead artikel kosong.")
+            if not isinstance(article.get("paragraphs"),list) or len(article.get("paragraphs",[])) < 2:
+                problems.append("Artikel belum memiliki minimal dua paragraf.")
     except Exception as exc:
-        report, sources, search_html = {}, [], ""
-        generation_error = clean(exc)[:1200]
-        problems = ["Gemini belum berhasil membuat artikel; draft ditahan untuk pemeriksaan ulang."]
+        report, sources, search_html = locals().get("report", {}), locals().get("sources", []), locals().get("search_html", "")
+        generation_error = clean(exc)[:1600]
+        if not problems if "problems" in locals() else True:
+            problems = ["Riset fakta atau penulisan AI belum berhasil; draft ditahan untuk pemeriksaan ulang."]
+        provider_attempts = locals().get("provider_attempts", [])
     photo = find_commons_stadium_photo()
     if not photo:
         problems.append("Foto stadion Sinigaglia berlisensi CC0/CC BY/Public Domain belum ditemukan; tanpa foto.")
@@ -203,7 +216,8 @@ def main():
         "editorial_status":"held_for_review" if problems else "draft_ready_for_human_review",
         "hold_reasons":problems,"generation_error":generation_error,
         "verified_facts":report.get("match_facts") or {},
-        "editorial_content":report.get("article") or {},"sources":sources,"photo":photo,
+        "editorial_content":article,"selected_ai_provider":selected_provider,
+        "ai_provider_attempts":provider_attempts,"sources":sources,"photo":photo,
         "google_search_suggestion_html":search_html,
         "publication_note":"PROTOTYPE ONLY. Tidak diterbitkan ke news.json atau situs publik."
     }
