@@ -232,6 +232,9 @@ def verify_report(match, result, sources, detail=None):
         problems.append("Nama tim tamu tidak cocok dengan fixtures.json.")
     if facts.get("score_home") != score.get("home") or facts.get("score_away") != score.get("away"):
         problems.append("Skor riset tidak cocok dengan fixtures.json.")
+    verification_notes = clean(facts.get("verification_notes")).casefold()
+    if any(word in verification_notes for word in ("berbeda", "perbedaan", "discrepancy", "conflicting", "konflik")):
+        problems.append("Ada perbedaan fakta antar sumber; perlu pemeriksaan editor sebelum artikel dibuat.")
 
     detail = detail or {}
     expected_venue = clean(detail.get("venue"))
@@ -305,7 +308,7 @@ def verify_source_pages(match, sources):
     away_keys = [away_obj.get("name", ""), away_obj.get("shortName", "")]
     score = (match.get("score") or {}).get("fullTime") or {}
     score_pattern = re.compile(
-        rf"(?<!\\d){int(score.get('home') or 0)}\\s*[-–:]\\s*{int(score.get('away') or 0)}(?!\\d)"
+        rf"(?<!\d){int(score.get('home') or 0)}\s*[-–:]\s*{int(score.get('away') or 0)}(?!\d)"
     )
     checked = []
     for source in sources:
