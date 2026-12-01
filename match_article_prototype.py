@@ -76,7 +76,7 @@ def groq_grounded_report(match, detail):
         {
             "scorer": ((g.get("scorer") or {}).get("name") or ""),
             "team": ((g.get("team") or {}).get("name") or ""),
-            "minute": g.get("minute"),
+            "minute": (str(g.get("minute")) + (("+" + str(g.get("injuryTime"))) if g.get("injuryTime") else "")) if g.get("minute") is not None else "",
             "injuryTime": g.get("injuryTime"),
             "type": g.get("type"),
         }
@@ -162,7 +162,7 @@ Skor feed 7.SPORT: {score.get("home")}-{score.get("away")}
 Kompetisi: {competition}
 Tanggal UTC: {match.get("utcDate", "")}
 
-Verifikasi skor, pencetak gol, menit gol, stadion, dan peristiwa penting.
+Verifikasi skor, pencetak gol, menit gol, stadion, dan peristiwa penting. Untuk setiap gol, sertakan nama tim pencetak gol pada field team; menit tambahan ditulis seperti 45+2.
 Jangan menebak, mengarang statistik/kutipan, atau menggunakan pengetahuan
 sendiri bila fakta tidak ditemukan. Jika sumber resmi berbeda tentang menit gol,
 kosongkan menit yang diperselisihkan dan jelaskan perbedaannya di verification_notes.
@@ -174,7 +174,7 @@ Kembalikan JSON saja:
 {{
  "match_facts": {{
   "home_team":"", "away_team":"", "score_home":0, "score_away":0,
-  "venue":"", "goals":[{{"scorer":"","minute":""}}],
+  "venue":"", "goals":[{{"scorer":"","team":"","minute":0}}],
   "key_events":[], "verification_notes":""
  }},
  "article": {{"title":"","lead":"","paragraphs":["",""]}}
@@ -250,7 +250,7 @@ def verify_report(match, result, sources, detail=None):
             expected = sorted(
                 (_normal_team((g.get("scorer") or {}).get("name")),
                  _normal_team((g.get("team") or {}).get("name")),
-                 str(g.get("minute") if g.get("minute") is not None else ""))
+                 str(g.get("minute") if g.get("minute") is not None else "") + (("+" + str(g.get("injuryTime"))) if g.get("injuryTime") else ""))
                 for g in expected_goals
             )
             reported = sorted(
