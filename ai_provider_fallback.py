@@ -109,7 +109,8 @@ def generate_with_groq(
             {"role": "user", "content": prompt},
         ],
         "temperature": 0.2,
-        "max_tokens": 1800,
+        "max_completion_tokens": 1800,
+        "reasoning_effort": "low",
     }
     try:
         data = _request_json(
