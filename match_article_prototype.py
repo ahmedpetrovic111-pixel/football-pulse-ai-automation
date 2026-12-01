@@ -90,7 +90,7 @@ Data pertandingan dari API sepak bola (jadikan acuan skor dan daftar gol, bukan 
 {json.dumps({'venue': detail.get('venue'), 'goals': known_goals}, ensure_ascii=False)}
 Cari dan buka minimal satu sumber resmi klub/kompetisi serta satu media olahraga independen kredibel.
 Cocokkan hasil pertandingan. Jangan membuat URL, nama sumber, fakta, kutipan, atau statistik.
-Jika tidak dapat menemukan dua kategori sumber yang benar-benar relevan, tulis sumber yang ditemukan saja dan kosongkan fakta yang belum terverifikasi.
+Temukan minimal satu sumber resmi dan minimal satu sumber independen. Usahakan dua media independen. Jika menit gol berbeda antar sumber, isi minute dengan string kosong untuk gol yang diperselisihkan dan jelaskan sumber mana yang berbeda. Jangan menyamakan menit yang berbeda.
 Buat artikel orisinal Bahasa Indonesia hanya dari fakta yang dapat didukung sumber.
 Kembalikan JSON saja:
 {{
@@ -260,8 +260,14 @@ def verify_report(match, result, sources, detail=None):
             )
             if reported != expected:
                 problems.append("Nama tim, pencetak gol, atau menit gol tidak cocok dengan data detail.")
-    elif isinstance(reported_goals, list) and reported_goals:
-        problems.append("Riset mencantumkan pencetak gol padahal data detail tidak menyediakan daftar gol.")
+    elif isinstance(reported_goals, list):
+        expected_count = int(score.get("home") or 0) + int(score.get("away") or 0)
+        if len(reported_goals) != expected_count:
+            problems.append("Jumlah pencetak gol tidak sama dengan jumlah gol pada skor akhir.")
+        if any(not clean(g.get("scorer")) or not clean(g.get("team")) for g in reported_goals if isinstance(g, dict)):
+            problems.append("Nama pencetak gol atau tim tidak lengkap.")
+        if any(not isinstance(g, dict) for g in reported_goals):
+            problems.append("Format daftar pencetak gol tidak valid.")
 
     official_domains = (
         "premierleague.com", "laliga.com", "legaseriea.it", " bundesliga.com",
@@ -269,7 +275,7 @@ def verify_report(match, result, sources, detail=None):
     )
     independent_domains = (
         "bbc.co.uk", "reuters.com", "apnews.com", "espn.com", "skysports.com",
-        "theguardian.com", "football-italia.net", "theathletic.com", "fourfourtwo.com",
+        "theguardian.com", "football-italia.net", "theathletic.com", "fourfourtwo.com", "foxsports.com", "footballwebpages.co.uk", "worldfootball.net",
     )
     domains = set()
     for item in sources:
@@ -290,6 +296,43 @@ def verify_report(match, result, sources, detail=None):
     if not isinstance(paragraphs, list) or len([p for p in paragraphs if clean(p)]) < 2:
         problems.append("Artikel belum memiliki minimal dua paragraf berisi.")
     return problems
+
+def verify_source_pages(match, sources):
+    """Fetch cited pages and confirm each is reachable and contains both teams plus the final score."""
+    home_obj = match.get("homeTeam") or {}
+    away_obj = match.get("awayTeam") or {}
+    home_keys = [home_obj.get("name", ""), home_obj.get("shortName", "")]
+    away_keys = [away_obj.get("name", ""), away_obj.get("shortName", "")]
+    score = (match.get("score") or {}).get("fullTime") or {}
+    score_pattern = re.compile(
+        rf"(?<!\\d){int(score.get('home') or 0)}\\s*[-–:]\\s*{int(score.get('away') or 0)}(?!\\d)"
+    )
+    checked = []
+    for source in sources:
+        item = dict(source)
+        url = str(item.get("url") or "")
+        host = urllib.parse.urlparse(url).netloc.lower().removeprefix("www.")
+        item["page_checked"] = False
+        if not url.startswith("https://") or not host:
+            item["check_note"] = "URL bukan HTTPS yang valid."
+            checked.append(item)
+            continue
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "text/html"})
+            with urllib.request.urlopen(req, timeout=20) as response:
+                raw = response.read(1_500_000).decode("utf-8", errors="replace")
+            page_text = clean(raw)
+            normalized = _normal_team(page_text)
+            home_ok = any(_normal_team(k) and (_normal_team(k) in normalized or _normal_team(k).replace("fc", "") in normalized) for k in home_keys)
+            away_ok = any(_normal_team(k) and (_normal_team(k) in normalized or _normal_team(k).replace("fc", "") in normalized) for k in away_keys)
+            score_ok = bool(score_pattern.search(page_text))
+            item["page_checked"] = bool(home_ok and away_ok and score_ok)
+            item["check_note"] = "Halaman dapat diakses dan memuat kedua tim serta skor." if item["page_checked"] else "Halaman terbuka tetapi nama tim/skor tidak cocok."
+        except Exception as exc:
+            item["check_note"] = "Halaman tidak dapat diverifikasi otomatis: " + clean(exc)[:180]
+        checked.append(item)
+    return checked
+
 
 def find_commons_stadium_photo(match, detail):
     venue = clean(detail.get("venue"))
@@ -359,7 +402,18 @@ def main():
                 print("Gemini research unavailable; trying Groq browser search:", clean(gemini_exc)[:300])
                 report, sources, search_html = groq_grounded_report(match, detail)
                 research_provider = "Groq Browser Search"
+            sources = verify_source_pages(match, sources)
             problems.extend(verify_report(match, report, sources, detail))
+            checked_domains = {
+                urllib.parse.urlparse(str(x.get("url") or "")).netloc.lower().removeprefix("www.")
+                for x in sources if x.get("page_checked")
+            }
+            official_ok = any(any(d == x or d.endswith("." + x) for x in ("comofootball.com", "juventus.com", "legaseriea.it", "seriea.com", "premierleague.com", "laliga.com", "bundesliga.com", "ligue1.com", "uefa.com")) for d in checked_domains)
+            independent_ok = any(any(d == x or d.endswith("." + x) for x in ("bbc.co.uk", "reuters.com", "apnews.com", "espn.com", "skysports.com", "theguardian.com", "football-italia.net", "theathletic.com", "fourfourtwo.com", "foxsports.com", "footballwebpages.co.uk", "worldfootball.net")) for d in checked_domains)
+            if not official_ok:
+                problems.append("Belum ada halaman sumber resmi yang lolos pemeriksaan URL, tim, dan skor.")
+            if not independent_ok:
+                problems.append("Belum ada halaman media independen yang lolos pemeriksaan URL, tim, dan skor.")
             if not problems:
                 article, selected_provider, provider_attempts = generate_with_fallback(
                     match,
