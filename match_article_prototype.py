@@ -38,6 +38,113 @@ def load_match(match_id):
         raise RuntimeError("Skor akhir tidak lengkap; artikel ditahan.")
     return match
 
+def fetch_match_detail(match):
+    """Fetch the detailed match record, including goals, from football-data.org."""
+    token = os.environ.get("FOOTBALL_DATA_TOKEN", "").strip()
+    if not token:
+        raise RuntimeError("Secret FOOTBALL_DATA_TOKEN belum tersedia untuk data detail pertandingan.")
+    url = f"https://api.football-data.org/v4/matches/{int(match['id'])}"
+    req = urllib.request.Request(
+        url,
+        headers={"X-Auth-Token": token, "X-Unfold-Goals": "true", "User-Agent": USER_AGENT},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=35) as response:
+            detail = json.loads(response.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        body = exc.read().decode("utf-8", errors="replace")[:500]
+        raise RuntimeError(f"football-data.org detail HTTP {exc.code}: {body}") from exc
+    if int(detail.get("id", -1)) != int(match["id"]):
+        raise RuntimeError("ID dari endpoint detail tidak cocok dengan fixtures.json.")
+    base_score = (match.get("score") or {}).get("fullTime") or {}
+    detail_score = (detail.get("score") or {}).get("fullTime") or {}
+    if detail_score.get("home") != base_score.get("home") or detail_score.get("away") != base_score.get("away"):
+        raise RuntimeError("Skor endpoint detail berbeda dari fixtures.json; pertandingan ditahan.")
+    return detail
+
+
+def groq_grounded_report(match, detail):
+    """Use Groq GPT-OSS browser search as a research fallback when Gemini is unavailable."""
+    key = os.environ.get("GROQ_API_KEY", "").strip()
+    if not key:
+        raise RuntimeError("Secret GROQ_API_KEY belum tersedia untuk riset web.")
+    home = (match.get("homeTeam") or {}).get("name", "")
+    away = (match.get("awayTeam") or {}).get("name", "")
+    score = (match.get("score") or {}).get("fullTime") or {}
+    goals = detail.get("goals") or []
+    known_goals = [
+        {
+            "scorer": ((g.get("scorer") or {}).get("name") or ""),
+            "team": ((g.get("team") or {}).get("name") or ""),
+            "minute": g.get("minute"),
+            "injuryTime": g.get("injuryTime"),
+            "type": g.get("type"),
+        }
+        for g in goals if isinstance(g, dict)
+    ]
+    prompt = f"""
+Lakukan riset web aktual untuk pertandingan yang sudah selesai ini. Gunakan browser search.
+Pertandingan: {home} vs {away}; skor {score.get('home')}-{score.get('away')}.
+Kompetisi: {(match.get('competition') or {}).get('name','')}; tanggal UTC: {match.get('utcDate','')}.
+Data pertandingan dari API sepak bola (jadikan acuan skor dan daftar gol, bukan satu-satunya sumber):
+{json.dumps({'venue': detail.get('venue'), 'goals': known_goals}, ensure_ascii=False)}
+Cari dan buka minimal satu sumber resmi klub/kompetisi serta satu media olahraga independen kredibel.
+Cocokkan hasil pertandingan. Jangan membuat URL, nama sumber, fakta, kutipan, atau statistik.
+Jika tidak dapat menemukan dua kategori sumber yang benar-benar relevan, tulis sumber yang ditemukan saja dan kosongkan fakta yang belum terverifikasi.
+Buat artikel orisinal Bahasa Indonesia hanya dari fakta yang dapat didukung sumber.
+Kembalikan JSON saja:
+{{
+ "match_facts": {{
+  "home_team":"", "away_team":"", "score_home":0, "score_away":0,
+  "venue":"", "goals":[{{"scorer":"","team":"","minute":0}}],
+  "key_events":[], "verification_notes":""
+ }},
+ "article": {{"title":"","lead":"","paragraphs":["",""]}},
+ "sources":[{{"title":"","url":""}}]
+}}
+"""
+    payload = {
+        "model": os.environ.get("GROQ_RESEARCH_MODEL", "openai/gpt-oss-20b").strip(),
+        "messages": [
+            {"role": "system", "content": "Anda peneliti berita olahraga. Gunakan browser search; jangan pernah mengarang fakta atau URL. Kembalikan JSON yang diminta."},
+            {"role": "user", "content": prompt},
+        ],
+        "temperature": 0.1,
+        "max_completion_tokens": 3000,
+        "tool_choice": "required",
+        "tools": [{"type": "browser_search"}],
+        "stream": False,
+    }
+    req = urllib.request.Request(
+        "https://api.groq.com/openai/v1/chat/completions",
+        data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
+        headers={"Content-Type": "application/json", "Authorization": f"Bearer {key}", "User-Agent": USER_AGENT},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=150) as response:
+            data = json.loads(response.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        body = exc.read().decode("utf-8", errors="replace")[:900]
+        raise RuntimeError(f"Groq web research HTTP {exc.code}: {body}") from exc
+    choices = data.get("choices") or []
+    if not choices:
+        raise RuntimeError("Groq browser search tidak mengembalikan jawaban.")
+    answer = str((choices[0].get("message") or {}).get("content") or "").strip()
+    start, end = answer.find("{"), answer.rfind("}")
+    if start < 0 or end <= start:
+        raise RuntimeError("Jawaban riset Groq bukan JSON yang dapat dibaca.")
+    result = json.loads(answer[start:end + 1])
+    sources = []
+    for item in result.get("sources") or []:
+        if not isinstance(item, dict):
+            continue
+        url = str(item.get("url") or "").strip()
+        if url.startswith("https://"):
+            sources.append({"title": clean(item.get("title")), "url": url})
+    return result, sources, ""
+
+
 def gemini_grounded_report(match):
     if not GEMINI_API_KEY:
         raise RuntimeError("Secret GEMINI_API_KEY belum tersedia.")
@@ -107,37 +214,81 @@ Kembalikan JSON saja:
     search_html = str((grounding.get("searchEntryPoint") or {}).get("renderedContent") or "").strip()
     return result, sources, search_html
 
-def verify_report(match, result, sources):
+def _normal_team(value):
+    value = clean(value).casefold()
+    return re.sub(r"[^a-z0-9]+", "", value)
+
+
+def verify_report(match, result, sources, detail=None):
     problems = []
     facts = result.get("match_facts") or {}
     article = result.get("article") or {}
-    home = (match.get("homeTeam") or {}).get("name","").casefold()
-    away = (match.get("awayTeam") or {}).get("name","").casefold()
+    home = (match.get("homeTeam") or {}).get("name", "")
+    away = (match.get("awayTeam") or {}).get("name", "")
     score = (match.get("score") or {}).get("fullTime") or {}
-    if clean(facts.get("home_team")).casefold() not in {home,"como","como 1907"}:
-        problems.append("Nama tim tuan rumah tidak cocok.")
-    if clean(facts.get("away_team")).casefold() not in {away,"juventus","juventus fc"}:
-        problems.append("Nama tim tamu tidak cocok.")
+    if _normal_team(facts.get("home_team")) != _normal_team(home):
+        problems.append("Nama tim tuan rumah tidak cocok dengan fixtures.json.")
+    if _normal_team(facts.get("away_team")) != _normal_team(away):
+        problems.append("Nama tim tamu tidak cocok dengan fixtures.json.")
     if facts.get("score_home") != score.get("home") or facts.get("score_away") != score.get("away"):
-        problems.append("Skor Gemini tidak cocok dengan fixtures.json.")
-    if "sinigaglia" not in clean(facts.get("venue")).casefold():
-        problems.append("Stadion belum terverifikasi.")
-    goals = facts.get("goals")
-    if not isinstance(goals,list) or len(goals) != 3:
-        problems.append("Daftar tiga pencetak gol belum lengkap.")
-    else:
-        names = " ".join(clean(g.get("scorer")).casefold() for g in goals if isinstance(g,dict))
-        if "paz" not in names or "douvikas" not in names:
-            problems.append("Nico Paz dan/atau Douvikas tidak ada pada daftar pencetak gol.")
-    official_domains = ("comofootball.com","juventus.com","legaseriea.it")
-    independent_domains = ("bbc.co.uk","reuters.com","apnews.com","espn.com","skysports.com","theguardian.com","sofascore.com","football-italia.net","blackwhitereadallover.com")
-    domains = {urllib.parse.urlparse(x["url"]).netloc.lower().removeprefix("www.") for x in sources}
-    official = any(any(d == allowed or d.endswith("."+allowed) for allowed in official_domains) for d in domains)
-    independent = any(any(d == allowed or d.endswith("."+allowed) for allowed in independent_domains) for d in domains)
+        problems.append("Skor riset tidak cocok dengan fixtures.json.")
+
+    detail = detail or {}
+    expected_venue = clean(detail.get("venue"))
+    reported_venue = clean(facts.get("venue"))
+    if expected_venue and reported_venue and _normal_team(expected_venue) != _normal_team(reported_venue):
+        problems.append("Nama stadion berbeda dari data detail pertandingan.")
+    if expected_venue and not reported_venue:
+        problems.append("Stadion dari data detail belum dicantumkan dalam fakta.")
+
+    expected_goals = detail.get("goals") or []
+    reported_goals = facts.get("goals")
+    if expected_goals:
+        if not isinstance(reported_goals, list) or len(reported_goals) != len(expected_goals):
+            problems.append("Jumlah pencetak gol tidak cocok dengan data detail pertandingan.")
+        else:
+            expected = sorted(
+                (_normal_team((g.get("scorer") or {}).get("name")),
+                 _normal_team((g.get("team") or {}).get("name")),
+                 str(g.get("minute") if g.get("minute") is not None else ""))
+                for g in expected_goals
+            )
+            reported = sorted(
+                (_normal_team(g.get("scorer")), _normal_team(g.get("team")),
+                 str(g.get("minute") if g.get("minute") is not None else ""))
+                for g in reported_goals if isinstance(g, dict)
+            )
+            if reported != expected:
+                problems.append("Nama tim, pencetak gol, atau menit gol tidak cocok dengan data detail.")
+    elif isinstance(reported_goals, list) and reported_goals:
+        problems.append("Riset mencantumkan pencetak gol padahal data detail tidak menyediakan daftar gol.")
+
+    official_domains = (
+        "premierleague.com", "laliga.com", "legaseriea.it", " bundesliga.com",
+        "ligue1.com", "uefa.com", "comofootball.com", "juventus.com",
+    )
+    independent_domains = (
+        "bbc.co.uk", "reuters.com", "apnews.com", "espn.com", "skysports.com",
+        "theguardian.com", "football-italia.net", "theathletic.com", "fourfourtwo.com",
+    )
+    domains = set()
+    for item in sources:
+        url = str(item.get("url") or "")
+        host = urllib.parse.urlparse(url).netloc.lower().removeprefix("www.")
+        if host:
+            domains.add(host)
+    official = any(any(d == allowed.strip() or d.endswith("." + allowed.strip()) for allowed in official_domains) for d in domains)
+    independent = any(any(d == allowed or d.endswith("." + allowed) for allowed in independent_domains) for d in domains)
     if not official:
-        problems.append("Sumber resmi klub/kompetisi belum ditemukan di referensi Gemini.")
+        problems.append("Belum ada referensi sumber resmi klub/kompetisi yang dikenali.")
     if not independent:
-        problems.append("Sumber media independen belum ditemukan di referensi Gemini.")
+        problems.append("Belum ada referensi media olahraga independen yang dikenali.")
+
+    if not clean(article.get("title")) or not clean(article.get("lead")):
+        problems.append("Judul atau lead artikel kosong.")
+    paragraphs = article.get("paragraphs")
+    if not isinstance(paragraphs, list) or len([p for p in paragraphs if clean(p)]) < 2:
+        problems.append("Artikel belum memiliki minimal dua paragraf berisi.")
     return problems
 
 def find_commons_stadium_photo():
@@ -189,35 +340,52 @@ def main():
     selected_provider = ""
     article = {}
     problems = []
+    detail = {}
     try:
-        report, sources, search_html = gemini_grounded_report(match)
-        problems = verify_report(match,report,sources)
-        if not problems:
-            article, selected_provider, provider_attempts = generate_with_fallback(
-                match,
-                report.get("match_facts") or {},
-                sources,
-                report.get("article") or {},
-            )
-            if not clean(article.get("title")) or not clean(article.get("lead")):
-                problems.append("Judul atau lead artikel kosong.")
-            if not isinstance(article.get("paragraphs"),list) or len(article.get("paragraphs",[])) < 2:
-                problems.append("Artikel belum memiliki minimal dua paragraf.")
+        detail = fetch_match_detail(match)
     except Exception as exc:
-        report, sources, search_html = locals().get("report", {}), locals().get("sources", []), locals().get("search_html", "")
-        generation_error = clean(exc)[:1600]
-        if not problems:
-            problems = ["Riset fakta atau penulisan AI belum berhasil; draft ditahan untuk pemeriksaan ulang."]
-        provider_attempts = locals().get("provider_attempts", [])
+        generation_error = "Data detail pertandingan tidak tersedia: " + clean(exc)[:700]
+        problems.append("Data detail pertandingan dari football-data.org gagal diambil; draft ditahan.")
+
+    if detail:
+        try:
+            try:
+                report, sources, search_html = gemini_grounded_report(match)
+                research_provider = "Gemini"
+            except Exception as gemini_exc:
+                print("Gemini research unavailable; trying Groq browser search:", clean(gemini_exc)[:300])
+                report, sources, search_html = groq_grounded_report(match, detail)
+                research_provider = "Groq Browser Search"
+            problems.extend(verify_report(match, report, sources, detail))
+            if not problems:
+                article, selected_provider, provider_attempts = generate_with_fallback(
+                    match,
+                    report.get("match_facts") or {},
+                    sources,
+                    report.get("article") or {},
+                )
+                if not clean(article.get("title")) or not clean(article.get("lead")):
+                    problems.append("Judul atau lead artikel kosong.")
+                if not isinstance(article.get("paragraphs"), list) or len([p for p in article.get("paragraphs", []) if clean(p)]) < 2:
+                    problems.append("Artikel belum memiliki minimal dua paragraf.")
+                if not problems:
+                    selected_provider = selected_provider or research_provider
+        except Exception as exc:
+            generation_error = clean(exc)[:1600]
+            if not problems:
+                problems = ["Riset fakta atau penulisan AI belum berhasil; draft ditahan untuk pemeriksaan ulang."]
+            provider_attempts = locals().get("provider_attempts", [])
+    else:
+        report, sources, search_html = {}, [], ""
     photo = find_commons_stadium_photo()
     if not photo:
         problems.append("Foto stadion Sinigaglia berlisensi CC0/CC BY/Public Domain belum ditemukan; tanpa foto.")
     output = {
-        "generated_at":datetime.now(timezone.utc).isoformat(),"match_id":args.match_id,"match":match,
+        "generated_at":datetime.now(timezone.utc).isoformat(),"match_id":args.match_id,"match":match,"match_detail":detail,
         "editorial_status":"held_for_review" if problems else "draft_ready_for_human_review",
         "hold_reasons":problems,"generation_error":generation_error,
         "verified_facts":report.get("match_facts") or {},
-        "editorial_content":article,"selected_ai_provider":selected_provider,
+        "editorial_content":article,"selected_ai_provider":selected_provider,"research_provider":locals().get("research_provider", ""),
         "ai_provider_attempts":provider_attempts,"sources":sources,"photo":photo,
         "google_search_suggestion_html":search_html,
         "publication_note":"PROTOTYPE ONLY. Tidak diterbitkan ke news.json atau situs publik."
