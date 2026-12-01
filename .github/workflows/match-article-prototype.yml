@@ -29,7 +29,7 @@ jobs:
           FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
           GEMINI_MODEL: gemini-3.5-flash-lite
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          GROQ_MODEL: ${{ vars.GROQ_MODEL }}
+          GROQ_MODEL: openai/gpt-oss-20b
         run: |
           python -m py_compile match_article_prototype.py ai_provider_fallback.py
           python match_article_prototype.py --match-id "${{ inputs.match_id || '558511' }}"
