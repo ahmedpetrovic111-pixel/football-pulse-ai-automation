@@ -291,9 +291,12 @@ def verify_report(match, result, sources, detail=None):
         problems.append("Artikel belum memiliki minimal dua paragraf berisi.")
     return problems
 
-def find_commons_stadium_photo():
+def find_commons_stadium_photo(match, detail):
+    venue = clean(detail.get("venue"))
+    if not venue:
+        return None
     params = {"action":"query","format":"json","generator":"search",
-        "gsrsearch":'filetype:bitmap "Stadio Sinigaglia Distinti 2025"',"gsrnamespace":6,
+        "gsrsearch":f'filetype:bitmap "{venue}"',"gsrnamespace":6,
         "gsrlimit":15,"prop":"imageinfo","iiprop":"url|extmetadata","iiurlwidth":1200}
     url = "https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode(params)
     try:
@@ -304,7 +307,7 @@ def find_commons_stadium_photo():
     pages = (data.get("query") or {}).get("pages") or {}
     for page in pages.values():
         title = clean(page.get("title"))
-        if "sinigaglia" not in title.casefold():
+        if _normal_team(venue) not in _normal_team(title):
             continue
         info_list = page.get("imageinfo") or []
         if not info_list:
@@ -326,7 +329,7 @@ def find_commons_stadium_photo():
             "image_page_url":page_url,"photographer_or_credit":artist,"license":license_name,
             "license_url":clean((meta.get("LicenseUrl") or {}).get("value")),
             "source":"Wikimedia Commons",
-            "usage_note":"Foto stadion ilustratif, bukan foto aksi pertandingan Como-Juventus."}
+            "usage_note":f"Foto stadion {venue}, bukan foto aksi pertandingan."}
     return None
 
 def main():
@@ -377,9 +380,7 @@ def main():
             provider_attempts = locals().get("provider_attempts", [])
     else:
         report, sources, search_html = {}, [], ""
-    photo = find_commons_stadium_photo()
-    if not photo:
-        problems.append("Foto stadion Sinigaglia berlisensi CC0/CC BY/Public Domain belum ditemukan; tanpa foto.")
+    photo = find_commons_stadium_photo(match, detail)
     output = {
         "generated_at":datetime.now(timezone.utc).isoformat(),"match_id":args.match_id,"match":match,"match_detail":detail,
         "editorial_status":"held_for_review" if problems else "draft_ready_for_human_review",
