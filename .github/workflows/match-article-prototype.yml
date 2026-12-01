@@ -30,12 +30,6 @@ jobs:
           GEMINI_MODEL: gemini-3.5-flash-lite
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GROQ_MODEL: ${{ vars.GROQ_MODEL }}
-          GROQ_RESEARCH_MODEL: openai/gpt-oss-20b
-          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-          OPENROUTER_MODEL: ${{ vars.OPENROUTER_MODEL }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          ALLOW_CLAUDE_API: ${{ vars.ALLOW_CLAUDE_API }}
-          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
         run: |
           python -m py_compile match_article_prototype.py ai_provider_fallback.py
           python match_article_prototype.py --match-id "${{ inputs.match_id || '558511' }}"
