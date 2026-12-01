@@ -95,7 +95,6 @@ Kembalikan JSON saja:
   "venue":"", "goals":[{{"scorer":"","team":"","minute":0}}],
   "key_events":[], "verification_notes":""
  }},
- "article": {{"title":"","lead":"","paragraphs":["",""]}}
 }}
 """
     endpoint = "https://generativelanguage.googleapis.com/v1beta/models/" + urllib.parse.quote(GEMINI_MODEL, safe="-_.") + ":generateContent"
@@ -140,7 +139,6 @@ def _normal_team(value):
 def verify_report(match, result, sources, detail=None):
     problems = []
     facts = result.get("match_facts") or {}
-    article = result.get("article") or {}
     home = (match.get("homeTeam") or {}).get("name", "")
     away = (match.get("awayTeam") or {}).get("name", "")
     score = (match.get("score") or {}).get("fullTime") or {}
