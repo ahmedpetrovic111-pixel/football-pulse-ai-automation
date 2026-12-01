@@ -90,7 +90,7 @@ Data pertandingan dari API sepak bola (jadikan acuan skor dan daftar gol, bukan 
 {json.dumps({'venue': detail.get('venue'), 'goals': known_goals}, ensure_ascii=False)}
 Cari dan buka minimal satu sumber resmi klub/kompetisi serta satu media olahraga independen kredibel.
 Cocokkan hasil pertandingan. Jangan membuat URL, nama sumber, fakta, kutipan, atau statistik.
-Temukan minimal satu sumber resmi dan minimal satu sumber independen. Usahakan dua media independen. Jika menit gol berbeda antar sumber, isi minute dengan string kosong untuk gol yang diperselisihkan dan jelaskan sumber mana yang berbeda. Jangan menyamakan menit yang berbeda.
+Cari secara efisien: cukup satu sumber resmi dan satu sumber independen yang kredibel; jangan melakukan penelusuran berulang yang tidak perlu. Jika menit gol berbeda antar sumber, isi minute dengan string kosong untuk gol yang diperselisihkan dan jelaskan sumber mana yang berbeda. Jangan menyamakan menit yang berbeda.
 Buat artikel orisinal Bahasa Indonesia hanya dari fakta yang dapat didukung sumber.
 Kembalikan JSON saja:
 {{
@@ -110,7 +110,8 @@ Kembalikan JSON saja:
             {"role": "user", "content": prompt},
         ],
         "temperature": 0.1,
-        "max_completion_tokens": 3000,
+        "max_completion_tokens": 1400,
+        "reasoning_effort": "low",
         "tool_choice": "required",
         "tools": [{"type": "browser_search"}],
         "stream": False,
