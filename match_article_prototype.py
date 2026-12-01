@@ -378,6 +378,8 @@ def main():
     article = {}
     problems = []
     detail = {}
+    report, sources, search_html = {}, [], ""
+    research_provider = ""
     try:
         detail = fetch_match_detail(match)
     except Exception as exc:
