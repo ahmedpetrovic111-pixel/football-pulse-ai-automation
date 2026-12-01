@@ -5,7 +5,7 @@ from __future__ import annotations
 import argparse, html, json, os, re, sys, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
-from ai_provider_fallback import generate_with_fallback
+from ai_provider_fallback import generate_with_groq
 
 FIXTURES_URL = "https://raw.githubusercontent.com/ahmedpetrovic111-pixel/football-pulse-ai-automation/main/fixtures.json"
 OUTPUT = Path("match_news_drafts.json")
@@ -61,89 +61,6 @@ def fetch_match_detail(match):
     if detail_score.get("home") != base_score.get("home") or detail_score.get("away") != base_score.get("away"):
         raise RuntimeError("Skor endpoint detail berbeda dari fixtures.json; pertandingan ditahan.")
     return detail
-
-
-def groq_grounded_report(match, detail):
-    """Use Groq GPT-OSS browser search as a research fallback when Gemini is unavailable."""
-    key = os.environ.get("GROQ_API_KEY", "").strip()
-    if not key:
-        raise RuntimeError("Secret GROQ_API_KEY belum tersedia untuk riset web.")
-    home = (match.get("homeTeam") or {}).get("name", "")
-    away = (match.get("awayTeam") or {}).get("name", "")
-    score = (match.get("score") or {}).get("fullTime") or {}
-    goals = detail.get("goals") or []
-    known_goals = [
-        {
-            "scorer": ((g.get("scorer") or {}).get("name") or ""),
-            "team": ((g.get("team") or {}).get("name") or ""),
-            "minute": (str(g.get("minute")) + (("+" + str(g.get("injuryTime"))) if g.get("injuryTime") else "")) if g.get("minute") is not None else "",
-            "injuryTime": g.get("injuryTime"),
-            "type": g.get("type"),
-        }
-        for g in goals if isinstance(g, dict)
-    ]
-    prompt = f"""
-Lakukan riset web aktual untuk pertandingan yang sudah selesai ini. Gunakan browser search.
-Pertandingan: {home} vs {away}; skor {score.get('home')}-{score.get('away')}.
-Kompetisi: {(match.get('competition') or {}).get('name','')}; tanggal UTC: {match.get('utcDate','')}.
-Data pertandingan dari API sepak bola (jadikan acuan skor dan daftar gol, bukan satu-satunya sumber):
-{json.dumps({'venue': detail.get('venue'), 'goals': known_goals}, ensure_ascii=False)}
-Cari dan buka minimal satu sumber resmi klub/kompetisi serta satu media olahraga independen kredibel.
-Cocokkan hasil pertandingan. Jangan membuat URL, nama sumber, fakta, kutipan, atau statistik.
-Cari secara efisien: cukup satu sumber resmi dan satu sumber independen yang kredibel; jangan melakukan penelusuran berulang yang tidak perlu. Jika menit gol berbeda antar sumber, isi minute dengan string kosong untuk gol yang diperselisihkan dan jelaskan sumber mana yang berbeda. Jangan menyamakan menit yang berbeda.
-Buat artikel orisinal Bahasa Indonesia hanya dari fakta yang dapat didukung sumber.
-Kembalikan JSON saja:
-{{
- "match_facts": {{
-  "home_team":"", "away_team":"", "score_home":0, "score_away":0,
-  "venue":"", "goals":[{{"scorer":"","team":"","minute":0}}],
-  "key_events":[], "verification_notes":""
- }},
- "article": {{"title":"","lead":"","paragraphs":["",""]}},
- "sources":[{{"title":"","url":""}}]
-}}
-"""
-    payload = {
-        "model": os.environ.get("GROQ_RESEARCH_MODEL", "openai/gpt-oss-20b").strip(),
-        "messages": [
-            {"role": "system", "content": "Anda peneliti berita olahraga. Gunakan browser search; jangan pernah mengarang fakta atau URL. Kembalikan JSON yang diminta."},
-            {"role": "user", "content": prompt},
-        ],
-        "temperature": 0.1,
-        "max_completion_tokens": 1400,
-        "reasoning_effort": "low",
-        "tool_choice": "required",
-        "tools": [{"type": "browser_search"}],
-        "stream": False,
-    }
-    req = urllib.request.Request(
-        "https://api.groq.com/openai/v1/chat/completions",
-        data=json.dumps(payload, ensure_ascii=False).encode("utf-8"),
-        headers={"Content-Type": "application/json", "Authorization": f"Bearer {key}", "User-Agent": USER_AGENT},
-        method="POST",
-    )
-    try:
-        with urllib.request.urlopen(req, timeout=150) as response:
-            data = json.loads(response.read().decode("utf-8"))
-    except urllib.error.HTTPError as exc:
-        body = exc.read().decode("utf-8", errors="replace")[:900]
-        raise RuntimeError(f"Groq web research HTTP {exc.code}: {body}") from exc
-    choices = data.get("choices") or []
-    if not choices:
-        raise RuntimeError("Groq browser search tidak mengembalikan jawaban.")
-    answer = str((choices[0].get("message") or {}).get("content") or "").strip()
-    start, end = answer.find("{"), answer.rfind("}")
-    if start < 0 or end <= start:
-        raise RuntimeError("Jawaban riset Groq bukan JSON yang dapat dibaca.")
-    result = json.loads(answer[start:end + 1])
-    sources = []
-    for item in result.get("sources") or []:
-        if not isinstance(item, dict):
-            continue
-        url = str(item.get("url") or "").strip()
-        if url.startswith("https://"):
-            sources.append({"title": clean(item.get("title")), "url": url})
-    return result, sources, ""
 
 
 def gemini_grounded_report(match):
@@ -279,7 +196,7 @@ def verify_report(match, result, sources, detail=None):
     )
     independent_domains = (
         "bbc.co.uk", "reuters.com", "apnews.com", "espn.com", "skysports.com",
-        "theguardian.com", "football-italia.net", "theathletic.com", "fourfourtwo.com", "foxsports.com", "footballwebpages.co.uk", "worldfootball.net", "ansa.it", "goal.com",
+        "theguardian.com", "football-italia.net", "theathletic.com", "fourfourtwo.com", "footballwebpages.co.uk", "worldfootball.net", "ansa.it", "goal.com",
     )
     domains = set()
     for item in sources:
@@ -389,13 +306,8 @@ def main():
 
     if detail:
         try:
-            try:
-                report, sources, search_html = gemini_grounded_report(match)
-                research_provider = "Gemini"
-            except Exception as gemini_exc:
-                print("Gemini research unavailable; trying Groq browser search:", clean(gemini_exc)[:300])
-                report, sources, search_html = groq_grounded_report(match, detail)
-                research_provider = "Groq Browser Search"
+            report, sources, search_html = gemini_grounded_report(match)
+            research_provider = "Gemini"
             sources = verify_source_pages(match, sources)
             problems.extend(verify_report(match, report, sources, detail))
             checked_domains = {
@@ -403,17 +315,16 @@ def main():
                 for x in sources if x.get("url_reachable")
             }
             official_ok = any(any(d == x or d.endswith("." + x) for x in ("comofootball.com", "juventus.com", "legaseriea.it", "seriea.com", "premierleague.com", "laliga.com", "bundesliga.com", "ligue1.com", "uefa.com")) for d in checked_domains)
-            independent_ok = any(any(d == x or d.endswith("." + x) for x in ("bbc.co.uk", "reuters.com", "apnews.com", "espn.com", "skysports.com", "theguardian.com", "football-italia.net", "theathletic.com", "fourfourtwo.com", "foxsports.com", "footballwebpages.co.uk", "worldfootball.net", "ansa.it", "goal.com")) for d in checked_domains)
+            independent_ok = any(any(d == x or d.endswith("." + x) for x in ("bbc.co.uk", "reuters.com", "apnews.com", "espn.com", "skysports.com", "theguardian.com", "football-italia.net", "theathletic.com", "fourfourtwo.com", "footballwebpages.co.uk", "worldfootball.net", "ansa.it", "goal.com")) for d in checked_domains)
             if not official_ok:
                 problems.append("Belum ada halaman sumber resmi yang lolos pemeriksaan URL, tim, dan skor.")
             if not independent_ok:
                 problems.append("Belum ada halaman media independen yang lolos pemeriksaan URL, tim, dan skor.")
             if not problems:
-                article, selected_provider, provider_attempts = generate_with_fallback(
+                article, selected_provider, provider_attempts = generate_with_groq(
                     match,
                     report.get("match_facts") or {},
                     sources,
-                    report.get("article") or {},
                 )
                 if not clean(article.get("title")) or not clean(article.get("lead")):
                     problems.append("Judul atau lead artikel kosong.")
