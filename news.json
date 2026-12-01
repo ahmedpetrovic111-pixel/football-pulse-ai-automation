@@ -1,6 +1,6 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-11-30T19:33:20.104484+00:00",
+  "updated_at": "2026-12-01T08:54:10.910797+00:00",
   "total": 30,
   "sources_checked": 4,
   "articles": [
@@ -31,38 +31,6 @@
         "brand": "Ajel",
         "text": "Source: Ajel",
         "url": "https://english.ajel.sa/sports/edgbl7gu3"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Official Syndication and Attribution Policy"
-    },
-    {
-      "id": "cfac10344d2d1afe",
-      "title": "Timnas U-17 Arab Saudi Tersingkir Usai Takluk dari Belgia",
-      "source_title": "Saudi Arabia exit U-17 World Cup after 2-0 defeat to Belgium",
-      "summary": "Langkah tim nasional U-17 Arab Saudi dalam ajang Piala Dunia U-17 di Qatar harus terhenti di babak 32 besar menyusul kekalahan dua gol tanpa balas dari Belgia pada hari Senin di Aspire Academy 5 Stadium.",
-      "related_clubs": [],
-      "category": "Sepak Bola Usia Muda",
-      "source": "Ajel English",
-      "source_url": "https://english.ajel.sa/sports/a63ayqz5z",
-      "published_at": "2026-11-30T16:19:35+00:00",
-      "image_url": "",
-      "language": "id",
-      "source_language": "en",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Timnas U-17 Arab Saudi Tersingkir Usai Takluk dari Belgia",
-        "lead": "Langkah tim nasional U-17 Arab Saudi dalam ajang Piala Dunia U-17 di Qatar harus terhenti di babak 32 besar menyusul kekalahan dua gol tanpa balas dari Belgia pada hari Senin di Aspire Academy 5 Stadium.",
-        "paragraphs": [
-          "Sebelum tersingkir, skuad muda Arab Saudi melaju ke fase gugur sebagai runner-up grup dengan koleksi enam poin, hasil dari kemenangan atas Prancis serta Haiti serta satu kekalahan dari Uruguay. Sementara itu, Belgia juga mengumpulkan enam poin di babak grup berkat kemenangan kontra Vietnam dan Selandia Baru serta kekalahan dari Mali.",
-          "Dalam pertandingan babak 32 besar tersebut, Yari Driesen memecah kebuntuan untuk Belgia pada menit ke-34 setelah memanfaatkan kesalahan di lini pertahanan Arab Saudi. Tertinggal satu gol, para pemain Arab Saudi berusaha keras membalas, namun lini belakang Belgia tetap solid hingga babak pertama usai.",
-          "Memasuki paruh kedua, Arab Saudi meningkatkan intensitas serangan untuk mencari gol penyeimbang, sementara Belgia memanfaatkan celah pertahanan lawan melalui skema serangan balik cepat. Pada menit ke-57, Xander Dierckx memperbesar keunggulan Belgia menjadi 2-0 di tengah dominasi permainan Arab Saudi, sekaligus memastikan kemenangan yang membawa wakil Eropa tersebut melaju ke babak 16 besar untuk menghadapi Italia."
-        ]
-      },
-      "attribution": {
-        "brand": "Ajel",
-        "text": "Source: Ajel",
-        "url": "https://english.ajel.sa/sports/a63ayqz5z"
       },
       "attribution_required": true,
       "license_source": "Ajel Official Syndication and Attribution Policy"
@@ -1121,6 +1089,43 @@
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/a7ulh0ocr"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id"
+    },
+    {
+      "id": "5479710e661ae9f4",
+      "title": "Peluang Cristiano Ronaldo Main Bareng Ancang-Ancang di Al Nassr",
+      "source_title": "Akankah 'tarian terakhir' Cristiano Ronaldo terjadi bersama putranya di Al Nassr?",
+      "summary": "Cristiano Ronaldo semakin mendekati impian lamanya untuk berbagi lapangan dengan sang putra, setelah Cristiano Ronaldo Jr. mendapat kesempatan mengikuti sesi latihan bersama skuad utama Al Nassr.",
+      "related_clubs": [
+        {
+          "name": "Al Nassr",
+          "slug": "al-nassr"
+        }
+      ],
+      "category": "Berita Sepak Bola",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/qaegf3zmf",
+      "published_at": "2026-11-30T17:31:08.174000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-11/كريستيانو-رونالدو-جونيور-cbZY1zav.webp",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Peluang Cristiano Ronaldo Main Bareng Ancang-Ancang di Al Nassr",
+        "lead": "Cristiano Ronaldo semakin mendekati impian lamanya untuk berbagi lapangan dengan sang putra, setelah Cristiano Ronaldo Jr. mendapat kesempatan mengikuti sesi latihan bersama skuad utama Al Nassr.",
+        "paragraphs": [
+          "Panggilan untuk berlatih bersama tim senior tersebut diberikan oleh pelatih Ange Postecoglou di markas klub yang terletak di Riyadh. Ronaldo Jr. sebelumnya telah menimba ilmu di tim junior Al Nassr selama beberapa tahun setelah sempat berada di akademi Juventus dan Manchester United, serta baru-baru ini mencetak dua gol untuk tim U-17 saat melawan Al Ittihad dan menjalani debut bersama tim nasional U-17 Portugal.",
+          "Keinginan untuk tampil bersama sang anak di level profesional pernah diungkapkan oleh sang bintang asal Portugal tersebut dalam wawancara dengan program Prancis Téléfoot pada Februari 2025. Di usianya yang kini menginjak 41 tahun, Ronaldo menyadari bahwa faktor waktu merupakan tantangan terbesar karena peluang tersebut sangat bergantung pada berapa lama ia masih aktif bermain.",
+          "Meski sudah berlatih dengan tim utama, Ronaldo Jr. belum bisa langsung diturunkan dalam pertandingan resmi karena penyerang berusia 16 tahun itu belum menandatangani kontrak profesional. Oleh karena itu, kesempatan ini menjadi momen bagi sang pemain muda untuk beradaptasi dengan tuntutan level senior dan menimba pengalaman di bawah arahan Postecoglou sebelum benar-benar mewujudkan laga bersejarah bersama ayahnya."
+        ]
+      },
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/qaegf3zmf"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
