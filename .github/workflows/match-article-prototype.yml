@@ -1,9 +1,6 @@
 name: 7.SPORT Match Article Prototype (Manual Only)
 
 on:
-  push:
-    branches:
-      - prototype/groq-research-fallback
   workflow_dispatch:
     inputs:
       match_id:
