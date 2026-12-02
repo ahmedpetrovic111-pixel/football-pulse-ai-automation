@@ -1,39 +1,124 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-12-01T08:54:10.910797+00:00",
+  "updated_at": "2026-12-02T06:33:16.413508+00:00",
   "total": 30,
   "sources_checked": 4,
   "articles": [
     {
-      "id": "4ff9b46d92397a5e",
-      "title": "Tim U-17 Arab Saudi Tersingkir dari Piala Dunia di Doha Usai Takluk dari Belgia",
-      "source_title": "Saudi U-17 team exits Doha World Cup after 2-0 loss to Belgium",
-      "summary": "Perjalanan tim nasional sepak bola U-17 Arab Saudi dalam ajang Piala Dunia U-17 di Doha harus berakhir di babak 32 besar setelah menelan kekalahan dua gol tanpa balas dari Belgia.",
-      "related_clubs": [],
-      "category": "Sepak Bola Usia Muda",
+      "id": "97ec7e862c930ef5",
+      "title": "Inter Milan Singkirkan Genoa untuk Melaju ke Perempat Final Coppa Italia",
+      "source_title": "Inter Milan defeat Genoa to reach Coppa Italia quarterfinals",
+      "summary": "Inter Milan sukses memastikan tiket ke babak perempat final Coppa Italia usai meraih kemenangan tipis 1-0 atas Genoa pada pertandingan babak 16 besar yang berlangsung di kandang pada Selasa malam.",
+      "related_clubs": [
+        {
+          "name": "Inter Milan",
+          "slug": "inter-milan"
+        }
+      ],
+      "category": "Serie A",
       "source": "Ajel English",
-      "source_url": "https://english.ajel.sa/sports/edgbl7gu3",
-      "published_at": "2026-11-30T18:41:31+00:00",
-      "image_url": "",
+      "source_url": "https://english.ajel.sa/sports/j8x6139km",
+      "published_at": "2026-12-02T00:04:43+00:00",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Consegna_Coppa_Italia._Inter-Roma_11_05_2006.jpg/960px-Consegna_Coppa_Italia._Inter-Roma_11_05_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "language": "id",
       "source_language": "en",
       "status": "source_only",
       "editorial_status": "published",
       "editorial_content": {
-        "title": "Tim U-17 Arab Saudi Tersingkir dari Piala Dunia di Doha Usai Takluk dari Belgia",
-        "lead": "Perjalanan tim nasional sepak bola U-17 Arab Saudi dalam ajang Piala Dunia U-17 di Doha harus berakhir di babak 32 besar setelah menelan kekalahan dua gol tanpa balas dari Belgia.",
+        "title": "Inter Milan Singkirkan Genoa untuk Melaju ke Perempat Final Coppa Italia",
+        "lead": "Inter Milan sukses memastikan tiket ke babak perempat final Coppa Italia usai meraih kemenangan tipis 1-0 atas Genoa pada pertandingan babak 16 besar yang berlangsung di kandang pada Selasa malam.",
         "paragraphs": [
-          "Pertandingan penentuan yang mempertemukan Arab Saudi dan Belgia ini dilangsungkan di Aspire Academy. Akibat hasil negatif tersebut, Belgia berhak melaju ke babak 16 besar untuk menghadapi Italia yang sebelumnya telah memastikan tiket usai mengalahkan Tajikistan.",
-          "Sebelum tersingkir di babak 32 besar, skuad muda Arab Saudi menorehkan total enam poin selama fase grup. Perolehan tersebut didapatkan berkat kemenangan atas Prancis dan Haiti, serta satu hasil kekalahan ketika menghadapi Uruguay."
+          "Gol tunggal yang menjadi penentu kemenangan Nerazzurri dicetak oleh bek asal Prancis, Benjamin Pavard, saat pertandingan berjalan pada menit ke-33.",
+          "Menjelang akhir laga tepatnya pada menit ke-4+90 masa tambahan waktu, kiper Inter Ivan Provedel tampil gemilang dengan menggagalkan tendangan penalti yang dieksekusi oleh pemain Genoa, Junior Messias.",
+          "Sebagai juara bertahan, Inter Milan selanjutnya akan berhadapan dengan pemenang dari laga antara Bologna melawan Palermo di babak perempat final."
         ]
       },
       "attribution": {
         "brand": "Ajel",
         "text": "Source: Ajel",
-        "url": "https://english.ajel.sa/sports/edgbl7gu3"
+        "url": "https://english.ajel.sa/sports/j8x6139km"
       },
       "attribution_required": true,
-      "license_source": "Ajel Official Syndication and Attribution Policy"
+      "license_source": "Ajel Official Syndication and Attribution Policy",
+      "image_credit": "Foto: oscar federico bodini from Milan, Italy · CC BY 2.0 · Wikimedia Commons",
+      "image_license": "CC BY 2.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Consegna_Coppa_Italia._Inter-Roma_11_05_2006.jpg",
+      "image_source": "Wikimedia Commons"
+    },
+    {
+      "id": "f7d75110859c7a83",
+      "title": "Barcelona Umumkan Cedera Betis Frenkie de Jong",
+      "source_title": "Barcelona Umumkan Cedera Frenkie de Jong, Belum Pastikan Durasi Absen",
+      "summary": "Klub pemuncak klasemen La Liga Spanyol, Barcelona, secara resmi mengumumkan bahwa gelandang mereka, Frenkie de Jong, mengalami masalah pada bagian betis kiri.",
+      "related_clubs": [
+        {
+          "name": "Barcelona",
+          "slug": "barcelona"
+        }
+      ],
+      "category": "Berita Sepak Bola",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/3nibp53y7",
+      "published_at": "2026-12-01T15:01:21.096000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-12/298029-crop-uaRBuXbJ.jpg",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Barcelona Umumkan Cedera Betis Frenkie de Jong",
+        "lead": "Klub pemuncak klasemen La Liga Spanyol, Barcelona, secara resmi mengumumkan bahwa gelandang mereka, Frenkie de Jong, mengalami masalah pada bagian betis kiri.",
+        "paragraphs": [
+          "Pemain asal Belanda tersebut tampil sebagai starter saat menghadapi Deportivo La Coruna pada hari Minggu. Namun, ia harus ditarik keluar lapangan pada menit ke-65 setelah mengeluhkan rasa nyeri.",
+          "Pihak klub menyatakan bahwa durasi absen De Jong saat ini belum dapat dipastikan dan sepenuhnya bergantung pada bagaimana proses pemulihan cederanya berjalan ke depan.",
+          "Walau manajemen klub belum merilis kepastian waktu pemulihan, beberapa laporan memperkirakan sang gelandang mungkin harus menepi sampai lima pekan. Jadwal berikutnya, Barcelona akan bertanding melawan tim peringkat kedua klasemen, Atletico Madrid, pada hari Rabu.",
+          "Artikel berita ini diterjemahkan langsung dari edisi bahasa Arab media AJEL."
+        ]
+      },
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/3nibp53y7"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id"
+    },
+    {
+      "id": "894eacf76d0ed8c0",
+      "title": "Lamine Yamal Tegaskan Ambisi Barcelona Juarai Liga Champions",
+      "source_title": "Lamine Yamal: Kami Akan Berjuang Raih Liga Champions",
+      "summary": "Pemain muda andalan Barcelona, Lamine Yamal, menyatakan tekad kuat klubnya untuk memburu gelar juara Liga Champions Eropa musim ini.",
+      "related_clubs": [
+        {
+          "name": "Barcelona",
+          "slug": "barcelona"
+        }
+      ],
+      "category": "Sepak Bola Usia Muda",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/spa43uhpa",
+      "published_at": "2026-12-01T11:44:10.660000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-12/featured-crop-BZnB3dQr.jpg",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Lamine Yamal Tegaskan Ambisi Barcelona Juarai Liga Champions",
+        "lead": "Pemain muda andalan Barcelona, Lamine Yamal, menyatakan tekad kuat klubnya untuk memburu gelar juara Liga Champions Eropa musim ini.",
+        "paragraphs": [
+          "Yamal menggarisbawahi bahwa pencapaian tersebut memerlukan kerja keras, konsentrasi tinggi, serta kekompakan tim secara konsisten. Menurutnya, meraih trofi bergengsi ini tidak bisa terjadi begitu saja tanpa adanya perjuangan maksimal di lapangan.",
+          "Lebih lanjut, ia mengingatkan rekan-rekan setimnya agar tidak lekas berpuas diri meski telah meraih kemenangan. Mengingat kompetisi masih berada di bulan November dan menyisakan jalan panjang, skuad Blaugrana diminta untuk terus berjuang hingga tuntas."
+        ]
+      },
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/spa43uhpa"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id"
     },
     {
       "id": "701357186f691738",
@@ -1051,81 +1136,6 @@
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/002cmqah3"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id"
-    },
-    {
-      "id": "2e4c55345f8b0d62",
-      "title": "Juventus Gilas Venesia 4-0 Tanpa Balas di Liga Italia",
-      "source_title": "Juventus Bungkam Venesia 4-0 di Liga Italia",
-      "summary": "Juventus sukses mengamankan kemenangan meyakinkan 4-0 saat menjamu Venesia pada pertandingan pekan ke-12 kompetisi Serie A.",
-      "related_clubs": [
-        {
-          "name": "Juventus",
-          "slug": "juventus"
-        }
-      ],
-      "category": "Serie A",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/a7ulh0ocr",
-      "published_at": "2026-11-22T14:28:19.157000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/HXu2V-SW4AA9cNi-crop-M6cw8c2f.jpg",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Juventus Gilas Venesia 4-0 Tanpa Balas di Liga Italia",
-        "lead": "Juventus sukses mengamankan kemenangan meyakinkan 4-0 saat menjamu Venesia pada pertandingan pekan ke-12 kompetisi Serie A.",
-        "paragraphs": [
-          "Meskipun paruh pertama laga ditutup tanpa adanya gol dari kedua kubu, skuad asuhan tuan rumah mengamuk dengan membobol gawang lawan sebanyak empat kali pada jalannya babak kedua.",
-          "Pemain asal Jerman, Nikolaus Woltemade, memecah kebuntuan lewat gol pembuka pada menit ke-53 yang kemudian disusul oleh torehan Teun Koopmeiners asal Belanda enam menit berselang.",
-          "Juan Cabal asal Kolombia memperbesar keunggulan pada menit ke-65 sebelum Randal Kolo Muani asal Prancis memastikan pesta gol ditutup pada menit ke-71.",
-          "Tambahan tiga angka ini membawa Juventus mengoleksi total 21 poin dan menempati posisi keenam, sedangkan Venesia tertahan di peringkat kedua dari bawah dengan perolehan enam poin."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/a7ulh0ocr"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id"
-    },
-    {
-      "id": "5479710e661ae9f4",
-      "title": "Peluang Cristiano Ronaldo Main Bareng Ancang-Ancang di Al Nassr",
-      "source_title": "Akankah 'tarian terakhir' Cristiano Ronaldo terjadi bersama putranya di Al Nassr?",
-      "summary": "Cristiano Ronaldo semakin mendekati impian lamanya untuk berbagi lapangan dengan sang putra, setelah Cristiano Ronaldo Jr. mendapat kesempatan mengikuti sesi latihan bersama skuad utama Al Nassr.",
-      "related_clubs": [
-        {
-          "name": "Al Nassr",
-          "slug": "al-nassr"
-        }
-      ],
-      "category": "Berita Sepak Bola",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/qaegf3zmf",
-      "published_at": "2026-11-30T17:31:08.174000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/كريستيانو-رونالدو-جونيور-cbZY1zav.webp",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Peluang Cristiano Ronaldo Main Bareng Ancang-Ancang di Al Nassr",
-        "lead": "Cristiano Ronaldo semakin mendekati impian lamanya untuk berbagi lapangan dengan sang putra, setelah Cristiano Ronaldo Jr. mendapat kesempatan mengikuti sesi latihan bersama skuad utama Al Nassr.",
-        "paragraphs": [
-          "Panggilan untuk berlatih bersama tim senior tersebut diberikan oleh pelatih Ange Postecoglou di markas klub yang terletak di Riyadh. Ronaldo Jr. sebelumnya telah menimba ilmu di tim junior Al Nassr selama beberapa tahun setelah sempat berada di akademi Juventus dan Manchester United, serta baru-baru ini mencetak dua gol untuk tim U-17 saat melawan Al Ittihad dan menjalani debut bersama tim nasional U-17 Portugal.",
-          "Keinginan untuk tampil bersama sang anak di level profesional pernah diungkapkan oleh sang bintang asal Portugal tersebut dalam wawancara dengan program Prancis Téléfoot pada Februari 2025. Di usianya yang kini menginjak 41 tahun, Ronaldo menyadari bahwa faktor waktu merupakan tantangan terbesar karena peluang tersebut sangat bergantung pada berapa lama ia masih aktif bermain.",
-          "Meski sudah berlatih dengan tim utama, Ronaldo Jr. belum bisa langsung diturunkan dalam pertandingan resmi karena penyerang berusia 16 tahun itu belum menandatangani kontrak profesional. Oleh karena itu, kesempatan ini menjadi momen bagi sang pemain muda untuk beradaptasi dengan tuntutan level senior dan menimba pengalaman di bawah arahan Postecoglou sebelum benar-benar mewujudkan laga bersejarah bersama ayahnya."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/qaegf3zmf"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
