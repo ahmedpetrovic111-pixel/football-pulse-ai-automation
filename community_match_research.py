@@ -24,7 +24,7 @@ MODEL = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
 API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
 GROQ_KEY = os.getenv("GROQ_API_KEY", "").strip()
 USER_AGENT = "7SPORT-community-match-research/0.2"
-WINDOW_DAYS = 7
+WINDOW_DAYS = 3
 
 # club2 list copied from the user's 7.SPORT Space screenshot.
 PRIORITY_CLUBS = {
@@ -88,7 +88,7 @@ def gemini_research(matches: list[dict]) -> tuple[dict, list[dict]]:
         raise RuntimeError("Secret GEMINI_API_KEY belum tersedia.")
     prompt = f"""
 Anda adalah peneliti fakta pertandingan untuk redaksi 7.SPORT.
-Cari pertandingan yang telah selesai dalam TUJUH HARI TERAKHIR pada enam kompetisi: Premier League (PL), LaLiga (PD), Serie A (SA), Bundesliga (BL1), Ligue 1 (FL1), dan UEFA Champions League (CL). Jangan membatasi pencarian hanya pada daftar fixture. Jika daftar fixture kosong atau tidak lengkap, tetap lakukan pencarian mandiri berdasarkan tanggal dan kompetisi. Daftar fixture di bawah hanyalah petunjuk/baseline opsional untuk pemeriksaan silang.
+Cari pertandingan yang telah selesai dalam TIGA HARI TERAKHIR pada enam kompetisi: Premier League (PL), LaLiga (PD), Serie A (SA), Bundesliga (BL1), Ligue 1 (FL1), dan UEFA Champions League (CL). Jangan membatasi pencarian hanya pada daftar fixture. Jika daftar fixture kosong atau tidak lengkap, tetap lakukan pencarian mandiri berdasarkan tanggal dan kompetisi. Daftar fixture di bawah hanyalah petunjuk/baseline opsional untuk pemeriksaan silang.
 
 KEBIJAKAN SUMBER:
 - Prioritaskan konten komunitas penggemar yang terbuka untuk publik: posting publik
