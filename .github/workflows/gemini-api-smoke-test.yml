@@ -1,0 +1,68 @@
+name: 7.SPORT Gemini API Smoke Test (No Grounding)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  gemini-smoke-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Test Gemini API without Google Search
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash-lite
+        run: |
+          python - <<'PY'
+          import json, os, urllib.request, urllib.error
+
+          key = os.environ.get("GEMINI_API_KEY", "").strip()
+          model = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
+          if not key:
+              raise SystemExit("FAIL: GEMINI_API_KEY secret is missing.")
+
+          url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+          payload = {
+              "contents": [{
+                  "role": "user",
+                  "parts": [{"text": "Balas singkat dalam Bahasa Indonesia: API Gemini berhasil menerima permintaan biasa tanpa Google Search. Sertakan kata BERHASIL."}]
+              }],
+              "generationConfig": {"temperature": 0, "maxOutputTokens": 100}
+          }
+          request = urllib.request.Request(
+              url,
+              data=json.dumps(payload).encode("utf-8"),
+              headers={"Content-Type": "application/json", "x-goog-api-key": key},
+              method="POST"
+          )
+          try:
+              with urllib.request.urlopen(request, timeout=60) as response:
+                  data = json.loads(response.read().decode("utf-8"))
+              candidates = data.get("candidates") or []
+              parts = (candidates[0].get("content") or {}).get("parts", []) if candidates else []
+              answer = " ".join(p.get("text", "") for p in parts if isinstance(p, dict)).strip()
+              if not answer:
+                  raise SystemExit("FAIL: API returned no text candidate.")
+              print("RESULT: SUCCESS")
+              print("MODEL:", model)
+              print("RESPONSE:", answer[:1000])
+          except urllib.error.HTTPError as exc:
+              detail = exc.read().decode("utf-8", errors="replace")[:1200]
+              print("RESULT: API_ERROR")
+              print("HTTP_STATUS:", exc.code)
+              print("ERROR_DETAIL:", detail)
+              raise SystemExit(1)
+          except Exception as exc:
+              print("RESULT: TEST_ERROR")
+              print("ERROR_TYPE:", type(exc).__name__)
+              print("ERROR_DETAIL:", str(exc)[:500])
+              raise SystemExit(1)
+          PY
