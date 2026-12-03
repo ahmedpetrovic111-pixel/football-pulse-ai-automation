@@ -1,50 +1,382 @@
 {
   "site": "Football Pulse AI",
-  "updated_at": "2026-12-02T06:33:16.413508+00:00",
+  "updated_at": "2026-12-03T08:18:30.742974+00:00",
   "total": 30,
   "sources_checked": 4,
   "articles": [
     {
-      "id": "97ec7e862c930ef5",
-      "title": "Inter Milan Singkirkan Genoa untuk Melaju ke Perempat Final Coppa Italia",
-      "source_title": "Inter Milan defeat Genoa to reach Coppa Italia quarterfinals",
-      "summary": "Inter Milan sukses memastikan tiket ke babak perempat final Coppa Italia usai meraih kemenangan tipis 1-0 atas Genoa pada pertandingan babak 16 besar yang berlangsung di kandang pada Selasa malam.",
+      "id": "201f4b00f17ac038",
+      "title": "Hansi Flick Ungkap Kondisi Lamine Yamal Usai Laga Kontra Atletico Madrid",
+      "source_title": "Flick Jelaskan Kondisi Yamal Usai Ditarik Keluar dan Ungkap Alasan Keputusan Taktis",
+      "summary": "Pelatih Barcelona, Hansi Flick, memberikan penjelasan terkait situasi Lamine Yamal yang ditarik keluar lapangan dalam pertandingan Liga Spanyol melawan Atletico Madrid.",
       "related_clubs": [
         {
-          "name": "Inter Milan",
-          "slug": "inter-milan"
+          "name": "Barcelona",
+          "slug": "barcelona"
+        },
+        {
+          "name": "Atletico Madrid",
+          "slug": "atletico-madrid"
         }
       ],
-      "category": "Serie A",
+      "category": "Berita Sepak Bola",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/dtzqy9uev",
+      "published_at": "2026-12-03T06:13:20.346000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-12/template-person-1-1796277138025-8C1BlfvZ.jpg",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Hansi Flick Ungkap Kondisi Lamine Yamal Usai Laga Kontra Atletico Madrid",
+        "lead": "Pelatih Barcelona, Hansi Flick, memberikan penjelasan terkait situasi Lamine Yamal yang ditarik keluar lapangan dalam pertandingan Liga Spanyol melawan Atletico Madrid.",
+        "paragraphs": [
+          "Flick memastikan bahwa suporter tidak perlu khawatir karena Yamal tidak mengalami cedera, meskipun sang pemain penyerang muda tersebut sempat terlihat merasa kelelahan serta mengalami sedikit ketidaknyamanan pada bagian otot paha belakangnya.",
+          "Dalam pertandingan lanjutan kompetisi Liga Spanyol tersebut, Barcelona berhasil mengamankan kemenangan dengan skor tipis 2-1 atas Atletico Madrid.",
+          "Kendati meraih hasil positif, Flick secara terbuka mengakui bahwa situasi pada penghujung laga terasa sangat menegangkan akibat kegagalan timnya dalam mengontrol jalannya sisa pertandingan secara optimal, meskipun beberapa peluang sempat tercipta."
+        ]
+      },
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/dtzqy9uev"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id"
+    },
+    {
+      "id": "739ed4dbdcf3c79e",
+      "title": "Flick Berikan Penjelasan Terkait Kondisi Yamal Usai Laga Kontra Atletico",
+      "source_title": "Flick reassures Barcelona fans over Yamal injury, explains tactical risk",
+      "summary": "Pelatih Barcelona, Hansi Flick, memberikan penjelasan sekaligus menenangkan para pendukung klub mengenai kondisi fisik Lamine Yamal yang ditarik keluar dalam pertandingan melawan Atletico Madrid.",
+      "related_clubs": [
+        {
+          "name": "Barcelona",
+          "slug": "barcelona"
+        },
+        {
+          "name": "Atletico Madrid",
+          "slug": "atletico-madrid"
+        }
+      ],
+      "category": "Berita Sepak Bola",
       "source": "Ajel English",
-      "source_url": "https://english.ajel.sa/sports/j8x6139km",
-      "published_at": "2026-12-02T00:04:43+00:00",
-      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Consegna_Coppa_Italia._Inter-Roma_11_05_2006.jpg/960px-Consegna_Coppa_Italia._Inter-Roma_11_05_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "source_url": "https://english.ajel.sa/sports/b8eqse064",
+      "published_at": "2026-12-03T06:13:20+00:00",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/LFP_-_Barcelona_vs_Mallorca_pre-match_-_Oct_3rd_2010.jpg/960px-LFP_-_Barcelona_vs_Mallorca_pre-match_-_Oct_3rd_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
       "language": "id",
       "source_language": "en",
       "status": "source_only",
       "editorial_status": "published",
       "editorial_content": {
-        "title": "Inter Milan Singkirkan Genoa untuk Melaju ke Perempat Final Coppa Italia",
-        "lead": "Inter Milan sukses memastikan tiket ke babak perempat final Coppa Italia usai meraih kemenangan tipis 1-0 atas Genoa pada pertandingan babak 16 besar yang berlangsung di kandang pada Selasa malam.",
+        "title": "Flick Berikan Penjelasan Terkait Kondisi Yamal Usai Laga Kontra Atletico",
+        "lead": "Pelatih Barcelona, Hansi Flick, memberikan penjelasan sekaligus menenangkan para pendukung klub mengenai kondisi fisik Lamine Yamal yang ditarik keluar dalam pertandingan melawan Atletico Madrid.",
         "paragraphs": [
-          "Gol tunggal yang menjadi penentu kemenangan Nerazzurri dicetak oleh bek asal Prancis, Benjamin Pavard, saat pertandingan berjalan pada menit ke-33.",
-          "Menjelang akhir laga tepatnya pada menit ke-4+90 masa tambahan waktu, kiper Inter Ivan Provedel tampil gemilang dengan menggagalkan tendangan penalti yang dieksekusi oleh pemain Genoa, Junior Messias.",
-          "Sebagai juara bertahan, Inter Milan selanjutnya akan berhadapan dengan pemenang dari laga antara Bologna melawan Palermo di babak perempat final."
+          "Flick menegaskan bahwa penarikan sang penyerang muda murni disebabkan oleh faktor kelelahan, dan memastikan pemain tersebut sama sekali tidak mengalami cedera serius.",
+          "Dalam penjelasannya seusai pertandingan, pelatih asal Jerman itu menyebutkan bahwa Yamal sempat mengeluhkan sedikit rasa tidak nyaman pada bagian otot hamstring-nya akibat kelelahan bermain.",
+          "Meskipun timnya sukses mengamankan kemenangan 2-1, Flick tidak menepis bahwa menit-menit akhir pertandingan berjalan sangat menegangkan bagi timnya karena kurangnya kontrol kendali permainan menjelang laga usai."
         ]
       },
       "attribution": {
         "brand": "Ajel",
         "text": "Source: Ajel",
-        "url": "https://english.ajel.sa/sports/j8x6139km"
+        "url": "https://english.ajel.sa/sports/b8eqse064"
       },
       "attribution_required": true,
       "license_source": "Ajel Official Syndication and Attribution Policy",
-      "image_credit": "Foto: oscar federico bodini from Milan, Italy · CC BY 2.0 · Wikimedia Commons",
-      "image_license": "CC BY 2.0",
-      "image_license_url": "https://creativecommons.org/licenses/by/2.0",
-      "image_page_url": "https://commons.wikimedia.org/wiki/File:Consegna_Coppa_Italia._Inter-Roma_11_05_2006.jpg",
+      "image_credit": "Foto: Paolo Costa Baldi · CC BY-SA 3.0 · Wikimedia Commons",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:LFP_-_Barcelona_vs_Mallorca_pre-match_-_Oct_3rd_2010.jpg",
       "image_source": "Wikimedia Commons"
+    },
+    {
+      "id": "e1d2862ae558ca89",
+      "title": "Flick Ungkap Kondisi Yamal Usai Laga Kontra Atletico",
+      "source_title": "فليك يوضح وضع يامال بعد خروجه ويكشف سرّ \"مجازفة\" تكتيكية",
+      "summary": "Pelatih Hansi Flick memberikan penjelasan mengenai situasi Lamyne Yamal setelah ditarik keluar dalam pertandingan La Liga menghadapi Atletico Madrid.",
+      "related_clubs": [],
+      "category": "Berita Sepak Bola",
+      "source": "Ajel Sport (Arabic)",
+      "source_url": "https://ajel.sa/sports/czvw53fcn",
+      "published_at": "2026-12-03T06:13:00+00:00",
+      "image_url": "",
+      "language": "id",
+      "source_language": "ar",
+      "status": "source_only",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Flick Ungkap Kondisi Yamal Usai Laga Kontra Atletico",
+        "lead": "Pelatih Hansi Flick memberikan penjelasan mengenai situasi Lamyne Yamal setelah ditarik keluar dalam pertandingan La Liga menghadapi Atletico Madrid.",
+        "paragraphs": [
+          "Hansi Flick memberikan ketenangan kepada para pendukung Barcelona dengan menyatakan bahwa Yamal tidak mengalami cedera serius. Sang pemain hanya merasakan kelelahan dan sempat mengeluhkan sakit pada bagian otot hamstring ketika pertandingan berlangsung.",
+          "Dalam duel tersebut, Barcelona sukses mengamankan kemenangan dengan skor 2-1. Kendati demikian, Flick mengakui bahwa fase akhir pertandingan berjalan dengan sangat menegangkan bagi timnya.",
+          "Juru taktik asal Jerman itu juga menambahkan bahwa timnya sebenarnya mempunyai sejumlah peluang untuk mencetak gol, namun gagal menguasai jalannya permainan dengan baik pada menit-menit akhir."
+        ]
+      },
+      "attribution": {
+        "brand": "Ajel",
+        "text": "المصدر: صحيفة عاجل",
+        "url": "https://ajel.sa/sports/czvw53fcn"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Official Syndication and Attribution Policy"
+    },
+    {
+      "id": "80ef57cb5b0fb9a0",
+      "title": "Barcelona Taklukkan Atletico Madrid 2-1 dan Mantap di Puncak La Liga",
+      "source_title": "Barcelona kalahkan Atletico Madrid, kokoh di puncak La Liga",
+      "summary": "Barcelona sukses mengamankan kemenangan tipis 2-1 saat menjamu Atletico Madrid dalam pertandingan tunda pekan ke-23 Liga Spanyol yang dilangsungkan pada Rabu malam.",
+      "related_clubs": [
+        {
+          "name": "Barcelona",
+          "slug": "barcelona"
+        },
+        {
+          "name": "Atletico Madrid",
+          "slug": "atletico-madrid"
+        }
+      ],
+      "category": "LaLiga",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/vb535zxm0",
+      "published_at": "2026-12-02T23:58:27.481000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-10/برشلونة-1FgsWX59.png",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Barcelona Taklukkan Atletico Madrid 2-1 dan Mantap di Puncak La Liga",
+        "lead": "Barcelona sukses mengamankan kemenangan tipis 2-1 saat menjamu Atletico Madrid dalam pertandingan tunda pekan ke-23 Liga Spanyol yang dilangsungkan pada Rabu malam.",
+        "paragraphs": [
+          "Keunggulan tuan rumah dibuka melalui eksekusi penalti Rafinha ketika pertandingan memasuki menit ke-27. Selepas turun minum, Barcelona memperbesar keunggulan berkat gol yang dicetak oleh Lamine Yamal pada menit ke-50.",
+          "Tim tamu sempat memperkecil ketertinggalan menjelang akhir laga melalui gol Jonathan David saat pertandingan menginjak menit ke-88.",
+          "Berkat tambahan tiga angka ini, Barcelona semakin kokoh memimpin puncak klasemen sementara dengan perolehan 42 poin, unggul enam angka atas Real Madrid di tangga kedua serta delapan angka dari Atletico Madrid yang menduduki peringkat ketiga."
+        ]
+      },
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/vb535zxm0"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy",
+      "source_language": "id"
+    },
+    {
+      "id": "e1d8bdc19e70513d",
+      "title": "Barcelona Perlebar Jarak di Puncak Klasemen La Liga Usai Taklukkan Atletico Madrid",
+      "source_title": "Barcelona defeat Atletico Madrid to extend La Liga lead",
+      "summary": "Barcelona semakin kukuh di puncak klasemen sementara Liga Spanyol setelah sukses mengamankan kemenangan tipis atas Atletico Madrid dalam laga tunda pekan ke-23.",
+      "related_clubs": [
+        {
+          "name": "Barcelona",
+          "slug": "barcelona"
+        },
+        {
+          "name": "Atletico Madrid",
+          "slug": "atletico-madrid"
+        }
+      ],
+      "category": "LaLiga",
+      "source": "Ajel English",
+      "source_url": "https://english.ajel.sa/sports/arey2rbm7",
+      "published_at": "2026-12-02T23:58:19+00:00",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/LFP_-_Barcelona_vs_Mallorca_pre-match_-_Oct_3rd_2010.jpg/960px-LFP_-_Barcelona_vs_Mallorca_pre-match_-_Oct_3rd_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "language": "id",
+      "source_language": "en",
+      "status": "source_only",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Barcelona Perlebar Jarak di Puncak Klasemen La Liga Usai Taklukkan Atletico Madrid",
+        "lead": "Barcelona semakin kukuh di puncak klasemen sementara Liga Spanyol setelah sukses mengamankan kemenangan tipis atas Atletico Madrid dalam laga tunda pekan ke-23.",
+        "paragraphs": [
+          "Bermain di kandang pada Rabu malam, Blaugrana mampu unggul lebih dulu melalui eksekusi penalti Raphinha pada menit ke-27. Keunggulan tuan rumah kemudian bertambah ketika pertandingan berjalan lima puluh menit berkat gol yang dicetak oleh Lamine Yamal.",
+          "Tim tamu sempat memperkecil ketinggalan menjelang akhir laga lewat gol Jonathan David pada menit ke-88, namun skor 2-1 tetap bertahan hingga pertandingan usai untuk kemenangan Barcelona.",
+          "Tambahan tiga angka ini membuat Barcelona kini mengumpulkan total 42 poin di posisi teratas, unggul enam angka atas Real Madrid di peringkat kedua serta terpaut delapan poin dari Atletico Madrid yang berada di tangga ketiga."
+        ]
+      },
+      "attribution": {
+        "brand": "Ajel",
+        "text": "Source: Ajel",
+        "url": "https://english.ajel.sa/sports/arey2rbm7"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Official Syndication and Attribution Policy",
+      "image_credit": "Foto: Paolo Costa Baldi · CC BY-SA 3.0 · Wikimedia Commons",
+      "image_license": "CC BY-SA 3.0",
+      "image_license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:LFP_-_Barcelona_vs_Mallorca_pre-match_-_Oct_3rd_2010.jpg",
+      "image_source": "Wikimedia Commons"
+    },
+    {
+      "id": "1aeb0c5738981f97",
+      "title": "برشلونة يفوز على أتلتيكو مدريد ويعزز صدارته للدوري الإسباني",
+      "source_title": "برشلونة يفوز على أتلتيكو مدريد ويعزز صدارته للدوري الإسباني",
+      "summary": "فاز فريق برشلونة على ضيفه أتلتيكو مدريد بهدفين مقابل هدف مساء أمس الأربعاء، في مباراة مقدمة من الجولة الـ(23) من الدوري الإسباني لكرة القدم.",
+      "related_clubs": [],
+      "category": "Berita Sepak Bola",
+      "source": "Ajel Sport (Arabic)",
+      "source_url": "https://ajel.sa/sports/wnbxrlzhg",
+      "published_at": "2026-12-02T23:58:16+00:00",
+      "image_url": "",
+      "language": "ar",
+      "source_language": "ar",
+      "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
+      "attribution": {
+        "brand": "Ajel",
+        "text": "المصدر: صحيفة عاجل",
+        "url": "https://ajel.sa/sports/wnbxrlzhg"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Official Syndication and Attribution Policy"
+    },
+    {
+      "id": "1d98f95c9d705f7b",
+      "title": "Real Madrid return to winning ways with 4-0 victory over Real Sociedad",
+      "source_title": "Real Madrid return to winning ways with 4-0 victory over Real Sociedad",
+      "summary": "Real Madrid defeated Real Sociedad 4-0 away in a match brought forward from the 23rd round, reclaiming second place in the standings.",
+      "related_clubs": [
+        {
+          "name": "Real Madrid",
+          "slug": "real-madrid"
+        },
+        {
+          "name": "Real Sociedad",
+          "slug": "real-sociedad"
+        }
+      ],
+      "category": "LaLiga",
+      "source": "Ajel English",
+      "source_url": "https://english.ajel.sa/sports/qm6u23xh8",
+      "published_at": "2026-12-02T22:01:56+00:00",
+      "image_url": "",
+      "language": "en",
+      "source_language": "en",
+      "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
+      "attribution": {
+        "brand": "Ajel",
+        "text": "Source: Ajel",
+        "url": "https://english.ajel.sa/sports/qm6u23xh8"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Official Syndication and Attribution Policy"
+    },
+    {
+      "id": "f222bdd67c0680d0",
+      "title": "Real Madrid Kembali ke Jalur Kemenangan dengan Empat Gol ke Gawang Sociedad di La Liga",
+      "source_title": "Real Madrid Kembali ke Jalur Kemenangan dengan Empat Gol ke Gawang Sociedad di La Liga",
+      "summary": "Real Madrid meraih kemenangan telak 4-0 atas tuan rumah Real Sociedad dalam laga pekan ke-23 La Liga Spanyol.",
+      "related_clubs": [
+        {
+          "name": "Real Madrid",
+          "slug": "real-madrid"
+        },
+        {
+          "name": "Real Sociedad",
+          "slug": "real-sociedad"
+        }
+      ],
+      "category": "LaLiga",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/sdig4iwua",
+      "published_at": "2026-12-02T22:01:42.077000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-12/Capture-ygiUzMfn.png",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/sdig4iwua"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
+      "id": "2dc6893a344a226a",
+      "title": "ريال مدريد يعود لسكة الانتصارات برباعية في مرمى سوسييداد بالدوري الإسباني",
+      "source_title": "ريال مدريد يعود لسكة الانتصارات برباعية في مرمى سوسييداد بالدوري الإسباني",
+      "summary": "فاز ريال مدريد على مضيفه ريال سوسييداد بأربعة أهداف دون رد، اليوم في مباراة مقدمة من الجولة الثالثة والعشرين من منافسات الدوري الإسباني لكرة القدم.",
+      "related_clubs": [],
+      "category": "Berita Sepak Bola",
+      "source": "Ajel Sport (Arabic)",
+      "source_url": "https://ajel.sa/sports/n9fyyg2kc",
+      "published_at": "2026-12-02T22:01:38+00:00",
+      "image_url": "",
+      "language": "ar",
+      "source_language": "ar",
+      "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
+      "attribution": {
+        "brand": "Ajel",
+        "text": "المصدر: صحيفة عاجل",
+        "url": "https://ajel.sa/sports/n9fyyg2kc"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Official Syndication and Attribution Policy"
+    },
+    {
+      "id": "0d51d55147e021d4",
+      "title": "Mbappé Pimpin Real Madrid Hadapi Sociedad, Güler Gantikan Bellingham",
+      "source_title": "Mbappé Pimpin Real Madrid Hadapi Sociedad, Güler Gantikan Bellingham",
+      "summary": "Kylian Mbappé memimpin lini serang Real Madrid melawan Real Sociedad di La Liga, sementara Arda Güler menggantikan Jude Bellingham yang absen karena skorsing.",
+      "related_clubs": [
+        {
+          "name": "Real Madrid",
+          "slug": "real-madrid"
+        },
+        {
+          "name": "Real Sociedad",
+          "slug": "real-sociedad"
+        }
+      ],
+      "category": "Berita Sepak Bola",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/5wsetdo11",
+      "published_at": "2026-12-02T17:52:42.371000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-10/مبابي-O40umRu1.webp",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/5wsetdo11"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
+    },
+    {
+      "id": "1ccd2edc9240ad23",
+      "title": "Jorginho Terancam Sanksi Larangan Bermain Setelah Gagal Tes Doping",
+      "source_title": "Jorginho Terancam Sanksi Larangan Bermain Setelah Gagal Tes Doping",
+      "summary": "Mantan pemain timnas Italia, Jorginho, menghadapi sanksi larangan bermain dalam periode lama setelah gagal tes doping.",
+      "related_clubs": [],
+      "category": "Tim Nasional",
+      "source": "Ajel",
+      "source_url": "https://indonesian.ajel.sa/olahraga/82v4qz7cx",
+      "published_at": "2026-12-02T15:25:30.384000+00:00",
+      "image_url": "https://cdn.ajel.sa/articles/2026-12/جورجينو-lacxWJdL.jpg",
+      "language": "id",
+      "status": "source_only",
+      "editorial_status": "insufficient_source_material",
+      "editorial_content": null,
+      "attribution": {
+        "brand": "صحيفة عاجل",
+        "text": "Sumber: Ajel",
+        "url": "https://indonesian.ajel.sa/olahraga/82v4qz7cx"
+      },
+      "attribution_required": true,
+      "license_source": "Ajel Wire Usage and Attribution Policy"
     },
     {
       "id": "f7d75110859c7a83",
@@ -758,384 +1090,6 @@
         "brand": "صحيفة عاجل",
         "text": "Sumber: Ajel",
         "url": "https://indonesian.ajel.sa/olahraga/3kl8gxw7w"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id"
-    },
-    {
-      "id": "01d8ff3359d0a534",
-      "title": "Barcelona Tanpa Lamine Yamal Kontra Sabah di Liga Champions",
-      "source_title": "Barcelona Umumkan Lamine Yamal Absen di Liga Champions karena Cedera",
-      "summary": "Pemain sayap Barcelona, Lamine Yamal, dipastikan tidak dapat memperkuat timnya saat menghadapi Sabah dalam ajang Liga Champions pada Rabu mendatang karena mengalami masalah pada pergelangan kaki kanannya.",
-      "related_clubs": [
-        {
-          "name": "Barcelona",
-          "slug": "barcelona"
-        }
-      ],
-      "category": "Berita Sepak Bola",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/f4anvypda",
-      "published_at": "2026-11-23T12:08:06.891000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-10/لامين-يامال-3LvJcqVF.jpg",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Barcelona Tanpa Lamine Yamal Kontra Sabah di Liga Champions",
-        "lead": "Pemain sayap Barcelona, Lamine Yamal, dipastikan tidak dapat memperkuat timnya saat menghadapi Sabah dalam ajang Liga Champions pada Rabu mendatang karena mengalami masalah pada pergelangan kaki kanannya.",
-        "paragraphs": [
-          "Berdasarkan keterangan resmi klub asal Katalan tersebut, gangguan fisik yang dialami pemain berusia 19 tahun ini tergolong ringan. Keputusan memarkir Yamal diambil sebagai tindakan pencegahan agar ia bisa pulih tepat waktu untuk pertandingan Liga Spanyol melawan Deportivo La Coruña pada hari Minggu berikutnya.",
-          "Yamal diketahui mulai merasakan nyeri pada bagian pergelangan kakinya saat menjalani sesi pemanasan menjelang pertandingan melawan Villarreal. Walau sempat bermain penuh dalam laga yang dimenangkan Barcelona dengan skor 3-2 itu, tim medis akhirnya memutuskan untuk mengistirahatkannya pada pertandingan Eropa mendatang agar kondisinya tidak semakin memburuk.",
-          "Sebelumnya, pemain asal Spanyol ini tampil cemerlang dalam kemenangan atas Villarreal meskipun sempat gagal mencetak gol dari titik penalti pada awal pertandingan. Kontribusinya terlihat saat ia memberikan umpan matang yang berbuah gol penyeimbang oleh Fermín López serta mengirimkan umpan tumit yang berujung pada gol penentuan kemenangan oleh Eric García."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/f4anvypda"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id"
-    },
-    {
-      "id": "2e41d52e50b64da5",
-      "title": "Cedera Ligamen Désiré Doué di PSG Picu Diskusi Soal Masalah Gigi",
-      "source_title": "Cedera Ligamen Doi Picu Pertanyaan soal Hubungan Masalah Gigi dan Cedera Olahraga",
-      "summary": "Penyerang Paris Saint-Germain, Désiré Doué, harus menepi akibat cedera ligamen anterior yang memunculkan pembahasan mengenai dugaan keterkaitan dengan masalah gigi yang sempat dialaminya.",
-      "related_clubs": [
-        {
-          "name": "Paris Saint-Germain",
-          "slug": "paris-saint-germain"
-        }
-      ],
-      "category": "Berita Sepak Bola",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/ktifkp132",
-      "published_at": "2026-11-23T10:35:22.373000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/ديزيري-دوي-MfEpjvMt.webp",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Cedera Ligamen Désiré Doué di PSG Picu Diskusi Soal Masalah Gigi",
-        "lead": "Penyerang Paris Saint-Germain, Désiré Doué, harus menepi akibat cedera ligamen anterior yang memunculkan pembahasan mengenai dugaan keterkaitan dengan masalah gigi yang sempat dialaminya.",
-        "paragraphs": [
-          "Doué mendapatkan masalah pada lututnya ketika melawan Nice usai menyumbangkan gol kedua bagi Paris Saint-Germain, yang membuatnya harus ditarik keluar lapangan. Situasi ini menambah daftar pemain PSG yang cedera setelah sebelumnya Khvicha Kvaratskhelia juga mengalami masalah serupa sekitar satu bulan sebelumnya.",
-          "Berdasarkan informasi RMC Sport, insiden tersebut muncul berselang beberapa hari usai Doué harus mencabut giginya akibat benturan melawan pemain Italia, Davide Frattesi, pada tanggal 12 November. Kondisi ini lantas memicu tanda tanya seputar potensi dampak masalah gigi terhadap kondisi fisik pemain.",
-          "Kend demikian, para ahli kesehatan gigi seperti Pascal Demarche dan Raphael Pétache menyatakan keraguan mereka dan menilai tidak terdapat kaitan langsung antara pencabutan gigi dengan robeknya ligamen. Mereka berpandangan bahwa cedera tersebut lebih dipengaruhi oleh faktor mekanis seperti posisi kaki serta tekanan berat badan, sementara pelindung gigi yang dipakai juga disebut tidak memicu perubahan signifikan pada tubuh atlet.",
-          "Pihak Paris Saint-Germain menyatakan bahwa sang penyerang mengalami robek ligamen dan dijadwalkan menjalani operasi sebelum penghujung November, yang kemudian dilanjutkan dengan proses pemulihan panjang."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/ktifkp132"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id"
-    },
-    {
-      "id": "50e807b16fc1fb6c",
-      "title": "Rumah Gelandang PSG Désiré Doué Nyaris Disatroni Maling",
-      "source_title": "Tiga Pencuri Coba Bobol Rumah Pemain PSG Désiré Doué",
-      "summary": "Kediaman milik penggawa Paris Saint-Germain, Désiré Doué, menjadi target aksi pembobolan ketika sang atlet sedang tidak berada di lokasi.",
-      "related_clubs": [
-        {
-          "name": "Paris Saint-Germain",
-          "slug": "paris-saint-germain"
-        }
-      ],
-      "category": "Berita Sepak Bola",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/vqcc9grp3",
-      "published_at": "2026-11-23T10:35:07.400000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/HDKkJT9hUS-1795385521-crop-upbA6e14.jpg",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Rumah Gelandang PSG Désiré Doué Nyaris Disatroni Maling",
-        "lead": "Kediaman milik penggawa Paris Saint-Germain, Désiré Doué, menjadi target aksi pembobolan ketika sang atlet sedang tidak berada di lokasi.",
-        "paragraphs": [
-          "Berdasarkan informasi yang dihimpun dari Le Parisien, sebanyak tiga orang pelaku kedapatan mencoba menyusup ke area taman kediaman Doué yang terletak di kawasan Yvelines. Meski sempat memanjat gerbang, para pelaku gagal membobol masuk ke dalam bangunan maupun merampas harta benda karena keburu kabur sebelum aparat kepolisian datang ke tempat kejadian.",
-          "Doué sendiri baru mengetahui insiden tersebut sesampainya ia di kediamannya sekembali dari pertandingan melawan Nice, di mana ia mendapati petugas keamanan sudah berjaga. Saksi mata menyebutkan bahwa para pelaku yang diduga berusia muda itu tampak berada di bawah pengaruh alkohol saat melancarkan percobaan pencurian tersebut.",
-          "Peristiwa kriminal ini datang bersamaan dengan musibah cedera robek ligamen anterior lutut yang diderita Doué dalam laga kontra Nice. Pihak klub menyatakan bahwa pemain asal Prancis tersebut harus segera menjalani tindakan operasi sebelum bulan ini berakhir dan diprediksi harus absen merumput hingga pengujung musim."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/vqcc9grp3"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id"
-    },
-    {
-      "id": "212164f803bcdbcd",
-      "title": "Werder Bremen Tempel Empat Besar Bundesliga Usai Bekuk Hamburg 3-0",
-      "source_title": "Werder Bremen Dekati Empat Besar Usai Kalahkan Hamburg 3-0 di Bundesliga",
-      "summary": "Werder Bremen sukses memangkas jarak dengan zona empat besar klasemen sementara Bundesliga setelah mengamankan kemenangan telak atas Hamburg.",
-      "related_clubs": [],
-      "category": "Bundesliga",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/83ywjiv1h",
-      "published_at": "2026-11-22T22:02:50.493000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/بريمن-JP5lMzY_.png",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Werder Bremen Tempel Empat Besar Bundesliga Usai Bekuk Hamburg 3-0",
-        "lead": "Werder Bremen sukses memangkas jarak dengan zona empat besar klasemen sementara Bundesliga setelah mengamankan kemenangan telak atas Hamburg.",
-        "paragraphs": [
-          "Bermain di kandang pada laga penutup pekan ke-10, Werder Bremen memastikan kemenangan tiga gol tanpa balas atas tim tamu Hamburg. Seluruh gol yang tercipta bagi tuan rumah dicetak pada paruh kedua pertandingan.",
-          "Marco Friedl membuka keunggulan lebih dulu bagi Bremen pada menit ke-55. Setelah gol tersebut, Justin Njinmah memperbesar keunggulan lewat dua gol cepat yang dicetaknya secara berturut-turut pada menit ke-66 dan menit ke-70.",
-          "Tambahan tiga poin ini membuat Werder Bremen kini menempati peringkat keenam dengan total 18 angka dari lima kemenangan, tiga hasil imbang, dan dua kekalahan. Di sisi lain, kekalahan keenam musim ini menempatkan Hamburg di posisi ke-12 dengan perolehan 12 poin."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/83ywjiv1h"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id"
-    },
-    {
-      "id": "b00fbfba17a570f9",
-      "title": "Liverpool Bungkam Manchester United Empat Gol Tanpa Balas di Anfield",
-      "source_title": "Liverpool kalahkan Manchester United 4-0 di pekan ke-11 Liga Inggris",
-      "summary": "Bermain di Stadion Anfield, Liverpool sukses meraih kemenangan telak 4-0 atas Manchester United dalam pertandingan puncak pekan ke-11 Liga Inggris.",
-      "related_clubs": [
-        {
-          "name": "Liverpool",
-          "slug": "liverpool"
-        },
-        {
-          "name": "Manchester United",
-          "slug": "manchester-united"
-        }
-      ],
-      "category": "Premier League",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/9prze0zvc",
-      "published_at": "2026-11-22T21:41:11.427000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-myD3_zbI.png",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Liverpool Bungkam Manchester United Empat Gol Tanpa Balas di Anfield",
-        "lead": "Bermain di Stadion Anfield, Liverpool sukses meraih kemenangan telak 4-0 atas Manchester United dalam pertandingan puncak pekan ke-11 Liga Inggris.",
-        "paragraphs": [
-          "Laga ini menjadi pertandingan perdana Manchester United di bawah arahan pelatih baru asal Argentina, Mauricio Pochettino. Tim tamu harus bermain dengan sepuluh orang setelah bek asal Prancis, Leny Yoro, diganjar kartu merah pada menit kedelapan.",
-          "Liverpool langsung memanfaatkan situasi tersebut dengan mencetak dua gol cepat melalui Dominik Szoboszlai pada menit kesepuluh dan Florian Wirtz pada menit ketiga belas. Keunggulan tuan rumah kemudian diperbesar oleh Rio Ngomouha pada menit ke-66 yang menorehkan sejarah sebagai pencetak gol termuda dalam duel kedua tim, sebelum Victor Muñoz menutup pesta gol lewat aksinya di menit ke-82.",
-          "Tambahan tiga poin membawa Liverpool naik ke posisi keempat klasemen sementara dengan perolehan 21 poin. Sebaliknya, Manchester United tertahan di peringkat ke-19 zona degradasi dengan koleksi delapan poin."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/9prze0zvc"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id"
-    },
-    {
-      "id": "b6495f77316bec3e",
-      "title": "Manchester United Pegang Rekor Pertahanan Terburuk di Lima Liga Top Eropa",
-      "source_title": "Manchester United Catat Pertahanan Terlemah di Liga Top Eropa dengan 34 Kebobolan",
-      "summary": "Manchester United mengalami musim 2026-2027 yang berat setelah lini belakang mereka tercatat sebagai yang paling rapuh di antara klub-klub dari lima liga utama Eropa.",
-      "related_clubs": [
-        {
-          "name": "Manchester United",
-          "slug": "manchester-united"
-        }
-      ],
-      "category": "Berita Sepak Bola",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/3p2j6hejx",
-      "published_at": "2026-11-22T20:38:17.880000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/HXv8qqubkAEdSmo-aZAs90kq.jpg",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Manchester United Pegang Rekor Pertahanan Terburuk di Lima Liga Top Eropa",
-        "lead": "Manchester United mengalami musim 2026-2027 yang berat setelah lini belakang mereka tercatat sebagai yang paling rapuh di antara klub-klub dari lima liga utama Eropa.",
-        "paragraphs": [
-          "Klub berjuluk \"Setan Merah\" ini telah kemasukan 34 gol dari 15 pertandingan dalam berbagai ajang, yang menghasilkan rata-rata lebih dari dua kali kebobolan per pertandingan. Catatan negatif tersebut bertambah menyusul hasil negatif 0-4 saat bertandang ke markas Liverpool di Stadion Anfield pada hari Minggu malam. Dalam laga itu, skuad Manchester United sempat tertinggal jumlah pemain akibat kartu merah yang diterima Leni Yoro ketika pertandingan baru berjalan delapan menit.",
-          "Berdasarkan data kebobolan di liga top Eropa, posisi kedua tertburuk ditempati Crystal Palace dan Union Berlin yang sama-sama kemasukan 33 gol. Di bawah mereka, Sassuolo, Lens, Racing Santander, serta Villarreal mencatatkan 34 atau tepatnya 32 gol. Situasi ini menempatkan posisi Manchester United di tangga ke-19 klasemen sementara Liga Inggris atau menghuni zona dua terbawah.",
-          "Melihat kondisi tersebut, mantan pemain Manchester United, Gary Neville, menyampaikan kritik tajam terhadap kinerja barisan pertahanan tim. Melalui ulasannya di Sky Sports, Neville menyatakan keterkejutannya atas rentetan kesalahan yang terjadi dan mendesak klub agar segera merekrut pemain anyar pada bursa transfer Januari guna memperbaiki kualitas skuad serta menghindari ancaman degradasi."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/3p2j6hejx"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id"
-    },
-    {
-      "id": "aea6db6b873607fb",
-      "title": "Flick Berencana Ubah Sistem Penalti Barcelona Usai Kegagalan Yamal",
-      "source_title": "Setelah Yamal Gagal Penalti Lawan Villarreal, Flick Pertimbangkan Ubah Sistem Eksekutor Penalti Barcelona",
-      "summary": "Pelatih Barcelona Hansi Flick berniat mengevaluasi ulang mekanisme penentuan algojo penalti klub setelah Lamine Yamal gagal menjalankan tugasnya saat menghadapi Villarreal.",
-      "related_clubs": [
-        {
-          "name": "Villarreal",
-          "slug": "villarreal"
-        },
-        {
-          "name": "Barcelona",
-          "slug": "barcelona"
-        }
-      ],
-      "category": "Berita Sepak Bola",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/x4z2zyu8s",
-      "published_at": "2026-11-22T20:27:09.476000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/featured-crop-b0nZYZgN.jpg",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Flick Berencana Ubah Sistem Penalti Barcelona Usai Kegagalan Yamal",
-        "lead": "Pelatih Barcelona Hansi Flick berniat mengevaluasi ulang mekanisme penentuan algojo penalti klub setelah Lamine Yamal gagal menjalankan tugasnya saat menghadapi Villarreal.",
-        "paragraphs": [
-          "Dalam pertandingan lanjutan Liga Spanyol tersebut, Barcelona sempat tertinggal dua gol dan Yamal gagal memanfaatkan peluang penalti untuk memperkecil ketertinggalan. Meskipun demikian, Blaugrana mampu bangkit pada paruh kedua dengan mencetak tiga gol dan memastikan kemenangan 3-2, yang membawa mereka memimpin klasemen dengan keunggulan tiga poin atas Real Madrid.",
-          "Bagi Yamal, kegagalan di laga kontra Villarreal bukanlah yang pertama di ajang liga musim ini, setelah sebelumnya ia juga gagal saat melawan Racing Santander, meskipun sempat sukses ketika menghadapi Levante. Selama ini, Flick menyerahkan keputusan penentuan algojo penalti kepada para pemain serta staf pelatih di lapangan tanpa menetapkan nama khusus.",
-          "Menanggapi situasi ini, juru taktik asal Jerman tersebut membuka peluang untuk menetapkan sistem yang lebih terstruktur dan berencana untuk berdiskusi dengan Yamal serta Raphinha yang juga dinilai cakap dalam mengeksekusi penalti."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/x4z2zyu8s"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id"
-    },
-    {
-      "id": "05419ed2be3aab1b",
-      "title": "AC Milan Gilas Frosinone 5-1 di Liga Italia",
-      "source_title": "AC Milan menang telak 5-1 atas Frosinone di Liga Italia",
-      "summary": "AC Milan sukses mengamankan kemenangan meyakinkan 5-1 saat menjamu Frosinone dalam pertandingan pekan ke-12 kompetisi Liga Italia.",
-      "related_clubs": [
-        {
-          "name": "AC Milan",
-          "slug": "ac-milan"
-        }
-      ],
-      "category": "Serie A",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/g68zgd1cm",
-      "published_at": "2026-11-22T20:14:14.402000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/images1-crop-amvMrRoj.jpg",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "AC Milan Gilas Frosinone 5-1 di Liga Italia",
-        "lead": "AC Milan sukses mengamankan kemenangan meyakinkan 5-1 saat menjamu Frosinone dalam pertandingan pekan ke-12 kompetisi Liga Italia.",
-        "paragraphs": [
-          "Kemenangan besar ini mendongkrak perolehan angka Rossoneri menjadi 27 poin, sekaligus menempatkan mereka di tangga keempat klasemen sementara. Posisi tersebut membuat Milan hanya terpaut satu angka saja dari Inter Milan yang menghuni peringkat ketiga dan dijadwalkan menghadapi Atalanta dalam rangkaian pekan yang sama.",
-          "Di sisi lain, kekalahan ini membuat Frosinone tertahan di posisi ketujuh klasemen dengan mengantongi total 20 poin.",
-          "Pesta gol Milan diawali dari gol bunuh diri pemain Frosinone, Gabriel Calfani, pada menit ke-4, yang kemudian digandakan oleh Gonzalo Ramos pada menit ke-19. Frosinone sempat membalas lewat Patrice Massini di menit ke-25, sebelum akhirnya Milan memperlebar keunggulan melalui Ardon Gashari pada menit ke-48, Alvado Cissé di menit ke-60, serta ditutup oleh gol kelima dari Christian Pulisic pada menit ke-68."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/g68zgd1cm"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id"
-    },
-    {
-      "id": "019576e15efb1c67",
-      "title": "Hull City Tundukkan Brighton 2-0 Berkat Dua Gol Injury Time",
-      "source_title": "Hull City kalahkan Brighton 2-0 lewat gol di masa injury time",
-      "summary": "Hull City secara mengejutkan sukses mengamankan kemenangan 2-0 saat menjamu Brighton dalam pertandingan pekan kesebelas Liga Primer Inggris di Stadion MKM, Hull.",
-      "related_clubs": [
-        {
-          "name": "Brighton",
-          "slug": "brighton"
-        }
-      ],
-      "category": "Premier League",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/fmuueltie",
-      "published_at": "2026-11-22T19:26:45.207000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/images-crop-3_HqPG9v.jpg",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Hull City Tundukkan Brighton 2-0 Berkat Dua Gol Injury Time",
-        "lead": "Hull City secara mengejutkan sukses mengamankan kemenangan 2-0 saat menjamu Brighton dalam pertandingan pekan kesebelas Liga Primer Inggris di Stadion MKM, Hull.",
-        "paragraphs": [
-          "Pemain asal Skotlandia, Ollie McBurnie, menjadi penentu kemenangan tuan rumah lewat torehan dua gol yang dicetaknya pada masa injury time, yakni menit ke-92 dan ke-95.",
-          "Gol-gol tersebut tercipta setelah Brighton terpaksa bermain dengan sepuluh orang menyusul diusirnya Costinha pada menit ke-89 akibat menerima kartu kuning kedua dari pengadil lapangan.",
-          "Tambahan tiga angka dari laga ini membawa Hull City naik ke posisi kesebelas klasemen sementara dengan perolehan 14 poin, sedangkan Brighton tertahan di peringkat kedua dengan total 22 poin."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/fmuueltie"
-      },
-      "attribution_required": true,
-      "license_source": "Ajel Wire Usage and Attribution Policy",
-      "source_language": "id"
-    },
-    {
-      "id": "5b2e931ed1015e09",
-      "title": "Barcelona Kalahkan Villarreal 3-2 Usai Ketinggalan Dua Gol",
-      "source_title": "Barcelona bangkit dan kalahkan Villarreal 3-2 di babak kedua",
-      "summary": "Barcelona sukses melakukan kebangkitan gemilang untuk mengalahkan Villarreal dengan skor 3-2 dalam pertandingan Liga Spanyol setelah sempat tertinggal dua gol terlebih dahulu.",
-      "related_clubs": [
-        {
-          "name": "Barcelona",
-          "slug": "barcelona"
-        },
-        {
-          "name": "Villarreal",
-          "slug": "villarreal"
-        }
-      ],
-      "category": "LaLiga",
-      "source": "Ajel",
-      "source_url": "https://indonesian.ajel.sa/olahraga/002cmqah3",
-      "published_at": "2026-11-22T17:20:17.073000+00:00",
-      "image_url": "https://cdn.ajel.sa/articles/2026-11/Capture-crop-flMXyWBR.jpg",
-      "language": "id",
-      "status": "source_only",
-      "editorial_status": "published",
-      "editorial_content": {
-        "title": "Barcelona Kalahkan Villarreal 3-2 Usai Ketinggalan Dua Gol",
-        "lead": "Barcelona sukses melakukan kebangkitan gemilang untuk mengalahkan Villarreal dengan skor 3-2 dalam pertandingan Liga Spanyol setelah sempat tertinggal dua gol terlebih dahulu.",
-        "paragraphs": [
-          "Villarreal sempat mengejutkan publik Stadion Camp Nou lewat dua gol cepat di awal laga. Tajon Buchanan membuka keunggulan tim tamu pada menit kelima melalui tendangan luar kotak penalti, sebelum Tani Oluwaseyi menggandakannya lewat serangan balik dua menit berselang. Situasi tuan rumah semakin berat ketika eksekusi penalti Lamine Yamal pada menit ke-23 gagal membuahkan hasil karena mengenai tiang gawang.",
-          "Memasuki paruh kedua, skuad asuhan X memperlihatkan reaksi positif untuk membalikkan kedudukan dalam kurun waktu sepuluh menit. Gerard Martin mencetak gol pertama Barcelona via sundulan kepala pada menit ke-57 meneruskan umpan silang Pedri, yang kemudian disusul gol penyama kedudukan dari Fermín López empat menit berselang berkat umpan mendatar Yamal.",
-          "Kemenangan Blaugrana akhirnya dipastikan setelah umpan silang Eric Garcia salah diantisipasi oleh pemain Villarreal, Pau Navarro, yang berujung pada gol bunuh diri. Menjelang akhir pertandingan, Villarreal harus menyelesaikan laga dengan sepuluh pemain menyusul kartu kuning kedua yang diterima oleh Navarro pada masa injury time."
-        ]
-      },
-      "attribution": {
-        "brand": "صحيفة عاجل",
-        "text": "Sumber: Ajel",
-        "url": "https://indonesian.ajel.sa/olahraga/002cmqah3"
       },
       "attribution_required": true,
       "license_source": "Ajel Wire Usage and Attribution Policy",
