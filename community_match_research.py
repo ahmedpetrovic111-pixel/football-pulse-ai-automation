@@ -1,23 +1,3 @@
-def main() -> int:
-    matches = get_recent_matches()
-    print(f"Fixture selesai dalam {WINDOW_DAYS} hari: {len(matches)}")
-    # Gemini tetap dijalankan meskipun fixture kosong; fixture hanya baseline opsional.
-    research, grounding = gemini_research(matches)
-    checked = validate(matches, research)
-    for item in checked:
-        if item["editorial_status"] == "ready_for_groq_draft":
-            item["groq"] = groq_draft(item)
-        else:
-            item["groq"] = {"status":"blocked","reason":"Fakta ditahan sebelum Groq."}
-    payload = {"generated_at":datetime.now(timezone.utc).isoformat(),
-      "window_days":WINDOW_DAYS,"source_policy":"public fan/community content first; major sports media excluded",
-      "fixtures_considered":matches,"research_results":checked,
-      "grounding_audit":grounding,
-      "publication":"NOT PUBLISHED. Prototype artifact only; does not write news.json."}
-    OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2)+"\\n", encoding="utf-8")
-    ready = sum(x["editorial_status"] == "ready_for_groq_draft" for x in checked)
-    print(f"Riset: {len(checked)}; lolos ke Groq: {ready}; ditahan: {len(checked)-ready}")
-    return 0
 #!/usr/bin/env python3
 """Isolated 7.SPORT community-first match research prototype.
 
@@ -108,8 +88,7 @@ def gemini_research(matches: list[dict]) -> tuple[dict, list[dict]]:
         raise RuntimeError("Secret GEMINI_API_KEY belum tersedia.")
     prompt = f"""
 Anda adalah peneliti fakta pertandingan untuk redaksi 7.SPORT.
-Cari SEMUA pertandingan yang telah selesai dalam TUJUH HARI TERAKHIR pada enam kompetisi: Premier League (PL), LaLiga (PD), Serie A (SA), Bundesliga (BL1), Ligue 1 (FL1), dan UEFA Champions League (CL).
-Jangan membatasi pencarian hanya pada daftar fixture. Jika daftar fixture kosong atau tidak lengkap, tetap lakukan pencarian mandiri berdasarkan tanggal dan kompetisi. Daftar fixture di bawah hanyalah petunjuk/baseline opsional untuk pemeriksaan silang.
+Cari pertandingan yang telah selesai dalam TUJUH HARI TERAKHIR pada enam kompetisi: Premier League (PL), LaLiga (PD), Serie A (SA), Bundesliga (BL1), Ligue 1 (FL1), dan UEFA Champions League (CL). Jangan membatasi pencarian hanya pada daftar fixture. Jika daftar fixture kosong atau tidak lengkap, tetap lakukan pencarian mandiri berdasarkan tanggal dan kompetisi. Daftar fixture di bawah hanyalah petunjuk/baseline opsional untuk pemeriksaan silang.
 
 KEBIJAKAN SUMBER:
 - Prioritaskan konten komunitas penggemar yang terbuka untuk publik: posting publik
@@ -128,7 +107,7 @@ KEBIJAKAN SUMBER:
   Jika tidak ada dua bukti komunitas yang cukup, isi null dan beri status hold.
 - Jangan mengarang. Jika sumber komunitas saling menyalin, anggap satu asal informasi.
 - Jika fixture baseline tersedia, skor akhir wajib sama dengan baseline; jika berbeda, tandai conflict.
-- Jika fixture baseline tidak tersedia, skor hanya boleh berstatus community_confirmed bila dua sumber komunitas independen secara eksplisit mendukung skor yang sama; selain itu unknown/hold.
+- Jika fixture baseline tidak tersedia, skor hanya boleh berstatus community_confirmed bila dua sumber komunitas independen mendukung skor yang sama; selain itu unknown/hold.
 - Simpan URL/domain bukti hanya untuk audit internal; URL tidak perlu dimasukkan
   ke naskah artikel yang akan dibaca publik.
 
@@ -249,3 +228,60 @@ def validate(matches: list[dict], research: dict) -> list[dict]:
         output.append(item)
     return sorted(output, key=lambda x: (not x.get("priority_club2", False), clean(x.get("match_date"))))
 
+def groq_draft(match: dict) -> dict:
+    if not GROQ_KEY:
+        return {"status": "skipped", "reason": "GROQ_API_KEY belum dipasang."}
+    # Evidence URLs are deliberately excluded from Groq's article-writing input.
+    facts = {
+        "competition": match.get("competition", ""),
+        "home": match.get("home", ""), "away": match.get("away", ""),
+        "score": f'{match.get("score_home")}-{match.get("score_away")}',
+        "scorers": match.get("scorers") or [], "stadium": match.get("stadium"),
+    }
+    prompt = ("Tulis berita sepak bola Bahasa Indonesia yang orisinal berdasarkan fakta JSON ini. "
+      "Jangan menambahkan statistik, kutipan, jalannya pertandingan, atau fakta lain yang tidak tersedia. "
+      "Jika pencetak gol/stadion kosong, jangan menebak. Kembalikan JSON saja: "
+      '{"title":"...","lead":"...","paragraphs":["...","..."]}.\n' + json.dumps(facts, ensure_ascii=False))
+    req = urllib.request.Request("https://api.groq.com/openai/v1/chat/completions",
+      data=json.dumps({"model": os.getenv("GROQ_MODEL", "llama-3.3-70b-versatile"),
+        "messages":[{"role":"system","content":"Anda penulis berita 7.SPORT. Dilarang mengarang."},
+                    {"role":"user","content":prompt}],
+        "temperature":0.2,"max_tokens":1200}).encode(),
+      headers={"Content-Type":"application/json","Authorization":f"Bearer {GROQ_KEY}"}, method="POST")
+    try:
+        with urllib.request.urlopen(req, timeout=90) as res:
+            data = json.loads(res.read().decode())
+        content = data["choices"][0]["message"]["content"]
+        start, end = content.find("{"), content.rfind("}")
+        draft = json.loads(content[start:end+1])
+        return {"status":"draft_created","article":draft}
+    except Exception as exc:
+        return {"status":"failed","reason":clean(exc)[:500]}
+
+def main() -> int:
+    matches = get_recent_matches()
+    print(f"Fixture selesai dalam {WINDOW_DAYS} hari: {len(matches)}")
+    # Gemini tetap berjalan meskipun fixture kosong; fixture hanya baseline opsional.
+    research, grounding = gemini_research(matches)
+    checked = validate(matches, research)
+    for item in checked:
+        if item["editorial_status"] == "ready_for_groq_draft":
+            item["groq"] = groq_draft(item)
+        else:
+            item["groq"] = {"status":"blocked","reason":"Fakta ditahan sebelum Groq."}
+    payload = {"generated_at":datetime.now(timezone.utc).isoformat(),
+      "window_days":WINDOW_DAYS,"source_policy":"public fan/community content first; major sports media excluded",
+      "fixtures_considered":matches,"research_results":checked,
+      "grounding_audit":grounding,
+      "publication":"NOT PUBLISHED. Prototype artifact only; does not write news.json."}
+    OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2)+"\n", encoding="utf-8")
+    ready = sum(x["editorial_status"] == "ready_for_groq_draft" for x in checked)
+    print(f"Riset: {len(checked)}; lolos ke Groq: {ready}; ditahan: {len(checked)-ready}")
+    return 0
+
+if __name__ == "__main__":
+    try:
+        raise SystemExit(main())
+    except Exception as exc:
+        print("ERROR:", clean(exc), file=sys.stderr)
+        raise SystemExit(1)
