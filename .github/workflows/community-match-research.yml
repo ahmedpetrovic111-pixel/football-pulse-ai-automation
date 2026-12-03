@@ -1,4 +1,4 @@
-name: 7.SPORT Community Match Research (Manual Test)
+name: 7.SPORT Community Match Research (7-Day Manual Test)
 
 on:
   workflow_dispatch:
