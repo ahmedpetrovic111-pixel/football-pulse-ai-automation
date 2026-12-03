@@ -115,7 +115,8 @@ Keluarkan JSON valid saja:
 {{
  "matches":[
   {{
-   "fixture_id":0,
+   "fixture_id":null,
+   "competition_code":"PL", "competition":"", "match_date":"YYYY-MM-DD",
    "home":"", "away":"", "score_home":0, "score_away":0,
    "scorers":[{{"name":"","minute":""}}],
    "stadium":null,
