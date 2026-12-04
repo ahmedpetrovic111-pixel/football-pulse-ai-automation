@@ -2,6 +2,11 @@ name: 7.SPORT Openfootball Facts-Only Probe
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'openfootball_probe.py'
+      - 'fixtures.json'
+      - '.github/workflows/openfootball-probe.yml'
 
 permissions:
   contents: read
