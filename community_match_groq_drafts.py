@@ -125,7 +125,9 @@ UNSUPPORTED_CLAIM_PATTERNS = {
     ),
     "table_or_points": re.compile(
         r"\b(?:klasemen|papan klasemen|perolehan poin|tambahan poin|"
-        r"mengoleksi poin|poin masing-masing|posisi liga|poin)\b", re.IGNORECASE
+        r"mengoleksi poin|meraih poin|mengumpulkan poin|poin penuh|"
+        r"tiga poin|poin masing-masing|posisi liga|"
+        r"menambah poin|menambah koleksi poin)\b", re.IGNORECASE
     ),
     "crowd_or_weather": re.compile(
         r"\b(?:penonton|suporter|pendukung|cuaca|hujan|angin kencang)\b", re.IGNORECASE
