@@ -43,8 +43,10 @@ ALIASES = {
     "nottingham": "nottinghamforest",
     "mancity": "manchestercity",
     "manunited": "manchesterunited",
-    "brighton": "brightonandhovealbion",\n    "brightonhove": "brightonandhovealbion",
-    "newcastle": "newcastleunited",\n    "internazionalemilano": "internazionale",
+    "brighton": "brightonandhovealbion",
+    "brightonhove": "brightonandhovealbion",
+    "newcastle": "newcastleunited",
+    "internazionalemilano": "internazionale",
     "barca": "barcelona",
     "inter": "internazionale",
     "parissaintgermain": "parissaintgermain",
@@ -170,7 +172,7 @@ def main() -> int:
         "records": checked,
         "note": "Internal comparison only. Football-Data.org remains primary. Openfootball data is volunteer-maintained and may be incomplete or delayed; no third-party content or media is copied or published.",
     }
-    OUTPUT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    OUTPUT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     summary = (
         f"Openfootball probe: {len(checked)} matches checked; "
         f"{counts.get('MATCH', 0)} MATCH, {counts.get('MISMATCH', 0)} MISMATCH, "
