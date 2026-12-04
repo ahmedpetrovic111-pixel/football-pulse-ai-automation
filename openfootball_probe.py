@@ -186,9 +186,9 @@ def main() -> int:
     ))
     if "GITHUB_STEP_SUMMARY" in os.environ:
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as stream:
-            stream.write("## 7.SPORT — Openfootball facts-only probe\\n\\n")
-            stream.write(summary + "\\n")
-            stream.write("Only comparison statuses keyed by Football-Data.org match ID were retained. Raw datasets and non-fact content were not saved.\\n")
+            stream.write("## 7.SPORT — Openfootball facts-only probe\n\n")
+            stream.write(summary + "\n")
+            stream.write("Only comparison statuses keyed by Football-Data.org match ID were retained. Raw datasets and non-fact content were not saved.\n")
     return 0
 
 
