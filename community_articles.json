@@ -1,0 +1,48 @@
+{
+  "site": "7.SPORT",
+  "updated_at": "2026-12-04T21:24:00+00:00",
+  "total": 1,
+  "articles": [
+    {
+      "id": "community-liverpool-sunderland-20261202",
+      "title": "Gol Menit Akhir Barcola Antar Liverpool Menang 2-1 atas Sunderland",
+      "source_title": "Match report: Barcola scores 95th-minute winner as Liverpool beat Sunderland",
+      "summary": "Liverpool mengalahkan Sunderland 2-1 di Anfield pada laga Premier League, 2 Desember 2026. Bradley Barcola mencetak gol penentu pada menit ke-90+5.",
+      "related_clubs": [
+        {
+          "name": "Liverpool",
+          "slug": "liverpool"
+        },
+        {
+          "name": "Sunderland",
+          "slug": "sunderland"
+        }
+      ],
+      "category": "Premier League",
+      "source": "Liverpool FC",
+      "source_url": "https://www.liverpoolfc.com/news/match-report-sunderland-anfield-premier-league-barcola",
+      "published_at": "2026-12-04T21:24:00+00:00",
+      "image_url": "",
+      "language": "id",
+      "source_language": "en",
+      "status": "published",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Gol Menit Akhir Barcola Antar Liverpool Menang 2-1 atas Sunderland",
+        "lead": "Liverpool mengamankan kemenangan 2-1 atas Sunderland dalam pertandingan Premier League di Anfield, 2 Desember 2026. Gol Bradley Barcola pada masa tambahan waktu memastikan tiga poin bagi tuan rumah.",
+        "paragraphs": [
+          "Liverpool membuka keunggulan melalui Florian Wirtz pada menit kesembilan. Sunderland kemudian menyamakan kedudukan lewat Wilson Isidor pada menit ke-33, sehingga kedua tim memasuki jeda dengan skor 1-1.",
+          "Pertandingan berjalan ketat setelah turun minum. Liverpool terus mencari gol penentu, sementara Sunderland berusaha mempertahankan hasil imbang.",
+          "Gol kemenangan akhirnya tercipta pada menit ke-90+5. Bradley Barcola menyelesaikan peluang setelah tembakan Alexis Mac Allister berubah arah akibat membentur pemain lawan. Liverpool pun menutup laga dengan kemenangan 2-1."
+        ]
+      },
+      "attribution": {
+        "brand": "Liverpool FC",
+        "text": "Disajikan kembali oleh redaksi 7.SPORT berdasarkan laporan resmi Liverpool FC; bukan salinan artikel asli.",
+        "url": "https://www.liverpoolfc.com/news/match-report-sunderland-anfield-premier-league-barcola"
+      },
+      "attribution_required": true,
+      "license_source": "Ringkasan fakta pertandingan ditulis ulang secara independen; tidak menggunakan foto atau salinan teks sumber."
+    }
+  ]
+}
