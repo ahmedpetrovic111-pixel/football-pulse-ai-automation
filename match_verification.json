@@ -1,0 +1,290 @@
+{
+  "verification": "7.SPORT Match Verification",
+  "primary_source": "Football-Data.org",
+  "secondary_source": "ESPN public scoreboard",
+  "generated_at": "2026-12-04T21:44:46.530970+00:00",
+  "fixtures_updated_at": "2026-12-04T15:42:07.181243+00:00",
+  "checked_finished_matches": 12,
+  "counts": {
+    "VERIFIED": 9,
+    "REVIEW_REQUIRED": 3,
+    "DATA_MISMATCH": 0
+  },
+  "source_errors": {},
+  "matches": [
+    {
+      "football_data_match_id": 560668,
+      "date_utc": "2026-12-01",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Coventry City",
+      "away": "Ipswich Town",
+      "football_data_score": [
+        2,
+        0
+      ],
+      "secondary_source": "ESPN public scoreboard",
+      "secondary_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261201",
+      "espn_event_id": "401879221",
+      "espn_date": "2026-12-01",
+      "espn_home": "Coventry City",
+      "espn_away": "Ipswich Town",
+      "espn_score": [
+        2,
+        0
+      ],
+      "espn_status": "STATUS_FULL_TIME",
+      "status": "VERIFIED",
+      "reason": "Tim kandang/tandang, skor akhir, dan status selesai cocok pada kedua sumber."
+    },
+    {
+      "football_data_match_id": 564855,
+      "date_utc": "2026-12-02",
+      "competition": "Primera Division",
+      "competition_code": "PD",
+      "home": "Real Sociedad",
+      "away": "Real Madrid",
+      "football_data_score": [
+        0,
+        4
+      ],
+      "secondary_source": "ESPN public scoreboard",
+      "secondary_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261202",
+      "espn_event_id": "401882698",
+      "espn_date": "2026-12-02",
+      "espn_home": "Real Sociedad",
+      "espn_away": "Real Madrid",
+      "espn_score": [
+        0,
+        4
+      ],
+      "espn_status": "STATUS_FULL_TIME",
+      "status": "VERIFIED",
+      "reason": "Tim kandang/tandang, skor akhir, dan status selesai cocok pada kedua sumber."
+    },
+    {
+      "football_data_match_id": 560664,
+      "date_utc": "2026-12-02",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Hull City",
+      "away": "Nottingham",
+      "football_data_score": [
+        1,
+        1
+      ],
+      "secondary_source": "ESPN public scoreboard",
+      "secondary_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202",
+      "status": "REVIEW_REQUIRED",
+      "reason": "Pertandingan tidak ditemukan dengan pasangan tim yang cocok di ESPN."
+    },
+    {
+      "football_data_match_id": 560663,
+      "date_utc": "2026-12-02",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "football_data_score": [
+        2,
+        1
+      ],
+      "secondary_source": "ESPN public scoreboard",
+      "secondary_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202",
+      "espn_event_id": "401879219",
+      "espn_date": "2026-12-02",
+      "espn_home": "Liverpool",
+      "espn_away": "Sunderland",
+      "espn_score": [
+        2,
+        1
+      ],
+      "espn_status": "STATUS_FULL_TIME",
+      "status": "VERIFIED",
+      "reason": "Tim kandang/tandang, skor akhir, dan status selesai cocok pada kedua sumber."
+    },
+    {
+      "football_data_match_id": 560669,
+      "date_utc": "2026-12-02",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Man City",
+      "away": "Leeds United",
+      "football_data_score": [
+        2,
+        0
+      ],
+      "secondary_source": "ESPN public scoreboard",
+      "secondary_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202",
+      "espn_event_id": "401879218",
+      "espn_date": "2026-12-02",
+      "espn_home": "Manchester City",
+      "espn_away": "Leeds United",
+      "espn_score": [
+        2,
+        0
+      ],
+      "espn_status": "STATUS_FULL_TIME",
+      "status": "VERIFIED",
+      "reason": "Tim kandang/tandang, skor akhir, dan status selesai cocok pada kedua sumber."
+    },
+    {
+      "football_data_match_id": 560665,
+      "date_utc": "2026-12-02",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "football_data_score": [
+        2,
+        1
+      ],
+      "secondary_source": "ESPN public scoreboard",
+      "secondary_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202",
+      "espn_event_id": "401879222",
+      "espn_date": "2026-12-02",
+      "espn_home": "Chelsea",
+      "espn_away": "Crystal Palace",
+      "espn_score": [
+        2,
+        1
+      ],
+      "espn_status": "STATUS_FULL_TIME",
+      "status": "VERIFIED",
+      "reason": "Tim kandang/tandang, skor akhir, dan status selesai cocok pada kedua sumber."
+    },
+    {
+      "football_data_match_id": 560670,
+      "date_utc": "2026-12-02",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Newcastle",
+      "away": "Man United",
+      "football_data_score": [
+        2,
+        1
+      ],
+      "secondary_source": "ESPN public scoreboard",
+      "secondary_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202",
+      "espn_event_id": "401879217",
+      "espn_date": "2026-12-02",
+      "espn_home": "Newcastle United",
+      "espn_away": "Manchester United",
+      "espn_score": [
+        2,
+        1
+      ],
+      "espn_status": "STATUS_FULL_TIME",
+      "status": "VERIFIED",
+      "reason": "Tim kandang/tandang, skor akhir, dan status selesai cocok pada kedua sumber."
+    },
+    {
+      "football_data_match_id": 560666,
+      "date_utc": "2026-12-02",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Aston Villa",
+      "away": "Everton",
+      "football_data_score": [
+        2,
+        1
+      ],
+      "secondary_source": "ESPN public scoreboard",
+      "secondary_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202",
+      "espn_event_id": "401878751",
+      "espn_date": "2026-12-02",
+      "espn_home": "Aston Villa",
+      "espn_away": "Everton",
+      "espn_score": [
+        2,
+        1
+      ],
+      "espn_status": "STATUS_FULL_TIME",
+      "status": "VERIFIED",
+      "reason": "Tim kandang/tandang, skor akhir, dan status selesai cocok pada kedua sumber."
+    },
+    {
+      "football_data_match_id": 560671,
+      "date_utc": "2026-12-02",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Bournemouth",
+      "away": "Brighton Hove",
+      "football_data_score": [
+        0,
+        0
+      ],
+      "secondary_source": "ESPN public scoreboard",
+      "secondary_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202",
+      "status": "REVIEW_REQUIRED",
+      "reason": "Pertandingan tidak ditemukan dengan pasangan tim yang cocok di ESPN."
+    },
+    {
+      "football_data_match_id": 560667,
+      "date_utc": "2026-12-02",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Brentford",
+      "away": "Arsenal",
+      "football_data_score": [
+        1,
+        1
+      ],
+      "secondary_source": "ESPN public scoreboard",
+      "secondary_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202",
+      "espn_event_id": "401878750",
+      "espn_date": "2026-12-02",
+      "espn_home": "Brentford",
+      "espn_away": "Arsenal",
+      "espn_score": [
+        1,
+        1
+      ],
+      "espn_status": "STATUS_FULL_TIME",
+      "status": "VERIFIED",
+      "reason": "Tim kandang/tandang, skor akhir, dan status selesai cocok pada kedua sumber."
+    },
+    {
+      "football_data_match_id": 564857,
+      "date_utc": "2026-12-02",
+      "competition": "Primera Division",
+      "competition_code": "PD",
+      "home": "Barça",
+      "away": "Atleti",
+      "football_data_score": [
+        2,
+        1
+      ],
+      "secondary_source": "ESPN public scoreboard",
+      "secondary_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261202",
+      "status": "REVIEW_REQUIRED",
+      "reason": "Pertandingan tidak ditemukan dengan pasangan tim yang cocok di ESPN."
+    },
+    {
+      "football_data_match_id": 560662,
+      "date_utc": "2026-12-03",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Tottenham",
+      "away": "Fulham",
+      "football_data_score": [
+        1,
+        1
+      ],
+      "secondary_source": "ESPN public scoreboard",
+      "secondary_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261203",
+      "espn_event_id": "401878749",
+      "espn_date": "2026-12-03",
+      "espn_home": "Tottenham Hotspur",
+      "espn_away": "Fulham",
+      "espn_score": [
+        1,
+        1
+      ],
+      "espn_status": "STATUS_FULL_TIME",
+      "status": "VERIFIED",
+      "reason": "Tim kandang/tandang, skor akhir, dan status selesai cocok pada kedua sumber."
+    }
+  ],
+  "policy": "Verification report only. Does not alter fixtures.json, publish articles, or approve editorial content."
+}
