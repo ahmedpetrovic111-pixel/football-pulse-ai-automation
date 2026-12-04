@@ -1,0 +1,85 @@
+name: 7.SPORT Gemini Grounding Smoke Test
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  gemini-grounding-smoke-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Test Gemini Google Search Grounding
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash-lite
+        run: |
+          python - <<'PY'
+          import json, os, urllib.request, urllib.error
+
+          key = os.environ.get("GEMINI_API_KEY", "").strip()
+          model = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
+          if not key:
+              raise SystemExit("FAIL: GEMINI_API_KEY secret is missing.")
+
+          url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+          payload = {
+              "contents": [{
+                  "role": "user",
+                  "parts": [{"text": "Gunakan Google Search untuk mencari satu halaman publik yang membahas jadwal pertandingan Premier League. Jawab dalam Bahasa Indonesia dengan satu kalimat singkat."}]
+              }],
+              "tools": [{"google_search": {}}],
+              "generationConfig": {"temperature": 0, "maxOutputTokens": 160}
+          }
+          request = urllib.request.Request(
+              url,
+              data=json.dumps(payload).encode("utf-8"),
+              headers={"Content-Type": "application/json", "x-goog-api-key": key},
+              method="POST"
+          )
+          try:
+              with urllib.request.urlopen(request, timeout=90) as response:
+                  data = json.loads(response.read().decode("utf-8"))
+              candidates = data.get("candidates") or []
+              if not candidates:
+                  raise SystemExit("FAIL: API returned no candidate.")
+              candidate = candidates[0]
+              parts = (candidate.get("content") or {}).get("parts", [])
+              answer = " ".join(p.get("text", "") for p in parts if isinstance(p, dict)).strip()
+              chunks = (candidate.get("groundingMetadata") or {}).get("groundingChunks") or []
+              sources = []
+              for chunk in chunks:
+                  web = chunk.get("web") or {}
+                  if web.get("uri"):
+                      sources.append({"title": web.get("title", ""), "url": web["uri"]})
+              if not answer:
+                  raise SystemExit("FAIL: API returned no text.")
+              if not sources:
+                  print("RESULT: NO_GROUNDING_SOURCES")
+                  print("MODEL:", model)
+                  print("RESPONSE:", answer[:1000])
+                  raise SystemExit(1)
+              print("RESULT: SUCCESS")
+              print("MODEL:", model)
+              print("GROUNDING_SOURCES:", len(sources))
+              print("RESPONSE:", answer[:1000])
+              print("SOURCES:", json.dumps(sources[:5], ensure_ascii=False))
+          except urllib.error.HTTPError as exc:
+              detail = exc.read().decode("utf-8", errors="replace")[:1200]
+              print("RESULT: API_ERROR")
+              print("HTTP_STATUS:", exc.code)
+              print("ERROR_DETAIL:", detail)
+              raise SystemExit(1)
+          except Exception as exc:
+              print("RESULT: TEST_ERROR")
+              print("ERROR_TYPE:", type(exc).__name__)
+              print("ERROR_DETAIL:", str(exc)[:500])
+              raise SystemExit(1)
+          PY
