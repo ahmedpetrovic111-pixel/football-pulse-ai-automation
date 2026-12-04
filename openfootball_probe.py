@@ -35,7 +35,7 @@ def norm(value: object) -> str:
     value = unicodedata.normalize("NFKD", str(value or ""))
     value = "".join(ch for ch in value if not unicodedata.combining(ch))
     value = value.lower().replace("&", "and")
-    value = re.sub(r"\\b(fc|cf|afc|sc|club|calcio)\\b", " ", value)
+    value = re.sub(r"\b(fc|cf|afc|sc|club|calcio)\b", " ", value)
     return re.sub(r"[^a-z0-9]+", "", value)
 
 
@@ -43,8 +43,8 @@ ALIASES = {
     "nottingham": "nottinghamforest",
     "mancity": "manchestercity",
     "manunited": "manchesterunited",
-    "brightonhove": "brightonandhovealbion",
-    "newcastle": "newcastleunited",
+    "brighton": "brightonandhovealbion",\n    "brightonhove": "brightonandhovealbion",
+    "newcastle": "newcastleunited",\n    "internazionalemilano": "internazionale",
     "barca": "barcelona",
     "inter": "internazionale",
     "parissaintgermain": "parissaintgermain",
