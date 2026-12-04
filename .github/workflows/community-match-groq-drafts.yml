@@ -29,6 +29,7 @@ jobs:
           python -m py_compile community_match_groq_drafts.py
           python community_match_groq_drafts.py
       - name: Upload private draft artifact
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: 7sport-community-match-groq-drafts
