@@ -82,6 +82,90 @@ MATCHES = [
             "https://www.reuters.com/sports/soccer/haaland-reaches-100-home-goals-manchester-city-return-winning-ways-2026-12-02/",
         ],
     },
+    {
+        "date": "2026-12-02", "competition": "LaLiga",
+        "home": "Real Sociedad", "away": "Real Madrid", "score": "0-4",
+        "goals": [
+            {"player": "Eduardo Camavinga", "team": "Real Madrid", "minute": "51"},
+            {"player": "Antonio Rüdiger", "team": "Real Madrid", "minute": "65"},
+            {"player": "Arda Güler", "team": "Real Madrid", "minute": "71"},
+            {"player": "Vinícius Júnior", "team": "Real Madrid", "minute": "76"},
+        ],
+        "audit_sources": [
+            "https://aroundprague.cz/en/news/sport/who-won-real-sociedad-vs-real-madrid-madrid-win-4-0-as-guler-scores-and-sets-up",
+            "https://www.livescores.com/football/2026-12-02/",
+        ],
+    },
+    {
+        "date": "2026-12-02", "competition": "Premier League",
+        "home": "Hull City", "away": "Nottingham Forest", "score": "1-1",
+        "goals": [
+            {"player": "Ryan Yates", "team": "Nottingham Forest", "minute": "43"},
+            {"player": "Oliver McBurnie", "team": "Hull City", "minute": "45+10"},
+        ],
+        "audit_sources": [
+            "https://www.footballwebpages.co.uk/match/2026-2027/premier-league/hull-city/nottingham-forest/566666",
+            "https://fbref.com/en/matches/91466e31/Hull-City-Nottingham-Forest-December-2-2026-Premier-League",
+        ],
+    },
+    {
+        "date": "2026-12-02", "competition": "Coppa Italia",
+        "home": "Como 1907", "away": "Cremonese", "score": "0-2",
+        "goals": [
+            {"player": "Felipe Jack", "team": "Cremonese", "minute": "70"},
+            {"player": "Berti", "team": "Cremonese", "minute": "88"},
+        ],
+        "audit_sources": [
+            "https://www.comofootball.com/en/como-1907-cremonese-0-2-match-report-coppa-italia/",
+            "https://www.livescores.com/football/2026-12-02/",
+        ],
+    },
+    {
+        "date": "2026-12-02", "competition": "KNVB Beker",
+        "home": "Fortuna Sittard", "away": "FC Twente", "score": "1-0",
+        "goals": [
+            {"player": "Anthony Descotte", "team": "Fortuna Sittard", "minute": "68"},
+        ],
+        "audit_sources": [
+            "https://www.vi.nl/wedstrijden/2026-12-02/fortuna-sittard-vs-fc-twente",
+            "https://www.livescores.com/football/2026-12-02/",
+        ],
+    },
+    {
+        "date": "2026-12-02", "competition": "Premier League",
+        "home": "Bournemouth", "away": "Brighton", "score": "0-0",
+        "goals": [],
+        "audit_sources": [
+            "https://www.livescores.com/football/2026-12-02/",
+            "https://football-fixtures.co.uk/results/2026-12-02",
+        ],
+    },
+    {
+        "date": "2026-12-02", "competition": "Premier League",
+        "home": "Aston Villa", "away": "Everton", "score": "2-1",
+        "goals": [
+            {"player": "Jake O'Brien", "team": "Everton", "minute": "7"},
+            {"player": "João Gomes", "team": "Aston Villa", "minute": "60"},
+            {"player": "Brian Madjo", "team": "Aston Villa", "minute": "75"},
+        ],
+        "audit_sources": [
+            "https://www.premierleague.com/en/news/4781781/aston-villa-2-1-everton",
+            "https://www.livescores.com/football/2026-12-02/",
+        ],
+    },
+    {
+        "date": "2026-12-02", "competition": "LaLiga",
+        "home": "Barcelona", "away": "Atlético Madrid", "score": "2-1",
+        "goals": [
+            {"player": "Raphinha", "team": "Barcelona", "minute": "27"},
+            {"player": "Lamine Yamal", "team": "Barcelona", "minute": "50"},
+            {"player": "Jonathan David", "team": "Atlético Madrid", "minute": "88"},
+        ],
+        "audit_sources": [
+            "https://www.laliga.com/en-ES/match/temporada-2026-2027-laliga-ea-sports-fc-barcelona-atletico-de-madrid-23",
+            "https://www.livescores.com/football/2026-12-02/",
+        ],
+    },
 ]
 
 def clean(value):
