@@ -1,0 +1,45 @@
+name: 7.SPORT Match Verification
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17,47 * * * *"
+  push:
+    paths:
+      - "fixtures.json"
+      - "match_verification.py"
+      - "test_match_verification.py"
+      - ".github/workflows/match-verification.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: 7sport-match-verification
+  cancel-in-progress: false
+
+jobs:
+  verify-finished-matches:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run verification tests
+        run: |
+          python -m py_compile match_verification.py test_match_verification.py
+          python -m unittest -v test_match_verification.py
+      - name: Compare Football-Data.org with ESPN
+        run: python match_verification.py
+      - name: Commit verification report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add match_verification.json
+          git diff --cached --quiet || git commit -m "Update 7.SPORT match verification report"
+          git pull --rebase -X theirs origin main
+          git push
