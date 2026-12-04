@@ -2,12 +2,12 @@
   "verification": "7.SPORT Match Verification",
   "primary_source": "Football-Data.org",
   "secondary_source": "ESPN public scoreboard",
-  "generated_at": "2026-12-04T21:44:46.530970+00:00",
+  "generated_at": "2026-12-04T21:45:08.525435+00:00",
   "fixtures_updated_at": "2026-12-04T15:42:07.181243+00:00",
   "checked_finished_matches": 12,
   "counts": {
-    "VERIFIED": 9,
-    "REVIEW_REQUIRED": 3,
+    "VERIFIED": 11,
+    "REVIEW_REQUIRED": 1,
     "DATA_MISMATCH": 0
   },
   "source_errors": {},
@@ -75,8 +75,17 @@
       ],
       "secondary_source": "ESPN public scoreboard",
       "secondary_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261202",
-      "status": "REVIEW_REQUIRED",
-      "reason": "Pertandingan tidak ditemukan dengan pasangan tim yang cocok di ESPN."
+      "espn_event_id": "401879220",
+      "espn_date": "2026-12-02",
+      "espn_home": "Hull City",
+      "espn_away": "Nottingham Forest",
+      "espn_score": [
+        1,
+        1
+      ],
+      "espn_status": "STATUS_FULL_TIME",
+      "status": "VERIFIED",
+      "reason": "Tim kandang/tandang, skor akhir, dan status selesai cocok pada kedua sumber."
     },
     {
       "football_data_match_id": 560663,
@@ -257,8 +266,17 @@
       ],
       "secondary_source": "ESPN public scoreboard",
       "secondary_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261202",
-      "status": "REVIEW_REQUIRED",
-      "reason": "Pertandingan tidak ditemukan dengan pasangan tim yang cocok di ESPN."
+      "espn_event_id": "401882700",
+      "espn_date": "2026-12-02",
+      "espn_home": "Barcelona",
+      "espn_away": "Atlético Madrid",
+      "espn_score": [
+        2,
+        1
+      ],
+      "espn_status": "STATUS_FULL_TIME",
+      "status": "VERIFIED",
+      "reason": "Tim kandang/tandang, skor akhir, dan status selesai cocok pada kedua sumber."
     },
     {
       "football_data_match_id": 560662,
