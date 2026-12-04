@@ -231,7 +231,12 @@ def validate_article(article: dict, match: dict) -> dict:
             raise ValueError("Draw article does not describe a draw.")
     else:
         winner = home if home_goals > away_goals else away
-        if winner.casefold() not in all_text.casefold() or not re.search(r"menang|mengalahkan|tundukkan|kemenangan", all_text, re.I):
+        winner_pattern = re.compile(
+            rf"\\b{re.escape(winner)}\\b.{{0,45}}\\b(menang|mengalahkan|menundukkan|meraih kemenangan|memetik kemenangan)\\b"
+            rf"|\\bkemenangan\\s+(?:bagi\\s+)?{re.escape(winner)}\\b",
+            re.IGNORECASE,
+        )
+        if not winner_pattern.search(all_text):
             raise ValueError("Winner is not correctly described.")
     return {"title": title, "lead": lead, "paragraphs": paragraphs}
 
