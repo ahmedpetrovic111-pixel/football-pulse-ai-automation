@@ -1,4 +1,4 @@
-name: 7.SPORT OpenLigaDB Facts-Only Probe
+name: 7.SPORT OpenLigaDB Facts-Only Probe (Detailed Status)
 
 on:
   workflow_dispatch:
