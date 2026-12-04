@@ -209,7 +209,9 @@ def validate_article(article: dict, match: dict) -> dict:
     title_lead = (title + " " + lead).casefold()
     if home.casefold() not in title_lead or away.casefold() not in title_lead:
         raise ValueError("Headline/lead must name both teams.")
-    if not re.search(rf"(?<!\d){score_text[0]}\s*[-–—]\s*{score_text[-1]}(?!\d)", title + " " + lead):
+    home_score, away_score = int(score["home"]), int(score["away"])
+    score_pattern = rf"(?<!\d){home_score}\s*[-–—]\s*{away_score}(?!\d)"
+    if not re.search(score_pattern, title + " " + lead):
         raise ValueError("Headline/lead must include the exact final score.")
 
     all_text = " ".join([title, lead, *paragraphs])
@@ -222,18 +224,18 @@ def validate_article(article: dict, match: dict) -> dict:
     if forbidden.search(all_text):
         raise ValueError("Generated text contains unsupported match-detail language.")
     scrubbed = all_text.casefold().replace(home.casefold(), "").replace(away.casefold(), "")
-    scrubbed = re.sub(rf"(?<!\d){score_text[0]}\s*[-–—]\s*{score_text[-1]}(?!\d)", "", scrubbed)
+    scrubbed = re.sub(score_pattern, "", scrubbed)
     if re.search(r"\d", scrubbed):
         raise ValueError("Generated text contains unsupported numbers.")
-    home_goals, away_goals = int(score["home"]), int(score["away"])
+    home_goals, away_goals = home_score, away_score
     if home_goals == away_goals:
         if not re.search(r"imbang|seri|berbagi poin|sama kuat", all_text, re.I):
             raise ValueError("Draw article does not describe a draw.")
     else:
         winner = home if home_goals > away_goals else away
         winner_pattern = re.compile(
-            rf"\\b{re.escape(winner)}\\b.{{0,45}}\\b(menang|mengalahkan|menundukkan|meraih kemenangan|memetik kemenangan)\\b"
-            rf"|\\bkemenangan\\s+(?:bagi\\s+)?{re.escape(winner)}\\b",
+            rf"\b{re.escape(winner)}\b.{0,45}\b(menang|mengalahkan|menundukkan|meraih kemenangan|memetik kemenangan)\b"
+            rf"|\bkemenangan\s+(?:bagi\s+)?{re.escape(winner)}\b",
             re.IGNORECASE,
         )
         if not winner_pattern.search(all_text):
