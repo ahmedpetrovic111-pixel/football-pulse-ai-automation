@@ -159,7 +159,7 @@ def audit_scorer_minute_pairs(article, match):
     expected = {}
     for goal in match["goals"]:
         expected.setdefault(goal["player"].casefold(), set()).add(str(goal["minute"]))
-    minute_pattern = re.compile(r"\bmenit(?:\s+ke)?[- ]?(\d{1,3}(?:\\+\d{1,2})?)\b", re.IGNORECASE)
+    minute_pattern = re.compile(r"\bmenit(?:\s+ke)?[- ]?(\d{1,3}(?:\+\d{1,2})?)\b", re.IGNORECASE)
     for sentence in sentences:
         minute_mentions = set(minute_pattern.findall(sentence))
         if not minute_mentions:
