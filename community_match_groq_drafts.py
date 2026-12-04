@@ -267,7 +267,7 @@ def audit_generated_article(article, progression, match):
 
     allowed_scores = {match["score"], "0-0"}
     allowed_scores.update(item["score_after_goal"] for item in progression)
-    for left, right in re.findall(r"(?<!\d)(\d{1,2})\s*[-–:]\s*(\d{1,2})(?!\d)", full_text):
+    for left, right in re.findall(r"(?<![\d-])(\d{1,2})\s*[-–:]\s*(\d{1,2})(?![\d-])", full_text):
         if f"{left}-{right}" not in allowed_scores:
             violations.append("unsupported_score_claim")
             break
