@@ -32,17 +32,12 @@ jobs:
       - name: Validate and generate selected private article drafts
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          REDACTION_REPO_TOKEN: ${{ secrets.REDACTION_REPO_TOKEN }}
           GROQ_MODEL: openai/gpt-oss-120b
           MATCH_FILTER: ${{ inputs.match_filter }}
         run: |
           python -m py_compile community_match_groq_drafts.py test_community_match_groq_drafts.py
           python -m unittest -v test_community_match_groq_drafts.py
           python community_match_groq_drafts.py
-      - name: Upload private draft artifact
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: 7sport-community-match-groq-drafts
-          path: community_match_groq_drafts.json
-          if-no-files-found: error
-          retention-days: 7
+      # Draft text is sent directly to an issue in the private frontend repository.
+      # Never upload draft content as an artifact from this public repository.
