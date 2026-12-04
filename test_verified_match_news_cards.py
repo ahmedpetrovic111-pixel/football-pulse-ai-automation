@@ -2,6 +2,7 @@ import unittest
 
 from verified_match_news_cards import (
     already_covered,
+    fallback_article,
     make_card,
     validate_article,
     verify_match,
@@ -63,6 +64,23 @@ class EditorialTests(unittest.TestCase):
             "paragraphs": ["Hasil 2-1 memastikan kemenangan Liverpool atas Sunderland."],
         }
         self.assertEqual(validate_article(article, fixture()), article)
+
+    def test_fallback_template_passes_for_home_win(self):
+        article = fallback_article(fixture(2, 1))
+        self.assertIn("Liverpool", article["title"])
+        self.assertIn("2-1", article["title"])
+        self.assertEqual(len(article["paragraphs"]), 1)
+
+    def test_fallback_template_passes_for_away_win(self):
+        match = fixture(0, 2)
+        article = fallback_article(match)
+        self.assertIn("Sunderland Menang 0-2", article["title"])
+        self.assertIn("Sunderland mengalahkan Liverpool", article["lead"])
+
+    def test_fallback_template_passes_for_draw(self):
+        article = fallback_article(fixture(1, 1))
+        self.assertIn("Berbagi Poin 1-1", article["title"])
+        self.assertIn("imbang", article["lead"])
 
     def test_unverified_goal_detail_is_rejected(self):
         article = {
