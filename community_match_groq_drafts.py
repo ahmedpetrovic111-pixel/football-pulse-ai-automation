@@ -3,7 +3,8 @@
 Never scrapes Instagram, never sends source URLs to Groq, never publishes news.json.
 """
 from __future__ import annotations
-import json, os, re, sys, urllib.error, urllib.request
+import json, os, re, sys
+from groq import Groq
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -113,16 +114,12 @@ def draft_one(match):
         "temperature": 0.2,
         "max_tokens": 900,
     }
-    req = urllib.request.Request(
-        "https://api.groq.com/openai/v1/chat/completions",
-        data=json.dumps(body, ensure_ascii=False).encode("utf-8"),
-        headers={"Content-Type": "application/json", "Authorization": f"Bearer {API_KEY}"},
-        method="POST",
-    )
     try:
-        with urllib.request.urlopen(req, timeout=90) as response:
-            data = json.loads(response.read().decode("utf-8"))
-        content = data["choices"][0]["message"]["content"]
+        # Use Groq's official SDK instead of generic Python urllib requests.
+        # The previous Python-urllib signature was rejected by Cloudflare (1010).
+        client = Groq(api_key=API_KEY, timeout=90, max_retries=0)
+        response = client.chat.completions.create(**body)
+        content = response.choices[0].message.content or ""
         start, end = content.find("{"), content.rfind("}")
         if start < 0 or end <= start:
             raise ValueError("Respons Groq bukan JSON.")
@@ -132,9 +129,11 @@ def draft_one(match):
         if not isinstance(article.get("paragraphs"), list) or len(article["paragraphs"]) < 2:
             raise ValueError("Paragraf artikel kurang dari dua.")
         return {"status": "draft_created", "article": article}
-    except urllib.error.HTTPError as exc:
-        detail = exc.read().decode("utf-8", errors="replace")[:700]
-        return {"status": "failed", "reason": f"Groq HTTP {exc.code}: {detail}"}
+    except Exception as exc:
+        status = getattr(exc, "status_code", None)
+        detail = clean(getattr(exc, "message", "") or str(exc))[:700]
+        prefix = f"Groq HTTP {status}: " if status else "Groq SDK: "
+        return {"status": "failed", "reason": prefix + detail}
     except Exception as exc:
         return {"status": "failed", "reason": clean(exc)[:700]}
 
