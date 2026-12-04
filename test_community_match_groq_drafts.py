@@ -6,6 +6,16 @@ import community_match_groq_drafts as drafts
 
 
 class MatchDraftSafetyTests(unittest.TestCase):
+    def test_match_filter_accepts_indonesian_workflow_label(self):
+        requested, unknown = drafts.parse_match_filter("match filter dengan liverpool")
+        self.assertEqual(requested, ["Liverpool"])
+        self.assertEqual(unknown, [])
+
+    def test_match_filter_accepts_multiple_teams_and_rejects_unknown(self):
+        requested, unknown = drafts.parse_match_filter("Liverpool, Aston Villa, tim tidak dikenal")
+        self.assertEqual(requested, ["Liverpool", "Aston Villa"])
+        self.assertEqual(unknown, ["tim tidak dikenal"])
+
     def test_score_progression_for_liverpool(self):
         match = next(x for x in drafts.MATCHES if x["home"] == "Liverpool")
         timeline = drafts.score_progression(match)
