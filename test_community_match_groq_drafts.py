@@ -77,6 +77,27 @@ class MatchDraftSafetyTests(unittest.TestCase):
         self.assertNotIn("unsupported_score_claim", violations)
 
 
+    def test_private_issue_body_includes_draft_and_audit_sources(self):
+        payload = {
+            "generated_at": "2026-12-05T00:00:00+00:00",
+            "model": "test-model",
+            "draft_count": 1,
+            "selected_match_count": 1,
+            "matches": [{
+                "match": {"home": "Test FC", "away": "Sample FC", "score": "1-0",
+                          "competition": "League", "date": "2026-12-05"},
+                "groq": {"status": "draft_created",
+                         "article": {"title": "Judul uji", "lead": "Lead uji",
+                                     "paragraphs": ["Paragraf uji"]}},
+                "audit_sources": ["https://example.com/match"]
+            }]
+        }
+        body = drafts.build_private_issue_body(payload)
+        self.assertIn("Judul uji", body)
+        self.assertIn("Paragraf uji", body)
+        self.assertIn("https://example.com/match", body)
+        self.assertIn("DRAF INTERNAL", body)
+
     def test_accepts_stoppage_time_wording(self):
         match = next(x for x in drafts.MATCHES if x["home"] == "Liverpool")
         article = {
