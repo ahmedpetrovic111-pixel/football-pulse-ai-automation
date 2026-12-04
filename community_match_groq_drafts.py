@@ -139,7 +139,15 @@ UNSUPPORTED_CLAIM_PATTERNS = {
 }
 
 
-def audit_generated_article(article):
+EQUALIZER_LANGUAGE = re.compile(
+    r"\\b(?:menyamakan kedudukan|menyamakan skor|menyeimbangkan kedudukan|"
+    r"menyeimbangkan skor|membuat kedudukan imbang|membuat skor imbang|"
+    r"menjadikan kedudukan imbang|menjadikan skor imbang|gol penyama kedudukan)\\b",
+    re.IGNORECASE,
+)
+
+
+def audit_generated_article(article, progression):
     fields = [clean(article.get("title")), clean(article.get("lead"))]
     paragraphs = article.get("paragraphs", [])
     if isinstance(paragraphs, list):
@@ -149,6 +157,16 @@ def audit_generated_article(article):
         category for category, pattern in UNSUPPORTED_CLAIM_PATTERNS.items()
         if pattern.search(full_text)
     ]
+
+    # If no goal in the verified timeline leaves the score level, the article
+    # cannot truthfully describe any goal as an equalizer.
+    tied_score_exists = any(
+        int(item["score_after_goal"].split("-")[0])
+        == int(item["score_after_goal"].split("-")[1])
+        for item in progression
+    )
+    if not tied_score_exists and EQUALIZER_LANGUAGE.search(full_text):
+        violations.append("incorrect_equalizer_language")
     return violations
 
 
@@ -212,7 +230,7 @@ def draft_one(match):
             raise ValueError("Judul atau lead kosong.")
         if not isinstance(article.get("paragraphs"), list) or len(article["paragraphs"]) < 2:
             raise ValueError("Paragraf artikel kurang dari dua.")
-        violations = audit_generated_article(article)
+        violations = audit_generated_article(article, facts["score_progression"])
         if violations:
             return {
                 "status": "rejected_unverified_claims",
