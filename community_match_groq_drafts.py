@@ -87,11 +87,41 @@ MATCHES = [
 def clean(value):
     return re.sub(r"\s+", " ", str(value or "")).strip()
 
+def score_progression(match):
+    def minute_order(value):
+        parts = str(value).split("+", 1)
+        return int(parts[0]) + (int(parts[1]) if len(parts) == 2 else 0)
+
+    home_score = 0
+    away_score = 0
+    timeline = []
+    for goal in sorted(match["goals"], key=lambda item: minute_order(item["minute"])):
+        if goal["team"] == match["home"]:
+            home_score += 1
+        elif goal["team"] == match["away"]:
+            away_score += 1
+        else:
+            raise ValueError(f"Tim pencetak gol tidak cocok: {goal['team']}")
+        timeline.append({
+            "minute": goal["minute"],
+            "scorer": goal["player"],
+            "team": goal["team"],
+            "score_after_goal": f"{home_score}-{away_score}",
+        })
+    if f"{home_score}-{away_score}" != match["score"]:
+        raise ValueError(
+            f"Skor hasil hitung {home_score}-{away_score} tidak cocok "
+            f"dengan skor akhir {match['score']}"
+        )
+    return timeline
+
+
 def draft_one(match):
     facts = {
         "date": match["date"], "competition": match["competition"],
         "home_team": match["home"], "away_team": match["away"],
         "final_score": match["score"], "goals": match["goals"],
+        "score_progression": score_progression(match),
     }
     prompt = (
         "Tulis satu draf berita sepak bola orisinal berbahasa Indonesia untuk 7.SPORT "
@@ -99,6 +129,7 @@ def draft_one(match):
         "dari ingatan. Jangan menambahkan statistik, kutipan, kondisi klasemen, "
         "jalannya pertandingan, motif, atau reaksi yang tidak tercantum. "
         "Gunakan nama dan menit pencetak gol persis seperti data. "
+        "Ikuti score_progression sebagai urutan dan skor setelah setiap gol yang sudah dihitung program; jangan mengubahnya. " 
         "WAJIB susun urutan gol secara kronologis dan hitung perubahan skor setelah "
         "setiap gol sebelum menulis narasi. Jangan menyebut gol sebagai penyama "
         "kedudukan kecuali skor benar-benar imbang setelah gol itu. Jika gol hanya "
