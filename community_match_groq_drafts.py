@@ -120,19 +120,19 @@ def score_progression(match):
 # Reject a generated draft if it introduces common categories of unsupported detail.
 UNSUPPORTED_CLAIM_PATTERNS = {
     "venue_or_location": re.compile(
-        r"\\b(?:stadion|arena|lapangan|old beckford road|road|street|avenue|"
-        r"markas|berlangsung di|digelar di|bertempat di)\\b", re.IGNORECASE
+        r"\b(?:stadion|arena|lapangan|old beckford road|road|street|avenue|"
+        r"markas|berlangsung di|digelar di|bertempat di)\b", re.IGNORECASE
     ),
     "table_or_points": re.compile(
-        r"\\b(?:klasemen|papan klasemen|perolehan poin|tambahan poin|"
-        r"mengoleksi poin|poin masing-masing|posisi liga)\\b", re.IGNORECASE
+        r"\b(?:klasemen|papan klasemen|perolehan poin|tambahan poin|"
+        r"mengoleksi poin|poin masing-masing|posisi liga)\b", re.IGNORECASE
     ),
     "crowd_or_weather": re.compile(
-        r"\\b(?:penonton|suporter|pendukung|cuaca|hujan|angin kencang)\\b", re.IGNORECASE
+        r"\b(?:penonton|suporter|pendukung|cuaca|hujan|angin kencang)\b", re.IGNORECASE
     ),
     "unsupported_match_narrative": re.compile(
-        r"\\b(?:mendominasi|penguasaan bola|peluang|tembakan|serangan|"
-        r"taktik|strategi|kartu kuning|kartu merah|cedera|wasit|var)\\b", re.IGNORECASE
+        r"\b(?:mendominasi|penguasaan bola|peluang|tembakan|serangan|"
+        r"taktik|strategi|kartu kuning|kartu merah|cedera|wasit|var)\b", re.IGNORECASE
     ),
 }
 
