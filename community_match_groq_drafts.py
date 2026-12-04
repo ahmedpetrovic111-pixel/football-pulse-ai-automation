@@ -214,10 +214,10 @@ UNSUPPORTED_CLAIM_PATTERNS = {
         r"\b(?:penonton|suporter|pendukung|cuaca|hujan|angin kencang)\b", re.IGNORECASE
     ),
     "unsupported_match_narrative": re.compile(
-        r"\\b(?:mendominasi|penguasaan bola|peluang|tembakan|serangan|"
+        r"\b(?:mendominasi|penguasaan bola|peluang|tembakan|serangan|"
         r"taktik|strategi|kartu kuning|kartu merah|cedera|wasit|var|"
         r"bertahan|pertahanan|menjaga pertahanan|menutup ruang|babak reguler|"
-        r"waktu reguler|sepanjang laga|jalannya pertandingan)\\b", re.IGNORECASE
+        r"waktu reguler|sepanjang laga|jalannya pertandingan)\b", re.IGNORECASE
     ),
 }
 
@@ -267,7 +267,7 @@ def audit_generated_article(article, progression, match):
 
     allowed_scores = {match["score"], "0-0"}
     allowed_scores.update(item["score_after_goal"] for item in progression)
-    for left, right in re.findall(r"(?<!\\d)(\\d{1,2})\\s*[-–:]\\s*(\\d{1,2})(?!\\d)", full_text):
+    for left, right in re.findall(r"(?<!\d)(\d{1,2})\s*[-–:]\s*(\d{1,2})(?!\d)", full_text):
         if f"{left}-{right}" not in allowed_scores:
             violations.append("unsupported_score_claim")
             break
@@ -277,7 +277,7 @@ def audit_generated_article(article, progression, match):
             violations.append("missing_verified_scorer")
             break
         minute = str(goal["minute"])
-        if not re.search(rf"\\bmenit(?:\\s+ke)?[- ]?{re.escape(minute)}\\b", full_text, re.IGNORECASE):
+        if not re.search(rf"\bmenit(?:\s+ke)?[- ]?{re.escape(minute)}\b", full_text, re.IGNORECASE):
             violations.append("missing_verified_goal_minute")
             break
 
