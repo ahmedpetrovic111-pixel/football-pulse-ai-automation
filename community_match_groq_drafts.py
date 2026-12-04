@@ -116,6 +116,40 @@ def score_progression(match):
     return timeline
 
 
+# Claims outside this allowlist are not supported by the input facts.
+# Reject a generated draft if it introduces common categories of unsupported detail.
+UNSUPPORTED_CLAIM_PATTERNS = {
+    "venue_or_location": re.compile(
+        r"\\b(?:stadion|arena|lapangan|old beckford road|road|street|avenue|"
+        r"markas|berlangsung di|digelar di|bertempat di)\\b", re.IGNORECASE
+    ),
+    "table_or_points": re.compile(
+        r"\\b(?:klasemen|papan klasemen|perolehan poin|tambahan poin|"
+        r"mengoleksi poin|poin masing-masing|posisi liga)\\b", re.IGNORECASE
+    ),
+    "crowd_or_weather": re.compile(
+        r"\\b(?:penonton|suporter|pendukung|cuaca|hujan|angin kencang)\\b", re.IGNORECASE
+    ),
+    "unsupported_match_narrative": re.compile(
+        r"\\b(?:mendominasi|penguasaan bola|peluang|tembakan|serangan|"
+        r"taktik|strategi|kartu kuning|kartu merah|cedera|wasit|var)\\b", re.IGNORECASE
+    ),
+}
+
+
+def audit_generated_article(article):
+    fields = [clean(article.get("title")), clean(article.get("lead"))]
+    paragraphs = article.get("paragraphs", [])
+    if isinstance(paragraphs, list):
+        fields.extend(clean(p) for p in paragraphs if isinstance(p, str))
+    full_text = " ".join(fields)
+    violations = [
+        category for category, pattern in UNSUPPORTED_CLAIM_PATTERNS.items()
+        if pattern.search(full_text)
+    ]
+    return violations
+
+
 def draft_one(match):
     facts = {
         "date": match["date"], "competition": match["competition"],
@@ -126,8 +160,13 @@ def draft_one(match):
     prompt = (
         "Tulis satu draf berita sepak bola orisinal berbahasa Indonesia untuk 7.SPORT "
         "berdasarkan FAKTA JSON berikut saja. Jangan mencari atau menambahkan fakta "
-        "dari ingatan. Jangan menambahkan statistik, kutipan, kondisi klasemen, "
-        "jalannya pertandingan, motif, atau reaksi yang tidak tercantum. "
+        "dari ingatan. Setiap klaim faktual harus dapat ditelusuri langsung ke JSON. "
+        "JANGAN menyebut stadion, nama tempat, kota, lokasi, markas, jumlah penonton, "
+        "suporter, cuaca, kondisi klasemen, posisi liga, atau dampak perolehan poin. "
+        "JANGAN menambahkan statistik, kutipan, jalannya pertandingan, peluang, "
+        "tembakan, dominasi, taktik, strategi, cedera, kartu, keputusan wasit, motif, "
+        "atau reaksi yang tidak tercantum. Jika informasi tidak tersedia, hilangkan "
+        "sama sekali; jangan mengisi kekosongan dengan tebakan atau pengetahuan umum. "
         "Gunakan nama dan menit pencetak gol persis seperti data. "
         "Ikuti score_progression sebagai urutan dan skor setelah setiap gol yang sudah dihitung program; jangan mengubahnya. " 
         "WAJIB susun urutan gol secara kronologis dan hitung perubahan skor setelah "
@@ -139,7 +178,11 @@ def draft_one(match):
         "tidak cukup untuk menyimpulkannya. Hindari frasa 'menyamakan kedudukan' "
         "jika hasil hitung skor tidak imbang. "
         "Buat judul informatif, lead ringkas, dan 2-3 paragraf. "
-        "Hindari bahasa sensasional dan jangan mengklaim reporter 7.SPORT hadir di stadion. "
+        "Hindari bahasa sensasional. Dilarang menyebut atau menebak venue/lokasi "
+        "pertandingan dalam bentuk apa pun, termasuk nama stadion atau nama jalan. "
+        "Jangan menambahkan kalimat penutup tentang klasemen, poin, atau posisi liga. "
+        "Gunakan hanya informasi yang tersedia; artikel singkat berbasis fakta lebih "
+        "baik daripada narasi panjang yang mengarang detail. "
         "Kembalikan JSON valid saja dengan bentuk "
         '{"title":"...","lead":"...","paragraphs":["...","..."]}.\n'
         + json.dumps(facts, ensure_ascii=False)
@@ -167,6 +210,13 @@ def draft_one(match):
             raise ValueError("Judul atau lead kosong.")
         if not isinstance(article.get("paragraphs"), list) or len(article["paragraphs"]) < 2:
             raise ValueError("Paragraf artikel kurang dari dua.")
+        violations = audit_generated_article(article)
+        if violations:
+            return {
+                "status": "rejected_unverified_claims",
+                "reason": "Draf memuat kategori klaim yang tidak didukung fakta: "
+                          + ", ".join(violations),
+            }
         return {"status": "draft_created", "article": article}
     except Exception as exc:
         status = getattr(exc, "status_code", None)
