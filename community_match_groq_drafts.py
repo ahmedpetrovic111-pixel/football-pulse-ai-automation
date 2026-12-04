@@ -242,7 +242,7 @@ def audit_scorer_minute_pairs(article, match):
     expected = {}
     for goal in match["goals"]:
         expected.setdefault(goal["player"].casefold(), set()).add(str(goal["minute"]))
-    minute_pattern = re.compile(r"\bmenit(?:\s+ke)?[- ]?(\d{1,3}(?:\+\d{1,2})?)\b", re.IGNORECASE)
+    minute_pattern = re.compile(r"\bmenit(?:\s+ke)?(?:\s+tambahan)?[- ]?(\d{1,3}(?:\+\d{1,2})?)\b", re.IGNORECASE)
     for sentence in sentences:
         minute_mentions = set(minute_pattern.findall(sentence))
         if not minute_mentions:
@@ -277,7 +277,7 @@ def audit_generated_article(article, progression, match):
             violations.append("missing_verified_scorer")
             break
         minute = str(goal["minute"])
-        if not re.search(rf"\bmenit(?:\s+ke)?[- ]?{re.escape(minute)}\b", full_text, re.IGNORECASE):
+        if not re.search(rf"\bmenit(?:\s+ke)?(?:\s+tambahan)?[- ]?{re.escape(minute)}\b", full_text, re.IGNORECASE):
             violations.append("missing_verified_goal_minute")
             break
 
