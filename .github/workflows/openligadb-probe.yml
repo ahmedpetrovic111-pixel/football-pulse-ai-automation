@@ -1,11 +1,7 @@
-name: 7.SPORT OpenLigaDB Facts-Only Probe (Detailed Status)
+name: 7.SPORT OpenLigaDB Facts-Only Probe
 
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - "openligadb_probe.py"
-      - ".github/workflows/openligadb-probe.yml"
 
 permissions:
   contents: read
