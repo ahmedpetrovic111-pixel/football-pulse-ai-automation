@@ -1,12 +1,12 @@
 {
   "site": "7.SPORT",
-  "updated_at": "2026-12-04T21:24:00+00:00",
+  "updated_at": "2026-12-04T21:34:33.201Z",
   "total": 1,
   "articles": [
     {
       "id": "community-liverpool-sunderland-20261202",
       "title": "Gol Menit Akhir Barcola Antar Liverpool Menang 2-1 atas Sunderland",
-      "source_title": "Match report: Barcola scores 95th-minute winner as Liverpool beat Sunderland",
+      "source_title": "Hasil pertandingan Liverpool vs Sunderland 2-1",
       "summary": "Liverpool mengalahkan Sunderland 2-1 di Anfield pada laga Premier League, 2 Desember 2026. Bradley Barcola mencetak gol penentu pada menit ke-90+5.",
       "related_clubs": [
         {
@@ -19,8 +19,8 @@
         }
       ],
       "category": "Premier League",
-      "source": "Liverpool FC",
-      "source_url": "https://www.liverpoolfc.com/news/match-report-sunderland-anfield-premier-league-barcola",
+      "source": "Berita Bola (Instagram)",
+      "source_url": "https://www.instagram.com/p/Dgd6D7Dkwae/?img_index=1",
       "published_at": "2026-12-04T21:24:00+00:00",
       "image_url": "",
       "language": "id",
@@ -37,9 +37,9 @@
         ]
       },
       "attribution": {
-        "brand": "Liverpool FC",
-        "text": "Disajikan kembali oleh redaksi 7.SPORT berdasarkan laporan resmi Liverpool FC; bukan salinan artikel asli.",
-        "url": "https://www.liverpoolfc.com/news/match-report-sunderland-anfield-premier-league-barcola"
+        "brand": "Berita Bola (Instagram)",
+        "text": "Rujukan hasil pertandingan: unggahan Berita Bola di Instagram. Naskah 7.SPORT disajikan kembali dengan penulisan redaksi sendiri.",
+        "url": "https://www.instagram.com/p/Dgd6D7Dkwae/?img_index=1"
       },
       "attribution_required": true,
       "license_source": "Ringkasan fakta pertandingan ditulis ulang secara independen; tidak menggunakan foto atau salinan teks sumber."
