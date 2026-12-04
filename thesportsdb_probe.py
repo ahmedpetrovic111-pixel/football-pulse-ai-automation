@@ -79,9 +79,11 @@ def compare_competition(matches: list[dict], code: str) -> list[dict]:
     try:
         league_id = league_id_for(code)
         if not league_id:
-            return [{"football_data_match_id": m.get("id"), "status": "UNCONFIRMED"} for m in matches]
+            return [{"football_data_match_id": m.get("id"), "status": "UNCONFIRMED", "reason": "LEAGUE_NOT_FOUND_IN_FREE_LIST"} for m in matches]
         data = api_get("eventspastleague.php", {"id": league_id})
-        events = data.get("results") or []
+        # TheSportsDB v1 schedule endpoints return the event collection as "events".
+        # Accept "results" as a compatibility fallback, but never retain raw objects.
+        events = data.get("events") or data.get("results") or []
         results = []
         for match in matches:
             date = (match.get("utcDate") or "")[:10]
@@ -94,7 +96,7 @@ def compare_competition(matches: list[dict], code: str) -> list[dict]:
                 and team_key(event.get("strAwayTeam")) == away
             ]
             if not candidates:
-                results.append({"football_data_match_id": match.get("id"), "status": "UNCONFIRMED"})
+                results.append({"football_data_match_id": match.get("id"), "status": "UNCONFIRMED", "reason": "NO_MATCHING_EVENT_IN_FREE_FEED"})
                 continue
             event = candidates[0]
             try:
@@ -103,9 +105,14 @@ def compare_competition(matches: list[dict], code: str) -> list[dict]:
                 secondary = (int(event.get("intHomeScore")), int(event.get("intAwayScore")))
             except (TypeError, ValueError):
                 status = "UNCONFIRMED"
+                reason = "SCORE_UNAVAILABLE"
             else:
                 status = "MATCH" if primary == secondary else "MISMATCH"
-            results.append({"football_data_match_id": match.get("id"), "status": status})
+                reason = None
+            record = {"football_data_match_id": match.get("id"), "status": status}
+            if reason:
+                record["reason"] = reason
+            results.append(record)
         return results
     except Exception as exc:
         # Do not log response bodies or any third-party content.
@@ -152,6 +159,8 @@ def main() -> int:
         with open(__import__("os").environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as stream:
             stream.write("## 7.SPORT — TheSportsDB facts-only probe\n\n")
             stream.write(summary + "\n\n")
+            reason_counts = Counter(item.get("reason", "NONE") for item in checked)
+            stream.write("Reason codes: " + ", ".join(f"{key}={value}" for key, value in sorted(reason_counts.items())) + "\n\n")
             stream.write("Only comparison statuses keyed by Football-Data.org match ID were retained. Raw API responses and non-fact content were not saved.\n")
     return 0
 
