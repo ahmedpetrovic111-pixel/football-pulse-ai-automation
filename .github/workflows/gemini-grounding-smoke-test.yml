@@ -19,13 +19,13 @@ jobs:
       - name: Test Gemini Google Search Grounding
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-3.5-flash-lite
+          GEMINI_MODEL: gemini-2.5-flash-lite
         run: |
           python - <<'PY'
           import json, os, urllib.request, urllib.error
 
           key = os.environ.get("GEMINI_API_KEY", "").strip()
-          model = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite")
+          model = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash-lite")
           if not key:
               raise SystemExit("FAIL: GEMINI_API_KEY secret is missing.")
 
