@@ -10,6 +10,10 @@ class MatchVerificationTests(unittest.TestCase):
     def test_alias_match(self):
         self.assertTrue(team_matches("Manchester United FC", "Man United"))
         self.assertTrue(team_matches("Tottenham Hotspur FC", "Tottenham"))
+        self.assertTrue(team_matches("Nottingham", "Nottingham Forest"))
+        self.assertTrue(team_matches("Brighton Hove", "Brighton and Hove Albion"))
+        self.assertTrue(team_matches("Barça", "Barcelona"))
+        self.assertTrue(team_matches("Atleti", "Atlético Madrid"))
 
     def test_score_mismatch_is_flagged(self):
         match = {
