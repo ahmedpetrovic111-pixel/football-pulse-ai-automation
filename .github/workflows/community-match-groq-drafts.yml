@@ -35,7 +35,8 @@ jobs:
           GROQ_MODEL: openai/gpt-oss-120b
           MATCH_FILTER: ${{ inputs.match_filter }}
         run: |
-          python -m py_compile community_match_groq_drafts.py
+          python -m py_compile community_match_groq_drafts.py test_community_match_groq_drafts.py
+          python -m unittest -v test_community_match_groq_drafts.py
           python community_match_groq_drafts.py
       - name: Upload private draft artifact
         if: always()
