@@ -26,9 +26,8 @@ MATCHES = [
             {"player": "Estêvão", "team": "Chelsea", "minute": "90+6"},
         ],
         "audit_sources": [
-            "https://english.ahram.org.eg/NewsContent/6/55/583648/Sports/World/English-Premier-League-fixtures-Matchday-.aspx",
-            "https://www.footballwebpages.co.uk/20261202",
-            "https://www.reuters.com/sports/soccer/haaland-reaches-100-home-goals-manchester-city-return-winning-ways-2026-12-02/",
+            "https://www.liverpoolfc.com/matches/mens-team/liverpool-v-sunderland-english-premier-league-20261202",
+            "https://www.footballwebpages.co.uk/match/2026-2027/premier-league/liverpool/sunderland/566667",
         ],
     },
     {
@@ -232,6 +231,30 @@ EQUALIZER_LANGUAGE = re.compile(
 )
 
 
+def goal_minute_is_mentioned(text, minute):
+    """Accept numeric stoppage time and explicit added-minute + half wording."""
+    minute = str(minute)
+    if "+" not in minute:
+        return bool(re.search(
+            rf"\bmenit(?:\s+ke)?[- ]?{re.escape(minute)}\b",
+            text, re.IGNORECASE
+        ))
+    base, added = minute.split("+", 1)
+    numeric = re.search(
+        rf"\b{re.escape(base)}\s*\+\s*{re.escape(added)}\b",
+        text
+    )
+    half = "pertama" if base == "45" else "kedua" if base == "90" else None
+    wording = False
+    if half:
+        wording = re.search(
+            rf"\bmenit\s+tambahan\s+(?:ke[- ]?)?{re.escape(added)}"
+            rf"\s+babak\s+{half}\b",
+            text, re.IGNORECASE
+        )
+    return bool(numeric or wording)
+
+
 def audit_scorer_minute_pairs(article, match):
     fields = [clean(article.get("title")), clean(article.get("lead"))]
     paragraphs = article.get("paragraphs", [])
@@ -241,20 +264,12 @@ def audit_scorer_minute_pairs(article, match):
     # Check sentence-level associations: a scorer named in a sentence that
     # includes a goal minute must be paired with one of that player's verified minutes.
     sentences = re.split(r"(?<=[.!?])\s+", full_text)
-    expected = {}
-    for goal in match["goals"]:
-        expected.setdefault(goal["player"].casefold(), set()).add(str(goal["minute"]))
-    minute_pattern = re.compile(r"\bmenit(?:\s+ke)?(?:\s+tambahan)?[- ]?(\d{1,3}(?:\+\d{1,2})?)\b", re.IGNORECASE)
     for sentence in sentences:
-        minute_mentions = set(minute_pattern.findall(sentence))
-        if not minute_mentions:
-            continue
-        lowered = sentence.casefold()
-        for player, valid_minutes in expected.items():
-            if player in lowered and not (minute_mentions & valid_minutes):
-                return ["scorer_minute_mismatch"]
+        for goal in match["goals"]:
+            if goal["player"].casefold() in sentence.casefold():
+                if re.search(r"\bmenit\b", sentence, re.IGNORECASE) and not goal_minute_is_mentioned(sentence, goal["minute"]):
+                    return ["scorer_minute_mismatch"]
     return []
-
 
 def audit_generated_article(article, progression, match):
     fields = [clean(article.get("title")), clean(article.get("lead"))]
@@ -279,7 +294,7 @@ def audit_generated_article(article, progression, match):
             violations.append("missing_verified_scorer")
             break
         minute = str(goal["minute"])
-        if not re.search(rf"\bmenit(?:\s+ke)?(?:\s+tambahan)?[- ]?{re.escape(minute)}\b", full_text, re.IGNORECASE):
+        if not goal_minute_is_mentioned(full_text, minute):
             violations.append("missing_verified_goal_minute")
             break
 
