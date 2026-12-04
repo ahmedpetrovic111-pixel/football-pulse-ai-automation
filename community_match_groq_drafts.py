@@ -134,8 +134,6 @@ def draft_one(match):
         detail = clean(getattr(exc, "message", "") or str(exc))[:700]
         prefix = f"Groq HTTP {status}: " if status else "Groq SDK: "
         return {"status": "failed", "reason": prefix + detail}
-    except Exception as exc:
-        return {"status": "failed", "reason": clean(exc)[:700]}
 
 def main():
     if not API_KEY:
