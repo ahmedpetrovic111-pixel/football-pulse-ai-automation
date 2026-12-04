@@ -216,6 +216,10 @@ def draft_one(match):
                 "status": "rejected_unverified_claims",
                 "reason": "Draf memuat kategori klaim yang tidak didukung fakta: "
                           + ", ".join(violations),
+                # Retain rejected text only in the private, short-lived artifact
+                # so the editor can inspect the exact phrase that triggered the audit.
+                # This is never published or written to news.json.
+                "article": article,
             }
         return {"status": "draft_created", "article": article}
     except Exception as exc:
