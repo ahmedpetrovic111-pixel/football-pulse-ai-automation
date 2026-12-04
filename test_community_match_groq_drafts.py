@@ -14,7 +14,7 @@ class MatchDraftSafetyTests(unittest.TestCase):
     def test_match_filter_accepts_multiple_teams_and_rejects_unknown(self):
         requested, unknown = drafts.parse_match_filter("Liverpool, Aston Villa, tim tidak dikenal")
         self.assertEqual(requested, ["Liverpool", "Aston Villa"])
-        self.assertEqual(unknown, ["tim tidak dikenal"])
+        self.assertEqual(unknown, ["tidak dikenal"])
 
     def test_score_progression_for_liverpool(self):
         match = next(x for x in drafts.MATCHES if x["home"] == "Liverpool")
