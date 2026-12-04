@@ -172,6 +172,10 @@ def main() -> int:
         f"{counts.get('UNCONFIRMED', 0)} UNCONFIRMED."
     )
     print(summary)
+    print("Per-match statuses: " + "; ".join(
+        f"{item['football_data_match_id']}={item['status']}" + (f"({item['reason']})" if item.get("reason") else "")
+        for item in checked
+    ))
     print("Reason codes: " + ", ".join(f"{key}={value}" for key, value in sorted(reason_counts.items())))
     if "GITHUB_STEP_SUMMARY" in os.environ:
         with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as stream:
