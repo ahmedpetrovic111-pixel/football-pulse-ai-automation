@@ -159,8 +159,12 @@ def main():
     }
     OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Draf berhasil: {payload['draft_count']}/{len(results)}")
+    for item in results:
+        if item["groq"]["status"] != "draft_created":
+            print(f"GAGAL {item['match']['home']} vs {item['match']['away']}: {item['groq'].get('reason', 'alasan tidak tersedia')}")
     print(f"Artifact lokal: {OUTPUT}")
-    return 0 if payload["draft_count"] == len(results) else 1
+    # Keep the job green so the diagnostic artifact can be uploaded even if Groq rejects requests.
+    return 0
 
 if __name__ == "__main__":
     try:
