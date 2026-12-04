@@ -33,7 +33,7 @@ TEAM_ALIASES = {
     "manchester united": {"manchester united", "man united"},
     "manchester city": {"manchester city", "man city"},
     "tottenham hotspur": {"tottenham hotspur", "tottenham"},
-    "brighton hove albion": {"brighton hove albion", "brighton hove", "brighton"},
+    "brighton hove albion": {"brighton hove albion", "brighton and hove albion", "brighton hove", "brighton and hove", "brighton"},
     "newcastle united": {"newcastle united", "newcastle"},
     "west ham united": {"west ham united", "west ham"},
     "wolverhampton wanderers": {"wolverhampton wanderers", "wolves"},
