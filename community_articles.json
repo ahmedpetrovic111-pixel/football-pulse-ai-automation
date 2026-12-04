@@ -1,6 +1,6 @@
 {
   "site": "7.SPORT",
-  "updated_at": "2026-12-04T23:17:52.946671+00:00",
+  "updated_at": "2026-12-04T23:18:41.116382+00:00",
   "total": 8,
   "articles": [
     {
@@ -106,7 +106,7 @@
       "category": "Premier League",
       "source": "Football-Data.org · OpenLigaDB",
       "source_url": "https://www.football-data.org/",
-      "published_at": "2026-12-04T23:17:28.171499+00:00",
+      "published_at": "2026-12-04T23:18:16.170406+00:00",
       "match_date": "2026-12-02T19:30:00Z",
       "image_url": "",
       "image_credit": "",
@@ -149,7 +149,7 @@
       "category": "Premier League",
       "source": "Football-Data.org · OpenLigaDB",
       "source_url": "https://www.football-data.org/",
-      "published_at": "2026-12-04T23:17:30.004874+00:00",
+      "published_at": "2026-12-04T23:18:18.530419+00:00",
       "match_date": "2026-12-02T19:30:00Z",
       "image_url": "",
       "image_credit": "",
@@ -176,9 +176,9 @@
     {
       "id": "football-data-560664",
       "fixture_match_id": "560664",
-      "title": "Hull City vs Nottingham Berakhir Imbang 1-1",
+      "title": "Hull City vs Nottingham Berakhir 1-1",
       "source_title": "Hasil Hull City vs Nottingham",
-      "summary": "Pertandingan Premier League antara Hull City dan Nottingham berakhir dengan skor 1-1.",
+      "summary": "Pertandingan Premier League antara Hull City dan Nottingham berakhir imbang.",
       "related_clubs": [
         {
           "name": "Hull City",
@@ -192,7 +192,7 @@
       "category": "Premier League",
       "source": "Football-Data.org · OpenLigaDB",
       "source_url": "https://www.football-data.org/",
-      "published_at": "2026-12-04T23:17:32.028355+00:00",
+      "published_at": "2026-12-04T23:18:20.446403+00:00",
       "match_date": "2026-12-02T19:30:00Z",
       "image_url": "",
       "image_credit": "",
@@ -202,10 +202,10 @@
       "status": "published",
       "editorial_status": "published",
       "editorial_content": {
-        "title": "Hull City vs Nottingham Berakhir Imbang 1-1",
-        "lead": "Pertandingan Premier League antara Hull City dan Nottingham berakhir dengan skor 1-1.",
+        "title": "Hull City vs Nottingham Berakhir 1-1",
+        "lead": "Pertandingan Premier League antara Hull City dan Nottingham berakhir imbang.",
         "paragraphs": [
-          "Kedua tim berbagi poin setelah hasil imbang 1-1."
+          "Kedua tim berbagi poin setelah menyelesaikan laga dengan skor akhir 1-1."
         ]
       },
       "attribution": {
@@ -219,9 +219,9 @@
     {
       "id": "football-data-560671",
       "fixture_match_id": "560671",
-      "title": "Bournemouth vs Brighton Hove Berakhir Imbang 0-0",
+      "title": "Bournemouth vs Brighton Hove Berakhir 0-0",
       "source_title": "Hasil Bournemouth vs Brighton Hove",
-      "summary": "Pertandingan Premier League antara Bournemouth dan Brighton Hove berakhir dengan skor 0-0.",
+      "summary": "Pertandingan Premier League antara Bournemouth dan Brighton Hove berakhir imbang dengan skor 0-0.",
       "related_clubs": [
         {
           "name": "Bournemouth",
@@ -235,7 +235,7 @@
       "category": "Premier League",
       "source": "Football-Data.org · OpenLigaDB",
       "source_url": "https://www.football-data.org/",
-      "published_at": "2026-12-04T23:17:40.984692+00:00",
+      "published_at": "2026-12-04T23:18:29.252644+00:00",
       "match_date": "2026-12-02T20:15:00Z",
       "image_url": "",
       "image_credit": "",
@@ -245,10 +245,10 @@
       "status": "published",
       "editorial_status": "published",
       "editorial_content": {
-        "title": "Bournemouth vs Brighton Hove Berakhir Imbang 0-0",
-        "lead": "Pertandingan Premier League antara Bournemouth dan Brighton Hove berakhir dengan skor 0-0.",
+        "title": "Bournemouth vs Brighton Hove Berakhir 0-0",
+        "lead": "Pertandingan Premier League antara Bournemouth dan Brighton Hove berakhir imbang dengan skor 0-0.",
         "paragraphs": [
-          "Kedua tim berbagi poin setelah hasil imbang 0-0."
+          "Kedua tim berbagi poin setelah hasil akhir 0-0."
         ]
       },
       "attribution": {
@@ -278,7 +278,7 @@
       "category": "Premier League",
       "source": "Football-Data.org · OpenLigaDB",
       "source_url": "https://www.football-data.org/",
-      "published_at": "2026-12-04T23:17:50.148608+00:00",
+      "published_at": "2026-12-04T23:18:38.266592+00:00",
       "match_date": "2026-12-02T20:15:00Z",
       "image_url": "",
       "image_credit": "",
@@ -321,7 +321,7 @@
       "category": "Premier League",
       "source": "Football-Data.org · OpenLigaDB",
       "source_url": "https://www.football-data.org/",
-      "published_at": "2026-12-04T23:17:51.936860+00:00",
+      "published_at": "2026-12-04T23:18:40.115411+00:00",
       "match_date": "2026-12-02T20:15:00Z",
       "image_url": "",
       "image_credit": "",
