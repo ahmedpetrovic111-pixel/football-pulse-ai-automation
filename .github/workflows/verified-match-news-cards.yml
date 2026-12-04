@@ -1,0 +1,61 @@
+name: 7.SPORT Verified Match News Cards
+
+on:
+  workflow_run:
+    workflows:
+      - "7.SPORT Fixtures Update"
+    types:
+      - completed
+  workflow_dispatch:
+  push:
+    paths:
+      - "verified_match_news_cards.py"
+      - "test_verified_match_news_cards.py"
+      - ".github/workflows/verified-match-news-cards.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: 7sport-verified-match-news-cards
+  cancel-in-progress: false
+
+jobs:
+  publish-verified-match-cards:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout automation repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Test verification and editorial safeguards
+        run: |
+          python -m py_compile verified_match_news_cards.py test_verified_match_news_cards.py
+          python -m unittest -v test_verified_match_news_cards.py
+
+      - name: Verify results, write with Groq, and prepare public cards
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GROQ_MODEL: openai/gpt-oss-120b
+        run: python verified_match_news_cards.py
+
+      - name: Publish only newly verified cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add community_articles.json
+          if git diff --cached --quiet; then
+            echo "No new verified cards to publish."
+            exit 0
+          fi
+          git commit -m "Publish OpenLigaDB-verified match news cards"
+          git pull --rebase -X theirs origin main
+          git push
