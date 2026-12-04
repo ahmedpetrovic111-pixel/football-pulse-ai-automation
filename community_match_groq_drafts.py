@@ -85,7 +85,7 @@ MATCHES = [
 ]
 
 def clean(value):
-    return re.sub(r"\\s+", " ", str(value or "")).strip()
+    return re.sub(r"\s+", " ", str(value or "")).strip()
 
 def draft_one(match):
     facts = {
