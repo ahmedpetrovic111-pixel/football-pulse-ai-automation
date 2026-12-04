@@ -77,5 +77,23 @@ class MatchDraftSafetyTests(unittest.TestCase):
         self.assertNotIn("unsupported_score_claim", violations)
 
 
+    def test_accepts_stoppage_time_wording(self):
+        match = next(x for x in drafts.MATCHES if x["home"] == "Liverpool")
+        article = {
+            "title": "Liverpool menang 2-1 atas Sunderland",
+            "lead": "Liverpool mengalahkan Sunderland dengan skor 2-1.",
+            "paragraphs": [
+                "Florian Wirtz mencetak gol pada menit ke-9.",
+                "Wilson Isidor menyamakan kedudukan pada menit ke-33.",
+                "Bradley Barcola mencetak gol pada menit tambahan 90+5.",
+            ],
+        }
+        violations = drafts.audit_generated_article(
+            article, drafts.score_progression(match), match
+        )
+        self.assertNotIn("missing_verified_goal_minute", violations)
+        self.assertNotIn("scorer_minute_mismatch", violations)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
