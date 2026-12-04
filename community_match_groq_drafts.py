@@ -214,8 +214,10 @@ UNSUPPORTED_CLAIM_PATTERNS = {
         r"\b(?:penonton|suporter|pendukung|cuaca|hujan|angin kencang)\b", re.IGNORECASE
     ),
     "unsupported_match_narrative": re.compile(
-        r"\b(?:mendominasi|penguasaan bola|peluang|tembakan|serangan|"
-        r"taktik|strategi|kartu kuning|kartu merah|cedera|wasit|var)\b", re.IGNORECASE
+        r"\\b(?:mendominasi|penguasaan bola|peluang|tembakan|serangan|"
+        r"taktik|strategi|kartu kuning|kartu merah|cedera|wasit|var|"
+        r"bertahan|pertahanan|menjaga pertahanan|menutup ruang|babak reguler|"
+        r"waktu reguler|sepanjang laga|jalannya pertandingan)\\b", re.IGNORECASE
     ),
 }
 
@@ -263,8 +265,22 @@ def audit_generated_article(article, progression, match):
         if pattern.search(full_text)
     ]
 
-    # If no goal in the verified timeline leaves the score level, the article
-    # cannot truthfully describe any goal as an equalizer.
+    allowed_scores = {match["score"], "0-0"}
+    allowed_scores.update(item["score_after_goal"] for item in progression)
+    for left, right in re.findall(r"(?<!\\d)(\\d{1,2})\\s*[-–:]\\s*(\\d{1,2})(?!\\d)", full_text):
+        if f"{left}-{right}" not in allowed_scores:
+            violations.append("unsupported_score_claim")
+            break
+
+    for goal in match["goals"]:
+        if goal["player"].casefold() not in full_text.casefold():
+            violations.append("missing_verified_scorer")
+            break
+        minute = str(goal["minute"])
+        if not re.search(rf"\\bmenit(?:\\s+ke)?[- ]?{re.escape(minute)}\\b", full_text, re.IGNORECASE):
+            violations.append("missing_verified_goal_minute")
+            break
+
     tied_score_exists = any(
         int(item["score_after_goal"].split("-")[0])
         == int(item["score_after_goal"].split("-")[1])
@@ -273,10 +289,29 @@ def audit_generated_article(article, progression, match):
     if not tied_score_exists and EQUALIZER_LANGUAGE.search(full_text):
         violations.append("incorrect_equalizer_language")
     violations.extend(audit_scorer_minute_pairs(article, match))
-    return violations
+    return sorted(set(violations))
 
 
 def draft_one(match):
+    if match["score"] == "0-0" and not match["goals"]:
+        return {
+            "status": "draft_created",
+            "article": {
+                "title": f"{match['home']} dan {match['away']} Berakhir Imbang 0-0",
+                "lead": (
+                    f"{match['home']} dan {match['away']} bermain imbang 0-0 "
+                    f"dalam pertandingan {match['competition']} pada {match['date']}."
+                ),
+                "paragraphs": [
+                    f"Pertandingan {match['home']} melawan {match['away']} "
+                    "berakhir tanpa gol dengan skor 0-0.",
+                    "Tidak ada pencetak gol yang tercatat dalam data pertandingan "
+                    "yang menjadi dasar draf ini."
+                ],
+            },
+            "generation_method": "deterministic_verified_facts",
+        }
+
     facts = {
         "date": match["date"], "competition": match["competition"],
         "home_team": match["home"], "away_team": match["away"],
@@ -338,7 +373,13 @@ def draft_one(match):
                 status_code = getattr(request_error, "status_code", None)
                 if status_code != 429 or attempt == 3:
                     raise
-                wait_seconds = 20 * (attempt + 1)
+                headers = getattr(request_error, "response", None)
+                headers = getattr(headers, "headers", {}) or {}
+                retry_after = headers.get("retry-after") or headers.get("Retry-After")
+                try:
+                    wait_seconds = max(60, int(float(retry_after))) if retry_after else 60 * (attempt + 1)
+                except (TypeError, ValueError):
+                    wait_seconds = 60 * (attempt + 1)
                 print(f"Rate limit Groq; jeda {wait_seconds} detik sebelum percobaan ulang.")
                 time.sleep(wait_seconds)
         content = response.choices[0].message.content or ""
