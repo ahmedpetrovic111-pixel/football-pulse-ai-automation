@@ -3,7 +3,7 @@
 Never scrapes Instagram, never sends source URLs to Groq, never publishes news.json.
 """
 from __future__ import annotations
-import json, os, re, sys, time
+import json, os, re, sys, time, urllib.request, urllib.error
 from groq import Groq
 from datetime import datetime, timezone
 from pathlib import Path
@@ -11,6 +11,8 @@ from pathlib import Path
 OUTPUT = Path("community_match_groq_drafts.json")
 API_KEY = os.getenv("GROQ_API_KEY", "").strip()
 MODEL = os.getenv("GROQ_MODEL", "").strip() or "openai/gpt-oss-120b"
+REDACTION_REPO = "ahmedpetrovic111-pixel/football-pulse-ai-frontend"
+REDACTION_TOKEN = os.getenv("REDACTION_REPO_TOKEN", "").strip()
 
 # Facts checked against public match-result records before drafting.
 # Source URLs are retained in the private artifact for audit and are NOT sent to Groq.
@@ -397,9 +399,8 @@ def draft_one(match):
                 "status": "rejected_unverified_claims",
                 "reason": "Draf memuat kategori klaim yang tidak didukung fakta: "
                           + ", ".join(violations),
-                # Retain rejected text only in the private, short-lived artifact
-                # so the editor can inspect the exact phrase that triggered the audit.
-                # This is never published or written to news.json.
+                # Rejected text is retained only in the private review issue.
+                # It is never printed to public workflow logs or written to news.json.
                 "article": article,
             }
         return {"status": "draft_created", "article": article}
@@ -409,7 +410,96 @@ def draft_one(match):
         prefix = f"Groq HTTP {status}: " if status else "Groq SDK: "
         return {"status": "failed", "reason": prefix + detail}
 
+
+def build_private_issue_body(payload):
+    """Render generated drafts and audit links for the private editorial issue."""
+    lines = [
+        "## STATUS: DRAF INTERNAL — BELUM BOLEH TERBIT",
+        "",
+        "Draf ini disimpan hanya sebagai issue pada repo privat.",
+        "Tidak ada publikasi ke website, tidak ada perubahan pada news.json, dan tidak ada artifact berisi teks draf pada repo publik.",
+        "",
+        f"**Dibuat:** {payload.get('generated_at', 'waktu tidak tersedia')}",
+        f"**Model:** {payload.get('model', MODEL)}",
+        f"**Draf lolos audit:** {payload.get('draft_count', 0)} / {payload.get('selected_match_count', 0)}",
+        "",
+    ]
+    for index, item in enumerate(payload.get("matches", []), start=1):
+        match = item.get("match", {})
+        result = item.get("groq", {})
+        article = result.get("article") or {}
+        lines.extend([
+            "---", "",
+            f"## {index}. {match.get('home', '?')} {match.get('score', '?')} {match.get('away', '?')}",
+            f"**Kompetisi:** {match.get('competition', '?')}  ",
+            f"**Tanggal:** {match.get('date', '?')}  ",
+            f"**Status audit:** {result.get('status', 'unknown')}",
+            "",
+        ])
+        if result.get("reason"):
+            lines.extend([f"**Catatan audit:** {result['reason']}", ""])
+        if article:
+            lines.extend([
+                f"**Judul:** {article.get('title', '')}", "",
+                f"**Lead:** {article.get('lead', '')}", "",
+                "**Isi:**",
+            ])
+            lines.extend(f"- {paragraph}" for paragraph in article.get("paragraphs", []))
+            lines.append("")
+        if item.get("audit_sources"):
+            lines.append("**Sumber audit (untuk redaksi):**")
+            lines.extend(f"- {url}" for url in item["audit_sources"])
+            lines.append("")
+    lines.extend([
+        "---", "", "## Checklist redaksi",
+        "- [ ] Verifikasi ulang skor, pencetak gol, menit, dan kompetisi.",
+        "- [ ] Periksa bahasa Indonesia dan hapus pengulangan.",
+        "- [ ] Jangan menambahkan statistik, kutipan, atau narasi tanpa sumber.",
+        "- [ ] Pastikan atribusi dan tautan sumber tersedia pada artikel final.",
+        "- [ ] Keputusan publikasi dilakukan manual, terpisah dari workflow.",
+        "",
+        "**Pengingat:** issue ini privat. Jangan salin draf ke repo publik, artifact publik, atau news.json sebelum persetujuan redaksi.",
+    ])
+    return "\\n".join(lines)
+
+
+def create_private_review_issue(payload, token):
+    """Send draft text only to the explicitly configured private repository."""
+    if not token:
+        raise RuntimeError("Secret REDACTION_REPO_TOKEN belum tersedia; draf tidak boleh disimpan ke repo/artifact publik.")
+    title = "RUANG REDAKSI 7.SPORT — " + str(payload.get("generated_at", "Draf baru")).replace(":", "-")
+    data = json.dumps({
+        "title": title,
+        "body": build_private_issue_body(payload),
+        "labels": ["editorial", "draft"],
+    }, ensure_ascii=False).encode("utf-8")
+    request = urllib.request.Request(
+        f"https://api.github.com/repos/{REDACTION_REPO}/issues",
+        data=data,
+        headers={
+            "Accept": "application/vnd.github+json",
+            "Authorization": f"Bearer {token}",
+            "X-GitHub-Api-Version": "2022-11-28",
+            "Content-Type": "application/json",
+            "User-Agent": "7SPORT-private-editorial-workflow",
+        },
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=30) as response:
+            result = json.loads(response.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        detail = exc.read().decode("utf-8", errors="replace")[:500]
+        raise RuntimeError(f"Gagal menyimpan ke ruang redaksi privat (HTTP {exc.code}): {detail}") from exc
+    url = result.get("html_url")
+    if not url:
+        raise RuntimeError("GitHub tidak mengembalikan URL issue ruang redaksi privat.")
+    return url
+
+
 def main():
+    if not REDACTION_TOKEN:
+        raise RuntimeError("Secret REDACTION_REPO_TOKEN belum tersedia. Tidak akan membuat draf di repo/artifact publik.")
     if not API_KEY:
         raise RuntimeError("Secret GROQ_API_KEY belum tersedia; jangan tempelkan key ke log atau chat.")
     requested = [clean(x).casefold() for x in os.getenv("MATCH_FILTER", "").split(",") if clean(x)]
@@ -449,8 +539,9 @@ def main():
     for item in results:
         if item["groq"]["status"] != "draft_created":
             print(f"GAGAL {item['match']['home']} vs {item['match']['away']}: {item['groq'].get('reason', 'alasan tidak tersedia')}")
-    print(f"Artifact lokal: {OUTPUT}")
-    # Keep the job green so the diagnostic artifact can be uploaded even if Groq rejects requests.
+    issue_url = create_private_review_issue(payload, REDACTION_TOKEN)
+    print(f"Ruang redaksi privat berhasil dibuat: {issue_url}")
+    print("Teks draf tidak dicetak ke log dan tidak diunggah sebagai artifact publik.")
     return 0
 
 if __name__ == "__main__":
