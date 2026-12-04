@@ -1,0 +1,121 @@
+import unittest
+
+from verified_match_news_cards import (
+    already_covered,
+    make_card,
+    validate_article,
+    verify_match,
+)
+
+
+def fixture(home=2, away=1):
+    return {
+        "id": 12345,
+        "utcDate": "2026-12-02T19:30:00Z",
+        "status": "FINISHED",
+        "competition": {"code": "PL", "name": "Premier League"},
+        "homeTeam": {"name": "Liverpool FC", "shortName": "Liverpool"},
+        "awayTeam": {"name": "Sunderland AFC", "shortName": "Sunderland"},
+        "score": {"fullTime": {"home": home, "away": away}},
+    }
+
+
+def event(home=2, away=1):
+    return {
+        "matchDateTimeUTC": "2026-12-02T19:30:00Z",
+        "team1": {"teamName": "Liverpool"},
+        "team2": {"teamName": "Sunderland"},
+        "matchResults": [{
+            "resultName": "Endergebnis",
+            "pointsTeam1": home,
+            "pointsTeam2": away,
+        }],
+    }
+
+
+class VerificationTests(unittest.TestCase):
+    def test_matching_score_passes(self):
+        self.assertEqual(verify_match(fixture(), [event()]), ("MATCH", "SCORE_AGREES"))
+
+    def test_mismatching_score_is_held(self):
+        self.assertEqual(verify_match(fixture(), [event(1, 0)]), ("MISMATCH", "SCORE_CONFLICT"))
+
+    def test_missing_event_is_unconfirmed(self):
+        self.assertEqual(verify_match(fixture(), []), ("UNCONFIRMED", "NO_MATCHING_OPENLIGADB_EVENT"))
+
+    def test_unavailable_comparator_is_unconfirmed(self):
+        self.assertEqual(verify_match(fixture(), None), ("UNCONFIRMED", "OPENLIGADB_UNAVAILABLE"))
+
+    def test_ambiguous_events_are_unconfirmed(self):
+        self.assertEqual(verify_match(fixture(), [event(), event()]), ("UNCONFIRMED", "AMBIGUOUS_OPENLIGADB_EVENTS"))
+
+    def test_missing_labeled_final_score_is_unconfirmed(self):
+        item = event()
+        item["matchResults"] = [{"resultName": "Halbzeit", "pointsTeam1": 1, "pointsTeam2": 0}]
+        self.assertEqual(verify_match(fixture(), [item]), ("UNCONFIRMED", "OPENLIGADB_FINAL_SCORE_MISSING"))
+
+
+class EditorialTests(unittest.TestCase):
+    def test_article_with_only_verified_result_passes(self):
+        article = {
+            "title": "Liverpool Menang 2-1 atas Sunderland",
+            "lead": "Liverpool mengalahkan Sunderland dengan skor akhir 2-1.",
+            "paragraphs": ["Hasil 2-1 memastikan kemenangan Liverpool atas Sunderland."],
+        }
+        self.assertEqual(validate_article(article, fixture()), article)
+
+    def test_unverified_goal_detail_is_rejected(self):
+        article = {
+            "title": "Liverpool Menang 2-1 atas Sunderland",
+            "lead": "Liverpool mengalahkan Sunderland dengan skor akhir 2-1.",
+            "paragraphs": ["Gol penentu tercipta pada menit akhir."],
+        }
+        with self.assertRaises(ValueError):
+            validate_article(article, fixture())
+
+    def test_wrong_winner_is_rejected(self):
+        article = {
+            "title": "Sunderland Menang 2-1 atas Liverpool",
+            "lead": "Sunderland mengalahkan Liverpool dengan skor akhir 2-1.",
+            "paragraphs": ["Sunderland meraih kemenangan 2-1."],
+        }
+        with self.assertRaises(ValueError):
+            validate_article(article, fixture())
+
+    def test_extra_number_is_rejected(self):
+        article = {
+            "title": "Liverpool Menang 2-1 atas Sunderland",
+            "lead": "Liverpool mengalahkan Sunderland dengan skor akhir 2-1.",
+            "paragraphs": ["Liverpool mencatat 10 kemenangan atas Sunderland."],
+        }
+        with self.assertRaises(ValueError):
+            validate_article(article, fixture())
+
+    def test_draw_must_be_described_as_draw(self):
+        match = fixture(1, 1)
+        article = {
+            "title": "Liverpool dan Sunderland Berbagi Poin 1-1",
+            "lead": "Liverpool dan Sunderland bermain imbang dengan skor akhir 1-1.",
+            "paragraphs": ["Kedua tim menutup pertandingan dengan hasil imbang 1-1."],
+        }
+        self.assertEqual(validate_article(article, match), article)
+
+    def test_card_attribution_and_no_image(self):
+        article = {
+            "title": "Liverpool Menang 2-1 atas Sunderland",
+            "lead": "Liverpool mengalahkan Sunderland dengan skor akhir 2-1.",
+            "paragraphs": ["Hasil 2-1 memastikan kemenangan Liverpool atas Sunderland."],
+        }
+        card = make_card(fixture(), article, "2026-12-05T00:00:00+00:00")
+        self.assertEqual(card["fixture_match_id"], "12345")
+        self.assertEqual(card["editorial_status"], "published")
+        self.assertEqual(card["image_url"], "")
+        self.assertIn("OpenLigaDB", card["attribution"]["text"])
+
+    def test_existing_article_prevents_duplicate_by_fixture_id(self):
+        old = [{"fixture_match_id": "12345"}]
+        self.assertTrue(already_covered(old, fixture()))
+
+
+if __name__ == "__main__":
+    unittest.main()
