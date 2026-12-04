@@ -2,10 +2,6 @@ name: 7.SPORT TheSportsDB Facts-Only Probe
 
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - "thesportsdb_probe.py"
-      - ".github/workflows/thesportsdb-probe.yml"
 
 permissions:
   contents: read
