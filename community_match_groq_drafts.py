@@ -3,7 +3,7 @@
 Never scrapes Instagram, never sends source URLs to Groq, never publishes news.json.
 """
 from __future__ import annotations
-import json, os, re, sys
+import json, os, re, sys, time
 from groq import Groq
 from datetime import datetime, timezone
 from pathlib import Path
@@ -207,12 +207,9 @@ UNSUPPORTED_CLAIM_PATTERNS = {
         r"\b(?:stadion|arena|lapangan|old beckford road|road|street|avenue|"
         r"markas|berlangsung di|digelar di|bertempat di)\b", re.IGNORECASE
     ),
-    "table_or_points": re.compile(
-        r"\b(?:klasemen|papan klasemen|perolehan poin|tambahan poin|"
-        r"mengoleksi poin|meraih poin|mengumpulkan poin|poin penuh|"
-        r"tiga poin|poin masing-masing|posisi liga|"
-        r"menambah poin|menambah koleksi poin)\b", re.IGNORECASE
-    ),
+    # Reject every points/table claim, including subtle phrasing such as
+    # "menambah satu poin". Match facts supplied to the model contain no table data.
+    "table_or_points": re.compile(r"\b(?:klasemen|papan klasemen|posisi liga|poin)\b", re.IGNORECASE),
     "crowd_or_weather": re.compile(
         r"\b(?:penonton|suporter|pendukung|cuaca|hujan|angin kencang)\b", re.IGNORECASE
     ),
@@ -330,7 +327,20 @@ def draft_one(match):
         # Use Groq's official SDK instead of generic Python urllib requests.
         # The previous Python-urllib signature was rejected by Cloudflare (1010).
         client = Groq(api_key=API_KEY, timeout=90, max_retries=0)
-        response = client.chat.completions.create(**body)
+        response = None
+        # A short bounded retry handles transient TPM/RPM windows without
+        # repeatedly regenerating already-successful matches.
+        for attempt in range(4):
+            try:
+                response = client.chat.completions.create(**body)
+                break
+            except Exception as request_error:
+                status_code = getattr(request_error, "status_code", None)
+                if status_code != 429 or attempt == 3:
+                    raise
+                wait_seconds = 20 * (attempt + 1)
+                print(f"Rate limit Groq; jeda {wait_seconds} detik sebelum percobaan ulang.")
+                time.sleep(wait_seconds)
         content = response.choices[0].message.content or ""
         start, end = content.find("{"), content.rfind("}")
         if start < 0 or end <= start:
@@ -361,8 +371,22 @@ def draft_one(match):
 def main():
     if not API_KEY:
         raise RuntimeError("Secret GROQ_API_KEY belum tersedia; jangan tempelkan key ke log atau chat.")
+    requested = [clean(x).casefold() for x in os.getenv("MATCH_FILTER", "").split(",") if clean(x)]
+    selected = [
+        match for match in MATCHES
+        if not requested or match["home"].casefold() in requested
+    ]
+    unknown = sorted(set(requested) - {match["home"].casefold() for match in MATCHES})
+    if unknown:
+        raise ValueError("MATCH_FILTER memuat nama tim yang tidak dikenal: " + ", ".join(unknown))
+    if not selected:
+        raise ValueError("MATCH_FILTER tidak memilih pertandingan apa pun.")
+
     results = []
-    for match in MATCHES:
+    for index, match in enumerate(selected):
+        if index:
+            # Space requests to reduce the chance of hitting the free-tier TPM window.
+            time.sleep(12)
         print(f"Menyusun draf: {match['home']} vs {match['away']}")
         results.append({
             "match": {k: v for k, v in match.items() if k != "audit_sources"},
@@ -373,12 +397,14 @@ def main():
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "model": MODEL,
         "draft_count": sum(x["groq"]["status"] == "draft_created" for x in results),
+        "selected_match_count": len(selected),
+        "match_filter": [match["home"] for match in selected],
         "matches": results,
         "publication": "PRIVATE DRAFT ONLY. No publication; news.json untouched.",
         "source_policy": "Only checked match facts are sent to Groq; source URLs are retained privately and not sent to Groq.",
     }
     OUTPUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"Draf berhasil: {payload['draft_count']}/{len(results)}")
+    print(f"Draf berhasil: {payload['draft_count']}/{len(results)} pertandingan terpilih")
     for item in results:
         if item["groq"]["status"] != "draft_created":
             print(f"GAGAL {item['match']['home']} vs {item['match']['away']}: {item['groq'].get('reason', 'alasan tidak tersedia')}")
