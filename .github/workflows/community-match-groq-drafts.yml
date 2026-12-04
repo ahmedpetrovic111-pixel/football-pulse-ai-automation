@@ -23,7 +23,7 @@ jobs:
           python-version: "3.11"
       - name: Install official Groq SDK
         run: python -m pip install --disable-pip-version-check groq
-      - name: Validate and generate five private article drafts
+      - name: Validate and generate twelve private article drafts
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GROQ_MODEL: openai/gpt-oss-120b
