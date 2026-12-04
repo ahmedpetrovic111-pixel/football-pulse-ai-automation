@@ -15,7 +15,7 @@ REDACTION_REPO = "ahmedpetrovic111-pixel/football-pulse-ai-frontend"
 REDACTION_TOKEN = os.getenv("REDACTION_REPO_TOKEN", "").strip()
 
 # Facts checked against public match-result records before drafting.
-# Source URLs are retained in the private artifact for audit and are NOT sent to Groq.
+# Source URLs are retained in the private review issue for audit and are NOT sent to Groq.
 MATCHES = [
     {
         "date": "2026-12-02", "competition": "Premier League",
