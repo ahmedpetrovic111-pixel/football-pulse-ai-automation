@@ -106,7 +106,7 @@ class MatchDraftSafetyTests(unittest.TestCase):
             "paragraphs": [
                 "Florian Wirtz mencetak gol pada menit ke-9.",
                 "Wilson Isidor menyamakan kedudukan pada menit ke-33.",
-                "Bradley Barcola mencetak gol pada menit tambahan 90+5.",
+                "Bradley Barcola mencetak gol pada menit tambahan ke-5 babak kedua (90+5).",
             ],
         }
         violations = drafts.audit_generated_article(
