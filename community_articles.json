@@ -1,7 +1,7 @@
 {
   "site": "7.SPORT",
-  "updated_at": "2026-12-04T21:37:02.383Z",
-  "total": 1,
+  "updated_at": "2026-12-04T23:10:07.290309+00:00",
+  "total": 2,
   "articles": [
     {
       "id": "community-liverpool-sunderland-20261202",
@@ -43,6 +43,49 @@
       },
       "attribution_required": true,
       "license_source": "Ringkasan fakta pertandingan ditulis ulang secara independen; tidak menggunakan foto atau salinan teks sumber."
+    },
+    {
+      "id": "football-data-560668",
+      "fixture_match_id": "560668",
+      "title": "Coventry City Menang 2-0 atas Ipswich Town",
+      "source_title": "Hasil Coventry City vs Ipswich Town",
+      "summary": "Coventry City mengamankan kemenangan 2-0 melawan Ipswich Town dalam laga Premier League.",
+      "related_clubs": [
+        {
+          "name": "Coventry City",
+          "slug": "coventry-city"
+        },
+        {
+          "name": "Ipswich Town",
+          "slug": "ipswich-town"
+        }
+      ],
+      "category": "Premier League",
+      "source": "Football-Data.org · OpenLigaDB",
+      "source_url": "https://www.football-data.org/",
+      "published_at": "2026-12-04T23:09:53.080970+00:00",
+      "match_date": "2026-12-01T20:00:00Z",
+      "image_url": "",
+      "image_credit": "",
+      "image_page_url": "",
+      "language": "id",
+      "source_language": "id",
+      "status": "published",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Coventry City Menang 2-0 atas Ipswich Town",
+        "lead": "Coventry City mengamankan kemenangan 2-0 melawan Ipswich Town dalam laga Premier League.",
+        "paragraphs": [
+          "Pertandingan berakhir dengan skor 2-0, menegaskan kemenangan Coventry City."
+        ]
+      },
+      "attribution": {
+        "brand": "Football-Data.org · OpenLigaDB",
+        "text": "Fakta hasil pertandingan berasal dari Football-Data.org dan dicocokkan dengan data OpenLigaDB (ODbL 1.0). Naskah disusun mandiri oleh redaksi 7.SPORT; tidak menyalin artikel atau menggunakan foto pihak lain.",
+        "url": "https://www.openligadb.de/"
+      },
+      "attribution_required": true,
+      "license_source": "Independently written match-result summary; no third-party article text, image or logo used."
     }
   ]
 }
