@@ -460,7 +460,7 @@ def build_private_issue_body(payload):
         "",
         "**Pengingat:** issue ini privat. Jangan salin draf ke repo publik, artifact publik, atau news.json sebelum persetujuan redaksi.",
     ])
-    return "\\n".join(lines)
+    return "\n".join(lines)
 
 
 def create_private_review_issue(payload, token):
