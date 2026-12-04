@@ -22,7 +22,7 @@ BASE = "https://www.thesportsdb.com/api/v1/json/123"
 INPUT = Path("fixtures.json")
 OUTPUT = Path("thesportsdb_probe_report.json")
 LEAGUES = {
-    "PL": {"country": "England", "names": {"english premier league", "premier league"}},
+    "PL": {"country": "England", "league_id": "4328", "names": {"english premier league", "premier league"}},
     "PD": {"country": "Spain", "names": {"spanish la liga", "la liga"}},
 }
 USER_AGENT = "7SPORT-Match-Facts-Check/1.0"
@@ -68,6 +68,9 @@ def api_get(path: str, params: dict[str, str]) -> dict:
 
 def league_id_for(code: str) -> str | None:
     config = LEAGUES[code]
+    # The official API documentation itself uses 4328 as the English Premier League ID.
+    if config.get("league_id"):
+        return config["league_id"]
     data = api_get("search_all_leagues.php", {"c": config["country"], "s": "Soccer"})
     for league in data.get("countries") or []:
         if norm(league.get("strLeague")) in {norm(n) for n in config["names"]}:
