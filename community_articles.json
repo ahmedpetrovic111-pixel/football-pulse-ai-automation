@@ -1,6 +1,6 @@
 {
   "site": "7.SPORT",
-  "updated_at": "2026-12-04T21:34:33.201Z",
+  "updated_at": "2026-12-04T21:37:02.383Z",
   "total": 1,
   "articles": [
     {
@@ -19,8 +19,8 @@
         }
       ],
       "category": "Premier League",
-      "source": "Berita Bola (Instagram)",
-      "source_url": "https://www.instagram.com/p/Dgd6D7Dkwae/?img_index=1",
+      "source": "Unggahan Instagram (referensi pengamatan redaksi)",
+      "source_url": "",
       "published_at": "2026-12-04T21:24:00+00:00",
       "image_url": "",
       "language": "id",
@@ -37,9 +37,9 @@
         ]
       },
       "attribution": {
-        "brand": "Berita Bola (Instagram)",
-        "text": "Rujukan hasil pertandingan: unggahan Berita Bola di Instagram. Naskah 7.SPORT disajikan kembali dengan penulisan redaksi sendiri.",
-        "url": "https://www.instagram.com/p/Dgd6D7Dkwae/?img_index=1"
+        "brand": "Referensi pengamatan redaksi",
+        "text": "Informasi pertandingan menjadi referensi pengamatan redaksi 7.SPORT. Tidak ada kerja sama atau afiliasi dengan akun pengunggah; naskah ditulis secara mandiri.",
+        "url": ""
       },
       "attribution_required": true,
       "license_source": "Ringkasan fakta pertandingan ditulis ulang secara independen; tidak menggunakan foto atau salinan teks sumber."
