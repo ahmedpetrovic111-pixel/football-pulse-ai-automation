@@ -140,9 +140,9 @@ UNSUPPORTED_CLAIM_PATTERNS = {
 
 
 EQUALIZER_LANGUAGE = re.compile(
-    r"\\b(?:menyamakan kedudukan|menyamakan skor|menyeimbangkan kedudukan|"
+    r"\b(?:menyamakan kedudukan|menyamakan skor|menyeimbangkan kedudukan|"
     r"menyeimbangkan skor|membuat kedudukan imbang|membuat skor imbang|"
-    r"menjadikan kedudukan imbang|menjadikan skor imbang|gol penyama kedudukan)\\b",
+    r"menjadikan kedudukan imbang|menjadikan skor imbang|gol penyama kedudukan)\b",
     re.IGNORECASE,
 )
 
