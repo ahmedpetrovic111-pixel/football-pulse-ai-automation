@@ -131,7 +131,7 @@ def call_groq(match: dict) -> dict:
     prompt = f"""
 Tulis kartu berita hasil pertandingan 7.SPORT dalam Bahasa Indonesia.
 FAKTA YANG BOLEH DIPAKAI SAJA:
-Tanggal: {match_date}
+Tanggal pertandingan: {match_date} (METADATA SAJA, JANGAN DITULIS DALAM NASKAH)
 Kompetisi: {competition}
 Tuan rumah: {home}
 Tim tamu: {away}
@@ -146,6 +146,9 @@ Aturan ketat:
 - Hanya nyatakan hasil akhir dan siapa menang/berbagi poin. Jangan mengarang jalannya laga.
 - DILARANG menyebut pencetak gol, menit gol, stadion, pelatih, pemain, statistik,
   peluang, babak, penalti, kartu, cedera, kutipan, suasana, atau detail lain.
+- Tanggal hanya metadata. Jangan menulis tanggal, tahun, atau angka apa pun dalam judul/lead/paragraf selain skor akhir {score_text}.
+- Jangan menuliskan skor sebagai angka terpisah; gunakan format persis {score_text}.
+- Hindari kata "gol" dan semua istilah jalannya pertandingan; cukup hasil akhir.
 - Jangan menambahkan angka lain atau fakta di luar paket.
 - Jangan menulis klaim "dominan", "dramatis", "mengejutkan", atau penilaian performa.
 - Jangan menyebut OpenLigaDB atau sumber pembanding di naskah.
@@ -242,6 +245,34 @@ def validate_article(article: dict, match: dict) -> dict:
             raise ValueError("Winner is not correctly described.")
     return {"title": title, "lead": lead, "paragraphs": paragraphs}
 
+
+def fallback_article(match: dict) -> dict:
+    """Deterministic result-only copy when the AI draft fails strict validation."""
+    home_obj, away_obj = match.get("homeTeam") or {}, match.get("awayTeam") or {}
+    home = str(home_obj.get("shortName") or home_obj.get("name") or "").strip()
+    away = str(away_obj.get("shortName") or away_obj.get("name") or "").strip()
+    score = (match.get("score") or {}).get("fullTime") or {}
+    home_score, away_score = int(score["home"]), int(score["away"])
+    score_text = f"{home_score}-{away_score}"
+    if home_score == away_score:
+        article = {
+            "title": f"{home} dan {away} Berbagi Poin {score_text}",
+            "lead": f"{home} dan {away} bermain imbang dengan skor akhir {score_text}.",
+            "paragraphs": [f"Hasil akhir {score_text} membuat kedua tim berbagi poin."],
+        }
+    elif home_score > away_score:
+        article = {
+            "title": f"{home} Menang {score_text} atas {away}",
+            "lead": f"{home} mengalahkan {away} dengan skor akhir {score_text}.",
+            "paragraphs": [f"Hasil akhir {score_text} memastikan kemenangan {home}."],
+        }
+    else:
+        article = {
+            "title": f"{away} Menang {score_text} atas {home}",
+            "lead": f"{away} mengalahkan {home} dengan skor akhir {score_text}.",
+            "paragraphs": [f"Hasil akhir {score_text} memastikan kemenangan {away}."],
+        }
+    return validate_article(article, match)
 
 def slugify(value: str) -> str:
     value = unicodedata.normalize("NFKD", value)
@@ -358,7 +389,7 @@ def main() -> int:
     data = load_existing()
     articles = data["articles"]
     published_ids = {str(item.get("id")) for item in articles}
-    counts = {"MATCH": 0, "MISMATCH": 0, "UNCONFIRMED": 0, "PUBLISHED": 0, "DUPLICATE": 0, "GROQ_FAILED": 0}
+    counts = {"MATCH": 0, "MISMATCH": 0, "UNCONFIRMED": 0, "PUBLISHED": 0, "FALLBACK_PUBLISHED": 0, "DUPLICATE": 0, "GROQ_FAILED": 0}
     for match in finished:
         code = str((match.get("competition") or {}).get("code") or "")
         status, reason = verify_match(match, event_cache.get(code))
@@ -381,12 +412,20 @@ def main() -> int:
             print(f"PUBLISHED {match_id}: {card['category']} — {card['title']}")
             time.sleep(8)
         except Exception as exc:
-            counts["GROQ_FAILED"] += 1
-            print(f"HOLD {match_id}: GROQ_FAILED/{type(exc).__name__}: {exc}")
-            if "HTTP 429" in str(exc):
-                break
+            print(f"AI draft rejected/unavailable for {match_id}: {type(exc).__name__}; using verified-facts template.")
+            try:
+                drafted = fallback_article(match)
+                card = make_card(match, drafted, datetime.now(timezone.utc).isoformat())
+                articles.append(card)
+                published_ids.add(card_id)
+                counts["FALLBACK_PUBLISHED"] += 1
+                print(f"FALLBACK_PUBLISHED {match_id}: {card['category']} — {card['title']}")
+                time.sleep(1)
+            except Exception as fallback_exc:
+                counts["GROQ_FAILED"] += 1
+                print(f"HOLD {match_id}: AI_AND_FALLBACK_FAILED/{type(fallback_exc).__name__}: {fallback_exc}")
 
-    if counts["PUBLISHED"]:
+    if counts["PUBLISHED"] or counts["FALLBACK_PUBLISHED"]:
         data["site"] = "7.SPORT"
         data["updated_at"] = datetime.now(timezone.utc).isoformat()
         data["total"] = len(articles)
