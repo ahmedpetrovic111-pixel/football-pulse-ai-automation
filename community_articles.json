@@ -1,7 +1,7 @@
 {
   "site": "7.SPORT",
-  "updated_at": "2026-12-04T23:10:07.290309+00:00",
-  "total": 2,
+  "updated_at": "2026-12-04T23:17:52.946671+00:00",
+  "total": 8,
   "articles": [
     {
       "id": "community-liverpool-sunderland-20261202",
@@ -77,6 +77,264 @@
         "lead": "Coventry City mengamankan kemenangan 2-0 melawan Ipswich Town dalam laga Premier League.",
         "paragraphs": [
           "Pertandingan berakhir dengan skor 2-0, menegaskan kemenangan Coventry City."
+        ]
+      },
+      "attribution": {
+        "brand": "Football-Data.org · OpenLigaDB",
+        "text": "Fakta hasil pertandingan berasal dari Football-Data.org dan dicocokkan dengan data OpenLigaDB (ODbL 1.0). Naskah disusun mandiri oleh redaksi 7.SPORT; tidak menyalin artikel atau menggunakan foto pihak lain.",
+        "url": "https://www.openligadb.de/"
+      },
+      "attribution_required": true,
+      "license_source": "Independently written match-result summary; no third-party article text, image or logo used."
+    },
+    {
+      "id": "football-data-560669",
+      "fixture_match_id": "560669",
+      "title": "Man City Menang 2-0 atas Leeds United",
+      "source_title": "Hasil Man City vs Leeds United",
+      "summary": "Man City mengalahkan Leeds United dengan skor akhir 2-0.",
+      "related_clubs": [
+        {
+          "name": "Man City",
+          "slug": "man-city"
+        },
+        {
+          "name": "Leeds United",
+          "slug": "leeds-united"
+        }
+      ],
+      "category": "Premier League",
+      "source": "Football-Data.org · OpenLigaDB",
+      "source_url": "https://www.football-data.org/",
+      "published_at": "2026-12-04T23:17:28.171499+00:00",
+      "match_date": "2026-12-02T19:30:00Z",
+      "image_url": "",
+      "image_credit": "",
+      "image_page_url": "",
+      "language": "id",
+      "source_language": "id",
+      "status": "published",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Man City Menang 2-0 atas Leeds United",
+        "lead": "Man City mengalahkan Leeds United dengan skor akhir 2-0.",
+        "paragraphs": [
+          "Hasil akhir 2-0 memastikan kemenangan Man City."
+        ]
+      },
+      "attribution": {
+        "brand": "Football-Data.org · OpenLigaDB",
+        "text": "Fakta hasil pertandingan berasal dari Football-Data.org dan dicocokkan dengan data OpenLigaDB (ODbL 1.0). Naskah disusun mandiri oleh redaksi 7.SPORT; tidak menyalin artikel atau menggunakan foto pihak lain.",
+        "url": "https://www.openligadb.de/"
+      },
+      "attribution_required": true,
+      "license_source": "Independently written match-result summary; no third-party article text, image or logo used."
+    },
+    {
+      "id": "football-data-560665",
+      "fixture_match_id": "560665",
+      "title": "Chelsea Menang 2-1 atas Crystal Palace",
+      "source_title": "Hasil Chelsea vs Crystal Palace",
+      "summary": "Chelsea mengalahkan Crystal Palace dengan skor akhir 2-1.",
+      "related_clubs": [
+        {
+          "name": "Chelsea",
+          "slug": "chelsea"
+        },
+        {
+          "name": "Crystal Palace",
+          "slug": "crystal-palace"
+        }
+      ],
+      "category": "Premier League",
+      "source": "Football-Data.org · OpenLigaDB",
+      "source_url": "https://www.football-data.org/",
+      "published_at": "2026-12-04T23:17:30.004874+00:00",
+      "match_date": "2026-12-02T19:30:00Z",
+      "image_url": "",
+      "image_credit": "",
+      "image_page_url": "",
+      "language": "id",
+      "source_language": "id",
+      "status": "published",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Chelsea Menang 2-1 atas Crystal Palace",
+        "lead": "Chelsea mengalahkan Crystal Palace dengan skor akhir 2-1.",
+        "paragraphs": [
+          "Hasil akhir 2-1 memastikan kemenangan Chelsea."
+        ]
+      },
+      "attribution": {
+        "brand": "Football-Data.org · OpenLigaDB",
+        "text": "Fakta hasil pertandingan berasal dari Football-Data.org dan dicocokkan dengan data OpenLigaDB (ODbL 1.0). Naskah disusun mandiri oleh redaksi 7.SPORT; tidak menyalin artikel atau menggunakan foto pihak lain.",
+        "url": "https://www.openligadb.de/"
+      },
+      "attribution_required": true,
+      "license_source": "Independently written match-result summary; no third-party article text, image or logo used."
+    },
+    {
+      "id": "football-data-560664",
+      "fixture_match_id": "560664",
+      "title": "Hull City vs Nottingham Berakhir Imbang 1-1",
+      "source_title": "Hasil Hull City vs Nottingham",
+      "summary": "Pertandingan Premier League antara Hull City dan Nottingham berakhir dengan skor 1-1.",
+      "related_clubs": [
+        {
+          "name": "Hull City",
+          "slug": "hull-city"
+        },
+        {
+          "name": "Nottingham",
+          "slug": "nottingham"
+        }
+      ],
+      "category": "Premier League",
+      "source": "Football-Data.org · OpenLigaDB",
+      "source_url": "https://www.football-data.org/",
+      "published_at": "2026-12-04T23:17:32.028355+00:00",
+      "match_date": "2026-12-02T19:30:00Z",
+      "image_url": "",
+      "image_credit": "",
+      "image_page_url": "",
+      "language": "id",
+      "source_language": "id",
+      "status": "published",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Hull City vs Nottingham Berakhir Imbang 1-1",
+        "lead": "Pertandingan Premier League antara Hull City dan Nottingham berakhir dengan skor 1-1.",
+        "paragraphs": [
+          "Kedua tim berbagi poin setelah hasil imbang 1-1."
+        ]
+      },
+      "attribution": {
+        "brand": "Football-Data.org · OpenLigaDB",
+        "text": "Fakta hasil pertandingan berasal dari Football-Data.org dan dicocokkan dengan data OpenLigaDB (ODbL 1.0). Naskah disusun mandiri oleh redaksi 7.SPORT; tidak menyalin artikel atau menggunakan foto pihak lain.",
+        "url": "https://www.openligadb.de/"
+      },
+      "attribution_required": true,
+      "license_source": "Independently written match-result summary; no third-party article text, image or logo used."
+    },
+    {
+      "id": "football-data-560671",
+      "fixture_match_id": "560671",
+      "title": "Bournemouth vs Brighton Hove Berakhir Imbang 0-0",
+      "source_title": "Hasil Bournemouth vs Brighton Hove",
+      "summary": "Pertandingan Premier League antara Bournemouth dan Brighton Hove berakhir dengan skor 0-0.",
+      "related_clubs": [
+        {
+          "name": "Bournemouth",
+          "slug": "bournemouth"
+        },
+        {
+          "name": "Brighton Hove",
+          "slug": "brighton-hove"
+        }
+      ],
+      "category": "Premier League",
+      "source": "Football-Data.org · OpenLigaDB",
+      "source_url": "https://www.football-data.org/",
+      "published_at": "2026-12-04T23:17:40.984692+00:00",
+      "match_date": "2026-12-02T20:15:00Z",
+      "image_url": "",
+      "image_credit": "",
+      "image_page_url": "",
+      "language": "id",
+      "source_language": "id",
+      "status": "published",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Bournemouth vs Brighton Hove Berakhir Imbang 0-0",
+        "lead": "Pertandingan Premier League antara Bournemouth dan Brighton Hove berakhir dengan skor 0-0.",
+        "paragraphs": [
+          "Kedua tim berbagi poin setelah hasil imbang 0-0."
+        ]
+      },
+      "attribution": {
+        "brand": "Football-Data.org · OpenLigaDB",
+        "text": "Fakta hasil pertandingan berasal dari Football-Data.org dan dicocokkan dengan data OpenLigaDB (ODbL 1.0). Naskah disusun mandiri oleh redaksi 7.SPORT; tidak menyalin artikel atau menggunakan foto pihak lain.",
+        "url": "https://www.openligadb.de/"
+      },
+      "attribution_required": true,
+      "license_source": "Independently written match-result summary; no third-party article text, image or logo used."
+    },
+    {
+      "id": "football-data-560670",
+      "fixture_match_id": "560670",
+      "title": "Newcastle Menang 2-1 atas Man United",
+      "source_title": "Hasil Newcastle vs Man United",
+      "summary": "Newcastle mengalahkan Man United dengan skor akhir 2-1.",
+      "related_clubs": [
+        {
+          "name": "Newcastle",
+          "slug": "newcastle"
+        },
+        {
+          "name": "Man United",
+          "slug": "man-united"
+        }
+      ],
+      "category": "Premier League",
+      "source": "Football-Data.org · OpenLigaDB",
+      "source_url": "https://www.football-data.org/",
+      "published_at": "2026-12-04T23:17:50.148608+00:00",
+      "match_date": "2026-12-02T20:15:00Z",
+      "image_url": "",
+      "image_credit": "",
+      "image_page_url": "",
+      "language": "id",
+      "source_language": "id",
+      "status": "published",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Newcastle Menang 2-1 atas Man United",
+        "lead": "Newcastle mengalahkan Man United dengan skor akhir 2-1.",
+        "paragraphs": [
+          "Hasil akhir 2-1 memastikan kemenangan Newcastle."
+        ]
+      },
+      "attribution": {
+        "brand": "Football-Data.org · OpenLigaDB",
+        "text": "Fakta hasil pertandingan berasal dari Football-Data.org dan dicocokkan dengan data OpenLigaDB (ODbL 1.0). Naskah disusun mandiri oleh redaksi 7.SPORT; tidak menyalin artikel atau menggunakan foto pihak lain.",
+        "url": "https://www.openligadb.de/"
+      },
+      "attribution_required": true,
+      "license_source": "Independently written match-result summary; no third-party article text, image or logo used."
+    },
+    {
+      "id": "football-data-560666",
+      "fixture_match_id": "560666",
+      "title": "Aston Villa Menang 2-1 atas Everton",
+      "source_title": "Hasil Aston Villa vs Everton",
+      "summary": "Aston Villa mengalahkan Everton dengan skor akhir 2-1.",
+      "related_clubs": [
+        {
+          "name": "Aston Villa",
+          "slug": "aston-villa"
+        },
+        {
+          "name": "Everton",
+          "slug": "everton"
+        }
+      ],
+      "category": "Premier League",
+      "source": "Football-Data.org · OpenLigaDB",
+      "source_url": "https://www.football-data.org/",
+      "published_at": "2026-12-04T23:17:51.936860+00:00",
+      "match_date": "2026-12-02T20:15:00Z",
+      "image_url": "",
+      "image_credit": "",
+      "image_page_url": "",
+      "language": "id",
+      "source_language": "id",
+      "status": "published",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Aston Villa Menang 2-1 atas Everton",
+        "lead": "Aston Villa mengalahkan Everton dengan skor akhir 2-1.",
+        "paragraphs": [
+          "Hasil akhir 2-1 memastikan kemenangan Aston Villa."
         ]
       },
       "attribution": {
