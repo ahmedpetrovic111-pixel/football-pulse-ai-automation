@@ -155,6 +155,8 @@ def main() -> int:
         f"{counts.get('UNCONFIRMED', 0)} UNCONFIRMED."
     )
     print(summary)
+    reason_counts = Counter(item.get("reason", "NONE") for item in checked)
+    print("Reason codes: " + ", ".join(f"{key}={value}" for key, value in sorted(reason_counts.items())))
     if "GITHUB_STEP_SUMMARY" in __import__("os").environ:
         with open(__import__("os").environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as stream:
             stream.write("## 7.SPORT — TheSportsDB facts-only probe\n\n")
