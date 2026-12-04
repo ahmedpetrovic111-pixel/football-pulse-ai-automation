@@ -23,7 +23,10 @@ OUTPUT = Path("openligadb_probe_report.json")
 USER_AGENT = "7SPORT-Match-Facts-Check/1.0 (+https://petrovic111-football-pulse-ai.static.hf.space/)"
 # Only the 2026/27 Premier League was found in the provider's current league
 # directory for the sampled season. Do not infer coverage for other leagues.
-LEAGUES = {"PL": ("pl", 2026)}
+LEAGUES = {
+    "PL": ("pl", 2026),
+    "BL1": ("bl1", 2026),  # Bundesliga 2026/27
+}
 
 
 def norm(value: object) -> str:
