@@ -471,7 +471,6 @@ def create_private_review_issue(payload, token):
     data = json.dumps({
         "title": title,
         "body": build_private_issue_body(payload),
-        "labels": ["editorial", "draft"],
     }, ensure_ascii=False).encode("utf-8")
     request = urllib.request.Request(
         f"https://api.github.com/repos/{REDACTION_REPO}/issues",
