@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Facts-only Openfootball comparison probe for 7.SPORT.
 
+Controlled test trigger: 2026-12-05.
+
 Football-Data.org remains the primary feed. Openfootball's CC0 match dataset is
 used only to compare date, home team, away team, and full-time score. Raw
 third-party payloads and all non-fact content are discarded; only comparison
