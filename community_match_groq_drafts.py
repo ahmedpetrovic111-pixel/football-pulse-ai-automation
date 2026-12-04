@@ -172,6 +172,35 @@ MATCHES = [
 def clean(value):
     return re.sub(r"\s+", " ", str(value or "")).strip()
 
+def parse_match_filter(raw_value, matches=None):
+    """Parse team names from the workflow input, including simple Indonesian phrasing."""
+    matches = MATCHES if matches is None else matches
+    known = {match["home"].casefold(): match["home"] for match in matches}
+    requested = []
+    unknown = []
+    for item in str(raw_value or "").split(","):
+        value = clean(item).casefold()
+        # Accept common labels users may type into the manual workflow field.
+        value = re.sub(
+            r"^(?:(?:match\s+filter|filter\s+pertandingan|pilih\s+pertandingan)"
+            r"(?:\s+dengan)?|tim|team)\s+",
+            "",
+            value,
+            flags=re.IGNORECASE,
+        ).strip()
+        value = re.sub(r"^(?:dengan|untuk)\s+", "", value).strip()
+        value = re.sub(r"\s+(?:saja|please)$", "", value).strip()
+        if not value:
+            continue
+        if value in known:
+            canonical = known[value]
+            if canonical not in requested:
+                requested.append(canonical)
+        else:
+            unknown.append(value)
+    return requested, sorted(set(unknown))
+
+
 def score_progression(match):
     def minute_order(value):
         parts = str(value).split("+", 1)
@@ -516,12 +545,11 @@ def main():
         raise RuntimeError("Secret REDACTION_REPO_TOKEN belum tersedia. Tidak akan membuat draf di repo/artifact publik.")
     if not API_KEY:
         raise RuntimeError("Secret GROQ_API_KEY belum tersedia; jangan tempelkan key ke log atau chat.")
-    requested = [clean(x).casefold() for x in os.getenv("MATCH_FILTER", "").split(",") if clean(x)]
+    requested, unknown = parse_match_filter(os.getenv("MATCH_FILTER", ""))
     selected = [
         match for match in MATCHES
-        if not requested or match["home"].casefold() in requested
+        if not requested or match["home"] in requested
     ]
-    unknown = sorted(set(requested) - {match["home"].casefold() for match in MATCHES})
     if unknown:
         raise ValueError("MATCH_FILTER memuat nama tim yang tidak dikenal: " + ", ".join(unknown))
     if not selected:
