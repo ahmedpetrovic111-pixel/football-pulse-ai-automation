@@ -147,7 +147,31 @@ EQUALIZER_LANGUAGE = re.compile(
 )
 
 
-def audit_generated_article(article, progression):
+def audit_scorer_minute_pairs(article, match):
+    fields = [clean(article.get("title")), clean(article.get("lead"))]
+    paragraphs = article.get("paragraphs", [])
+    if isinstance(paragraphs, list):
+        fields.extend(clean(p) for p in paragraphs if isinstance(p, str))
+    full_text = " ".join(fields)
+    # Check sentence-level associations: a scorer named in a sentence that
+    # includes a goal minute must be paired with one of that player's verified minutes.
+    sentences = re.split(r"(?<=[.!?])\\s+", full_text)
+    expected = {}
+    for goal in match["goals"]:
+        expected.setdefault(goal["player"].casefold(), set()).add(str(goal["minute"]))
+    minute_pattern = re.compile(r"\\bmenit(?:\\s+ke)?[- ]?(\\d{1,3}(?:\\+\\d{1,2})?)\\b", re.IGNORECASE)
+    for sentence in sentences:
+        minute_mentions = set(minute_pattern.findall(sentence))
+        if not minute_mentions:
+            continue
+        lowered = sentence.casefold()
+        for player, valid_minutes in expected.items():
+            if player in lowered and not (minute_mentions & valid_minutes):
+                return ["scorer_minute_mismatch"]
+    return []
+
+
+def audit_generated_article(article, progression, match):
     fields = [clean(article.get("title")), clean(article.get("lead"))]
     paragraphs = article.get("paragraphs", [])
     if isinstance(paragraphs, list):
@@ -167,6 +191,7 @@ def audit_generated_article(article, progression):
     )
     if not tied_score_exists and EQUALIZER_LANGUAGE.search(full_text):
         violations.append("incorrect_equalizer_language")
+    violations.extend(audit_scorer_minute_pairs(article, match))
     return violations
 
 
@@ -188,7 +213,8 @@ def draft_one(match):
         "atau reaksi yang tidak tercantum. Jika informasi tidak tersedia, hilangkan "
         "sama sekali; jangan mengisi kekosongan dengan tebakan atau pengetahuan umum. "
         "Gunakan nama dan menit pencetak gol persis seperti data. "
-        "Ikuti score_progression sebagai urutan dan skor setelah setiap gol yang sudah dihitung program; jangan mengubahnya. " 
+        "Ikuti score_progression sebagai urutan dan skor setelah setiap gol yang sudah dihitung program; jangan mengubahnya. "
+        "Pasangkan setiap nama pencetak gol hanya dengan menit gol milik pemain itu; jangan mengaitkan pemain lain dengan menit tersebut. "
         "WAJIB susun urutan gol secara kronologis dan hitung perubahan skor setelah "
         "setiap gol sebelum menulis narasi. Jangan menyebut gol sebagai penyama "
         "kedudukan kecuali skor benar-benar imbang setelah gol itu. Jika gol hanya "
@@ -230,7 +256,7 @@ def draft_one(match):
             raise ValueError("Judul atau lead kosong.")
         if not isinstance(article.get("paragraphs"), list) or len(article["paragraphs"]) < 2:
             raise ValueError("Paragraf artikel kurang dari dua.")
-        violations = audit_generated_article(article, facts["score_progression"])
+        violations = audit_generated_article(article, facts["score_progression"], match)
         if violations:
             return {
                 "status": "rejected_unverified_claims",
