@@ -1,0 +1,38 @@
+name: 7.SPORT TheSportsDB Facts-Only Probe
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "thesportsdb_probe.py"
+      - ".github/workflows/thesportsdb-probe.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: 7sport-thesportsdb-probe
+  cancel-in-progress: false
+
+jobs:
+  compare-facts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compile probe
+        run: python -m py_compile thesportsdb_probe.py
+      - name: Compare match facts only
+        run: python thesportsdb_probe.py
+      - name: Save internal status report
+        uses: actions/upload-artifact@v4
+        with:
+          name: thesportsdb-facts-only-report
+          path: thesportsdb_probe_report.json
+          if-no-files-found: error
+          retention-days: 7
