@@ -1,7 +1,7 @@
 {
   "site": "7.SPORT",
-  "updated_at": "2026-12-04T23:18:41.116382+00:00",
-  "total": 8,
+  "updated_at": "2026-12-05T21:07:55.274992+00:00",
+  "total": 9,
   "articles": [
     {
       "id": "community-liverpool-sunderland-20261202",
@@ -335,6 +335,49 @@
         "lead": "Aston Villa mengalahkan Everton dengan skor akhir 2-1.",
         "paragraphs": [
           "Hasil akhir 2-1 memastikan kemenangan Aston Villa."
+        ]
+      },
+      "attribution": {
+        "brand": "Football-Data.org · OpenLigaDB",
+        "text": "Fakta hasil pertandingan berasal dari Football-Data.org dan dicocokkan dengan data OpenLigaDB (ODbL 1.0). Naskah disusun mandiri oleh redaksi 7.SPORT; tidak menyalin artikel atau menggunakan foto pihak lain.",
+        "url": "https://www.openligadb.de/"
+      },
+      "attribution_required": true,
+      "license_source": "Independently written match-result summary; no third-party article text, image or logo used."
+    },
+    {
+      "id": "football-data-565883",
+      "fixture_match_id": "565883",
+      "title": "Augsburg Menang 2-0 atas 1. FC Köln",
+      "source_title": "Hasil Augsburg vs 1. FC Köln",
+      "summary": "Augsburg mengalahkan 1. FC Köln dengan skor akhir 2-0.",
+      "related_clubs": [
+        {
+          "name": "Augsburg",
+          "slug": "augsburg"
+        },
+        {
+          "name": "1. FC Köln",
+          "slug": "1-fc-koln"
+        }
+      ],
+      "category": "Bundesliga",
+      "source": "Football-Data.org · OpenLigaDB",
+      "source_url": "https://www.football-data.org/",
+      "published_at": "2026-12-05T21:07:54.274192+00:00",
+      "match_date": "2026-12-05T14:30:00Z",
+      "image_url": "",
+      "image_credit": "",
+      "image_page_url": "",
+      "language": "id",
+      "source_language": "id",
+      "status": "published",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Augsburg Menang 2-0 atas 1. FC Köln",
+        "lead": "Augsburg mengalahkan 1. FC Köln dengan skor akhir 2-0.",
+        "paragraphs": [
+          "Hasil akhir 2-0 memastikan kemenangan Augsburg."
         ]
       },
       "attribution": {
