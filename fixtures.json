@@ -1,7 +1,7 @@
 {
   "provider": "football-data.org",
   "attribution": "Football data provided by the Football-Data.org API",
-  "updatedAt": "2026-12-06T10:43:50.144497+00:00",
+  "updatedAt": "2026-12-06T18:58:12.811062+00:00",
   "dateFrom": "2026-12-03",
   "dateTo": "2026-12-09",
   "competitions": {
@@ -580,6 +580,138 @@
         "currentMatchday": 12,
         "winner": null
       },
+      "id": 565881,
+      "utcDate": "2026-12-05T14:30:00Z",
+      "status": "FINISHED",
+      "matchday": 12,
+      "stage": "REGULAR_SEASON",
+      "group": null,
+      "lastUpdated": "2026-12-06T00:20:31Z",
+      "homeTeam": {
+        "id": 17,
+        "name": "SC Freiburg",
+        "shortName": "Freiburg",
+        "tla": "SCF",
+        "crest": "https://crests.football-data.org/17.png"
+      },
+      "awayTeam": {
+        "id": 2,
+        "name": "TSG 1899 Hoffenheim",
+        "shortName": "Hoffenheim",
+        "tla": "TSG",
+        "crest": "https://crests.football-data.org/2.png"
+      },
+      "score": {
+        "winner": "DRAW",
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": 1,
+          "away": 1
+        },
+        "halfTime": {
+          "home": 1,
+          "away": 1
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": [
+        {
+          "id": 253,
+          "name": "Harm Osmers",
+          "type": "REFEREE",
+          "nationality": "Germany"
+        }
+      ]
+    },
+    {
+      "area": {
+        "id": 2088,
+        "name": "Germany",
+        "code": "DEU",
+        "flag": "https://crests.football-data.org/759.svg"
+      },
+      "competition": {
+        "id": 2002,
+        "name": "Bundesliga",
+        "code": "BL1",
+        "type": "LEAGUE",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "season": {
+        "id": 2522,
+        "startDate": "2026-08-28",
+        "endDate": "2027-05-22",
+        "currentMatchday": 12,
+        "winner": null
+      },
+      "id": 565877,
+      "utcDate": "2026-12-05T14:30:00Z",
+      "status": "FINISHED",
+      "matchday": 12,
+      "stage": "REGULAR_SEASON",
+      "group": null,
+      "lastUpdated": "2026-12-06T00:20:31Z",
+      "homeTeam": {
+        "id": 3,
+        "name": "Bayer 04 Leverkusen",
+        "shortName": "Leverkusen",
+        "tla": "B04",
+        "crest": "https://crests.football-data.org/3.png"
+      },
+      "awayTeam": {
+        "id": 18,
+        "name": "Borussia Mönchengladbach",
+        "shortName": "M'gladbach",
+        "tla": "BMG",
+        "crest": "https://crests.football-data.org/18.png"
+      },
+      "score": {
+        "winner": "HOME_TEAM",
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": 3,
+          "away": 1
+        },
+        "halfTime": {
+          "home": 0,
+          "away": 1
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": [
+        {
+          "id": 43943,
+          "name": "Tobias Stieler",
+          "type": "REFEREE",
+          "nationality": "Germany"
+        }
+      ]
+    },
+    {
+      "area": {
+        "id": 2088,
+        "name": "Germany",
+        "code": "DEU",
+        "flag": "https://crests.football-data.org/759.svg"
+      },
+      "competition": {
+        "id": 2002,
+        "name": "Bundesliga",
+        "code": "BL1",
+        "type": "LEAGUE",
+        "emblem": "https://crests.football-data.org/BL1.png"
+      },
+      "season": {
+        "id": 2522,
+        "startDate": "2026-08-28",
+        "endDate": "2027-05-22",
+        "currentMatchday": 12,
+        "winner": null
+      },
       "id": 565883,
       "utcDate": "2026-12-05T14:30:00Z",
       "status": "FINISHED",
@@ -759,138 +891,6 @@
     },
     {
       "area": {
-        "id": 2088,
-        "name": "Germany",
-        "code": "DEU",
-        "flag": "https://crests.football-data.org/759.svg"
-      },
-      "competition": {
-        "id": 2002,
-        "name": "Bundesliga",
-        "code": "BL1",
-        "type": "LEAGUE",
-        "emblem": "https://crests.football-data.org/BL1.png"
-      },
-      "season": {
-        "id": 2522,
-        "startDate": "2026-08-28",
-        "endDate": "2027-05-22",
-        "currentMatchday": 12,
-        "winner": null
-      },
-      "id": 565881,
-      "utcDate": "2026-12-05T14:30:00Z",
-      "status": "FINISHED",
-      "matchday": 12,
-      "stage": "REGULAR_SEASON",
-      "group": null,
-      "lastUpdated": "2026-12-06T00:20:31Z",
-      "homeTeam": {
-        "id": 17,
-        "name": "SC Freiburg",
-        "shortName": "Freiburg",
-        "tla": "SCF",
-        "crest": "https://crests.football-data.org/17.png"
-      },
-      "awayTeam": {
-        "id": 2,
-        "name": "TSG 1899 Hoffenheim",
-        "shortName": "Hoffenheim",
-        "tla": "TSG",
-        "crest": "https://crests.football-data.org/2.png"
-      },
-      "score": {
-        "winner": "DRAW",
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": 1,
-          "away": 1
-        },
-        "halfTime": {
-          "home": 1,
-          "away": 1
-        }
-      },
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "referees": [
-        {
-          "id": 253,
-          "name": "Harm Osmers",
-          "type": "REFEREE",
-          "nationality": "Germany"
-        }
-      ]
-    },
-    {
-      "area": {
-        "id": 2088,
-        "name": "Germany",
-        "code": "DEU",
-        "flag": "https://crests.football-data.org/759.svg"
-      },
-      "competition": {
-        "id": 2002,
-        "name": "Bundesliga",
-        "code": "BL1",
-        "type": "LEAGUE",
-        "emblem": "https://crests.football-data.org/BL1.png"
-      },
-      "season": {
-        "id": 2522,
-        "startDate": "2026-08-28",
-        "endDate": "2027-05-22",
-        "currentMatchday": 12,
-        "winner": null
-      },
-      "id": 565877,
-      "utcDate": "2026-12-05T14:30:00Z",
-      "status": "FINISHED",
-      "matchday": 12,
-      "stage": "REGULAR_SEASON",
-      "group": null,
-      "lastUpdated": "2026-12-06T00:20:31Z",
-      "homeTeam": {
-        "id": 3,
-        "name": "Bayer 04 Leverkusen",
-        "shortName": "Leverkusen",
-        "tla": "B04",
-        "crest": "https://crests.football-data.org/3.png"
-      },
-      "awayTeam": {
-        "id": 18,
-        "name": "Borussia Mönchengladbach",
-        "shortName": "M'gladbach",
-        "tla": "BMG",
-        "crest": "https://crests.football-data.org/18.png"
-      },
-      "score": {
-        "winner": "HOME_TEAM",
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": 3,
-          "away": 1
-        },
-        "halfTime": {
-          "home": 0,
-          "away": 1
-        }
-      },
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "referees": [
-        {
-          "id": 43943,
-          "name": "Tobias Stieler",
-          "type": "REFEREE",
-          "nationality": "Germany"
-        }
-      ]
-    },
-    {
-      "area": {
         "id": 2072,
         "name": "England",
         "code": "ENG",
@@ -976,72 +976,6 @@
         "currentMatchday": 14,
         "winner": null
       },
-      "id": 560674,
-      "utcDate": "2026-12-05T15:00:00Z",
-      "status": "FINISHED",
-      "matchday": 14,
-      "stage": "REGULAR_SEASON",
-      "group": null,
-      "lastUpdated": "2026-12-06T00:20:32Z",
-      "homeTeam": {
-        "id": 341,
-        "name": "Leeds United FC",
-        "shortName": "Leeds United",
-        "tla": "LEE",
-        "crest": "https://crests.football-data.org/341.png"
-      },
-      "awayTeam": {
-        "id": 349,
-        "name": "Ipswich Town FC",
-        "shortName": "Ipswich Town",
-        "tla": "IPS",
-        "crest": "https://crests.football-data.org/349.png"
-      },
-      "score": {
-        "winner": "HOME_TEAM",
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": 2,
-          "away": 1
-        },
-        "halfTime": {
-          "home": 1,
-          "away": 0
-        }
-      },
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "referees": [
-        {
-          "id": 14701,
-          "name": "Joshua Smith",
-          "type": "REFEREE",
-          "nationality": "England"
-        }
-      ]
-    },
-    {
-      "area": {
-        "id": 2072,
-        "name": "England",
-        "code": "ENG",
-        "flag": "https://crests.football-data.org/770.svg"
-      },
-      "competition": {
-        "id": 2021,
-        "name": "Premier League",
-        "code": "PL",
-        "type": "LEAGUE",
-        "emblem": "https://crests.football-data.org/PL.png"
-      },
-      "season": {
-        "id": 2502,
-        "startDate": "2026-08-21",
-        "endDate": "2027-05-30",
-        "currentMatchday": 14,
-        "winner": null
-      },
       "id": 560678,
       "utcDate": "2026-12-05T15:00:00Z",
       "status": "FINISHED",
@@ -1082,6 +1016,72 @@
         {
           "id": 11327,
           "name": "John Brooks",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
+    },
+    {
+      "area": {
+        "id": 2072,
+        "name": "England",
+        "code": "ENG",
+        "flag": "https://crests.football-data.org/770.svg"
+      },
+      "competition": {
+        "id": 2021,
+        "name": "Premier League",
+        "code": "PL",
+        "type": "LEAGUE",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "season": {
+        "id": 2502,
+        "startDate": "2026-08-21",
+        "endDate": "2027-05-30",
+        "currentMatchday": 14,
+        "winner": null
+      },
+      "id": 560674,
+      "utcDate": "2026-12-05T15:00:00Z",
+      "status": "FINISHED",
+      "matchday": 14,
+      "stage": "REGULAR_SEASON",
+      "group": null,
+      "lastUpdated": "2026-12-06T00:20:32Z",
+      "homeTeam": {
+        "id": 341,
+        "name": "Leeds United FC",
+        "shortName": "Leeds United",
+        "tla": "LEE",
+        "crest": "https://crests.football-data.org/341.png"
+      },
+      "awayTeam": {
+        "id": 349,
+        "name": "Ipswich Town FC",
+        "shortName": "Ipswich Town",
+        "tla": "IPS",
+        "crest": "https://crests.football-data.org/349.png"
+      },
+      "score": {
+        "winner": "HOME_TEAM",
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": 2,
+          "away": 1
+        },
+        "halfTime": {
+          "home": 1,
+          "away": 0
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": [
+        {
+          "id": 14701,
+          "name": "Joshua Smith",
           "type": "REFEREE",
           "nationality": "England"
         }
@@ -2034,11 +2034,11 @@
       },
       "id": 558499,
       "utcDate": "2026-12-06T11:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-06T00:20:32Z",
+      "lastUpdated": "2026-12-06T13:29:15Z",
       "homeTeam": {
         "id": 107,
         "name": "Genoa CFC",
@@ -2054,15 +2054,15 @@
         "crest": "https://crests.football-data.org/586.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         }
       },
       "odds": {
@@ -2093,11 +2093,11 @@
       },
       "id": 564768,
       "utcDate": "2026-12-06T13:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-06T01:32:00Z",
+      "lastUpdated": "2026-12-06T14:57:46Z",
       "homeTeam": {
         "id": 79,
         "name": "CA Osasuna",
@@ -2113,139 +2113,28 @@
         "crest": "https://crests.football-data.org/285.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
-    },
-    {
-      "area": {
-        "id": 2072,
-        "name": "England",
-        "code": "ENG",
-        "flag": "https://crests.football-data.org/770.svg"
-      },
-      "competition": {
-        "id": 2021,
-        "name": "Premier League",
-        "code": "PL",
-        "type": "LEAGUE",
-        "emblem": "https://crests.football-data.org/PL.png"
-      },
-      "season": {
-        "id": 2502,
-        "startDate": "2026-08-21",
-        "endDate": "2027-05-30",
-        "currentMatchday": 14,
-        "winner": null
-      },
-      "id": 560675,
-      "utcDate": "2026-12-06T14:00:00Z",
-      "status": "TIMED",
-      "matchday": 14,
-      "stage": "REGULAR_SEASON",
-      "group": null,
-      "lastUpdated": "2026-12-06T01:32:00Z",
-      "homeTeam": {
-        "id": 67,
-        "name": "Newcastle United FC",
-        "shortName": "Newcastle",
-        "tla": "NEW",
-        "crest": "https://crests.football-data.org/67.png"
-      },
-      "awayTeam": {
-        "id": 71,
-        "name": "Sunderland AFC",
-        "shortName": "Sunderland",
-        "tla": "SUN",
-        "crest": "https://crests.football-data.org/71.png"
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
+      "referees": [
+        {
+          "id": 217698,
+          "name": "Mateo Busquets Ferrer",
+          "type": "REFEREE",
+          "nationality": "Spain"
         }
-      },
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "referees": []
-    },
-    {
-      "area": {
-        "id": 2072,
-        "name": "England",
-        "code": "ENG",
-        "flag": "https://crests.football-data.org/770.svg"
-      },
-      "competition": {
-        "id": 2021,
-        "name": "Premier League",
-        "code": "PL",
-        "type": "LEAGUE",
-        "emblem": "https://crests.football-data.org/PL.png"
-      },
-      "season": {
-        "id": 2502,
-        "startDate": "2026-08-21",
-        "endDate": "2027-05-30",
-        "currentMatchday": 14,
-        "winner": null
-      },
-      "id": 560681,
-      "utcDate": "2026-12-06T14:00:00Z",
-      "status": "TIMED",
-      "matchday": 14,
-      "stage": "REGULAR_SEASON",
-      "group": null,
-      "lastUpdated": "2026-12-06T00:20:32Z",
-      "homeTeam": {
-        "id": 62,
-        "name": "Everton FC",
-        "shortName": "Everton",
-        "tla": "EVE",
-        "crest": "https://crests.football-data.org/62.png"
-      },
-      "awayTeam": {
-        "id": 63,
-        "name": "Fulham FC",
-        "shortName": "Fulham",
-        "tla": "FUL",
-        "crest": "https://crests.football-data.org/63.png"
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "referees": []
+      ]
     },
     {
       "area": {
@@ -2270,11 +2159,11 @@
       },
       "id": 559603,
       "utcDate": "2026-12-06T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 13,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-06T01:32:00Z",
+      "lastUpdated": "2026-12-06T16:01:47Z",
       "homeTeam": {
         "id": 531,
         "name": "ES Troyes AC",
@@ -2290,21 +2179,160 @@
         "crest": "https://crests.football-data.org/523.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 2
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 76682,
+          "name": "Geoffrey Kubler",
+          "type": "REFEREE",
+          "nationality": "France"
+        }
+      ]
+    },
+    {
+      "area": {
+        "id": 2072,
+        "name": "England",
+        "code": "ENG",
+        "flag": "https://crests.football-data.org/770.svg"
+      },
+      "competition": {
+        "id": 2021,
+        "name": "Premier League",
+        "code": "PL",
+        "type": "LEAGUE",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "season": {
+        "id": 2502,
+        "startDate": "2026-08-21",
+        "endDate": "2027-05-30",
+        "currentMatchday": 14,
+        "winner": null
+      },
+      "id": 560675,
+      "utcDate": "2026-12-06T14:00:00Z",
+      "status": "FINISHED",
+      "matchday": 14,
+      "stage": "REGULAR_SEASON",
+      "group": null,
+      "lastUpdated": "2026-12-06T16:04:27Z",
+      "homeTeam": {
+        "id": 67,
+        "name": "Newcastle United FC",
+        "shortName": "Newcastle",
+        "tla": "NEW",
+        "crest": "https://crests.football-data.org/67.png"
+      },
+      "awayTeam": {
+        "id": 71,
+        "name": "Sunderland AFC",
+        "shortName": "Sunderland",
+        "tla": "SUN",
+        "crest": "https://crests.football-data.org/71.png"
+      },
+      "score": {
+        "winner": "AWAY_TEAM",
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": 0,
+          "away": 1
+        },
+        "halfTime": {
+          "home": 0,
+          "away": 1
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": [
+        {
+          "id": 11520,
+          "name": "Paul Tierney",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
+    },
+    {
+      "area": {
+        "id": 2072,
+        "name": "England",
+        "code": "ENG",
+        "flag": "https://crests.football-data.org/770.svg"
+      },
+      "competition": {
+        "id": 2021,
+        "name": "Premier League",
+        "code": "PL",
+        "type": "LEAGUE",
+        "emblem": "https://crests.football-data.org/PL.png"
+      },
+      "season": {
+        "id": 2502,
+        "startDate": "2026-08-21",
+        "endDate": "2027-05-30",
+        "currentMatchday": 14,
+        "winner": null
+      },
+      "id": 560681,
+      "utcDate": "2026-12-06T14:00:00Z",
+      "status": "FINISHED",
+      "matchday": 14,
+      "stage": "REGULAR_SEASON",
+      "group": null,
+      "lastUpdated": "2026-12-06T15:59:07Z",
+      "homeTeam": {
+        "id": 62,
+        "name": "Everton FC",
+        "shortName": "Everton",
+        "tla": "EVE",
+        "crest": "https://crests.football-data.org/62.png"
+      },
+      "awayTeam": {
+        "id": 63,
+        "name": "Fulham FC",
+        "shortName": "Fulham",
+        "tla": "FUL",
+        "crest": "https://crests.football-data.org/63.png"
+      },
+      "score": {
+        "winner": "DRAW",
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": 2,
+          "away": 2
+        },
+        "halfTime": {
+          "home": 1,
+          "away": 1
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": [
+        {
+          "id": 213813,
+          "name": "Sam Barrott",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -2329,11 +2357,11 @@
       },
       "id": 558504,
       "utcDate": "2026-12-06T14:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-06T00:20:32Z",
+      "lastUpdated": "2026-12-06T16:01:47Z",
       "homeTeam": {
         "id": 110,
         "name": "SS Lazio",
@@ -2349,21 +2377,28 @@
         "crest": "https://crests.football-data.org/102.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 2
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 2
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 206189,
+          "name": "Juan Luca Sacchi",
+          "type": "REFEREE",
+          "nationality": "Italy"
+        }
+      ]
     },
     {
       "area": {
@@ -2388,11 +2423,11 @@
       },
       "id": 565876,
       "utcDate": "2026-12-06T14:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 12,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-06T01:32:00Z",
+      "lastUpdated": "2026-12-06T16:28:59Z",
       "homeTeam": {
         "id": 6,
         "name": "FC Schalke 04",
@@ -2408,21 +2443,28 @@
         "crest": "https://crests.football-data.org/4.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 15824,
+          "name": "Sven Jablonski",
+          "type": "REFEREE",
+          "nationality": "Germany"
+        }
+      ]
     },
     {
       "area": {
@@ -2447,11 +2489,11 @@
       },
       "id": 564775,
       "utcDate": "2026-12-06T15:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-06T01:32:00Z",
+      "lastUpdated": "2026-12-06T17:19:07Z",
       "homeTeam": {
         "id": 77,
         "name": "Athletic Club",
@@ -2467,21 +2509,28 @@
         "crest": "https://crests.football-data.org/86.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 56995,
+          "name": "Víctor García Verdura",
+          "type": "REFEREE",
+          "nationality": "Spain"
+        }
+      ]
     },
     {
       "area": {
@@ -2506,11 +2555,11 @@
       },
       "id": 559608,
       "utcDate": "2026-12-06T16:15:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 13,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-06T01:32:01Z",
+      "lastUpdated": "2026-12-06T18:20:59Z",
       "homeTeam": {
         "id": 529,
         "name": "Stade Rennais FC 1901",
@@ -2526,21 +2575,28 @@
         "crest": "https://crests.football-data.org/512.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 4,
+          "away": 3
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 57063,
+          "name": "Hakim Ben El Hadj Salem",
+          "type": "REFEREE",
+          "nationality": "France"
+        }
+      ]
     },
     {
       "area": {
@@ -2565,11 +2621,11 @@
       },
       "id": 565880,
       "utcDate": "2026-12-06T16:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 12,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-06T01:32:01Z",
+      "lastUpdated": "2026-12-06T18:31:07Z",
       "homeTeam": {
         "id": 719,
         "name": "SV 07 Elversberg",
@@ -2585,21 +2641,28 @@
         "crest": "https://crests.football-data.org/10.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 5,
+          "away": 2
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 0
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 58332,
+          "name": "Max Burda",
+          "type": "REFEREE",
+          "nationality": "Germany"
+        }
+      ]
     },
     {
       "area": {
@@ -2624,11 +2687,11 @@
       },
       "id": 560672,
       "utcDate": "2026-12-06T16:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-06T01:32:01Z",
+      "lastUpdated": "2026-12-06T18:27:55Z",
       "homeTeam": {
         "id": 73,
         "name": "Tottenham Hotspur FC",
@@ -2644,21 +2707,28 @@
         "crest": "https://crests.football-data.org/57.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11605,
+          "name": "Michael Oliver",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -2683,11 +2753,11 @@
       },
       "id": 558500,
       "utcDate": "2026-12-06T17:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 14,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-06T00:20:32Z",
+      "lastUpdated": "2026-12-06T18:53:30Z",
       "homeTeam": {
         "id": 109,
         "name": "Juventus FC",
@@ -2703,21 +2773,28 @@
         "crest": "https://crests.football-data.org/115.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 4,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11006,
+          "name": "Rosario Abisso",
+          "type": "REFEREE",
+          "nationality": "Italy"
+        }
+      ]
     },
     {
       "area": {
@@ -2742,11 +2819,11 @@
       },
       "id": 564774,
       "utcDate": "2026-12-06T17:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 15,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-06T00:20:31Z",
+      "lastUpdated": "2026-12-06T18:57:46Z",
       "homeTeam": {
         "id": 82,
         "name": "Getafe CF",
@@ -2762,21 +2839,28 @@
         "crest": "https://crests.football-data.org/95.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 215612,
+          "name": "Manuel Orellana Cid",
+          "type": "REFEREE",
+          "nationality": "Spain"
+        }
+      ]
     },
     {
       "area": {
@@ -2835,7 +2919,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 43886,
+          "name": "Ruddy Buquet",
+          "type": "REFEREE",
+          "nationality": "France"
+        }
+      ]
     },
     {
       "area": {
@@ -2894,7 +2985,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11053,
+          "name": "Daniele Chiffi",
+          "type": "REFEREE",
+          "nationality": "Italy"
+        }
+      ]
     },
     {
       "area": {
@@ -2953,7 +3051,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 206205,
+          "name": "Adrián Cordero Vega",
+          "type": "REFEREE",
+          "nationality": "Spain"
+        }
+      ]
     },
     {
       "area": {
@@ -3271,6 +3376,65 @@
         "currentMatchday": 6,
         "winner": null
       },
+      "id": 575418,
+      "utcDate": "2026-12-08T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-06T00:20:31Z",
+      "homeTeam": {
+        "id": 113,
+        "name": "SSC Napoli",
+        "shortName": "Napoli",
+        "tla": "NAP",
+        "crest": "https://crests.football-data.org/113.png"
+      },
+      "awayTeam": {
+        "id": 851,
+        "name": "Club Brugge KV",
+        "shortName": "Club Brugge",
+        "tla": "BRU",
+        "crest": "https://crests.football-data.org/851.png"
+      },
+      "score": {
+        "winner": null,
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "halfTime": {
+          "home": null,
+          "away": null
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": []
+    },
+    {
+      "area": {
+        "id": 2077,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": "https://crests.football-data.org/EUR.svg"
+      },
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "type": "CUP",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "season": {
+        "id": 2557,
+        "startDate": "2026-09-08",
+        "endDate": "2027-01-27",
+        "currentMatchday": 6,
+        "winner": null
+      },
       "id": 575420,
       "utcDate": "2026-12-08T20:00:00Z",
       "status": "TIMED",
@@ -3389,7 +3553,7 @@
         "currentMatchday": 6,
         "winner": null
       },
-      "id": 575418,
+      "id": 575419,
       "utcDate": "2026-12-08T20:00:00Z",
       "status": "TIMED",
       "matchday": 6,
@@ -3397,18 +3561,18 @@
       "group": null,
       "lastUpdated": "2026-12-06T00:20:31Z",
       "homeTeam": {
-        "id": 113,
-        "name": "SSC Napoli",
-        "shortName": "Napoli",
-        "tla": "NAP",
-        "crest": "https://crests.football-data.org/113.png"
+        "id": 100,
+        "name": "AS Roma",
+        "shortName": "Roma",
+        "tla": "ROM",
+        "crest": "https://crests.football-data.org/100.png"
       },
       "awayTeam": {
-        "id": 851,
-        "name": "Club Brugge KV",
-        "shortName": "Club Brugge",
-        "tla": "BRU",
-        "crest": "https://crests.football-data.org/851.png"
+        "id": 498,
+        "name": "Sporting Clube de Portugal",
+        "shortName": "Sporting CP",
+        "tla": "SPO",
+        "crest": "https://crests.football-data.org/498.png"
       },
       "score": {
         "winner": null,
@@ -3603,65 +3767,6 @@
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
       "referees": []
-    },
-    {
-      "area": {
-        "id": 2077,
-        "name": "Europe",
-        "code": "EUR",
-        "flag": "https://crests.football-data.org/EUR.svg"
-      },
-      "competition": {
-        "id": 2001,
-        "name": "UEFA Champions League",
-        "code": "CL",
-        "type": "CUP",
-        "emblem": "https://crests.football-data.org/CL.png"
-      },
-      "season": {
-        "id": 2557,
-        "startDate": "2026-09-08",
-        "endDate": "2027-01-27",
-        "currentMatchday": 6,
-        "winner": null
-      },
-      "id": 575419,
-      "utcDate": "2026-12-08T20:00:00Z",
-      "status": "TIMED",
-      "matchday": 6,
-      "stage": "LEAGUE_STAGE",
-      "group": null,
-      "lastUpdated": "2026-12-06T00:20:31Z",
-      "homeTeam": {
-        "id": 100,
-        "name": "AS Roma",
-        "shortName": "Roma",
-        "tla": "ROM",
-        "crest": "https://crests.football-data.org/100.png"
-      },
-      "awayTeam": {
-        "id": 498,
-        "name": "Sporting Clube de Portugal",
-        "shortName": "Sporting CP",
-        "tla": "SPO",
-        "crest": "https://crests.football-data.org/498.png"
-      },
-      "score": {
-        "winner": null,
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": null,
-          "away": null
-        },
-        "halfTime": {
-          "home": null,
-          "away": null
-        }
-      },
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "referees": []
     }
   ],
   "standings": {
@@ -3690,14 +3795,14 @@
             "tla": "ARS",
             "crest": "https://crests.football-data.org/57.png"
           },
-          "playedGames": 13,
+          "playedGames": 14,
           "form": null,
           "won": 9,
-          "draw": 3,
+          "draw": 4,
           "lost": 1,
-          "points": 30,
-          "goalsFor": 20,
-          "goalsAgainst": 10,
+          "points": 31,
+          "goalsFor": 21,
+          "goalsAgainst": 11,
           "goalDifference": 10
         },
         {
@@ -3861,37 +3966,18 @@
             "tla": "TOT",
             "crest": "https://crests.football-data.org/73.png"
           },
-          "playedGames": 13,
+          "playedGames": 14,
           "form": null,
           "won": 5,
-          "draw": 4,
+          "draw": 5,
           "lost": 4,
-          "points": 19,
-          "goalsFor": 15,
-          "goalsAgainst": 12,
+          "points": 20,
+          "goalsFor": 16,
+          "goalsAgainst": 13,
           "goalDifference": 3
         },
         {
           "position": 11,
-          "team": {
-            "id": 67,
-            "name": "Newcastle United FC",
-            "shortName": "Newcastle",
-            "tla": "NEW",
-            "crest": "https://crests.football-data.org/67.png"
-          },
-          "playedGames": 13,
-          "form": null,
-          "won": 5,
-          "draw": 4,
-          "lost": 4,
-          "points": 19,
-          "goalsFor": 18,
-          "goalsAgainst": 19,
-          "goalDifference": -1
-        },
-        {
-          "position": 12,
           "team": {
             "id": 58,
             "name": "Aston Villa FC",
@@ -3910,6 +3996,25 @@
           "goalDifference": -2
         },
         {
+          "position": 12,
+          "team": {
+            "id": 67,
+            "name": "Newcastle United FC",
+            "shortName": "Newcastle",
+            "tla": "NEW",
+            "crest": "https://crests.football-data.org/67.png"
+          },
+          "playedGames": 14,
+          "form": null,
+          "won": 5,
+          "draw": 4,
+          "lost": 5,
+          "points": 19,
+          "goalsFor": 18,
+          "goalsAgainst": 20,
+          "goalDifference": -2
+        },
+        {
           "position": 13,
           "team": {
             "id": 62,
@@ -3918,14 +4023,14 @@
             "tla": "EVE",
             "crest": "https://crests.football-data.org/62.png"
           },
-          "playedGames": 13,
+          "playedGames": 14,
           "form": null,
           "won": 4,
-          "draw": 5,
+          "draw": 6,
           "lost": 4,
-          "points": 17,
-          "goalsFor": 14,
-          "goalsAgainst": 17,
+          "points": 18,
+          "goalsFor": 16,
+          "goalsAgainst": 19,
           "goalDifference": -3
         },
         {
@@ -3975,14 +4080,14 @@
             "tla": "FUL",
             "crest": "https://crests.football-data.org/63.png"
           },
-          "playedGames": 13,
+          "playedGames": 14,
           "form": null,
           "won": 2,
-          "draw": 6,
+          "draw": 7,
           "lost": 5,
-          "points": 12,
-          "goalsFor": 13,
-          "goalsAgainst": 16,
+          "points": 13,
+          "goalsFor": 15,
+          "goalsAgainst": 18,
           "goalDifference": -3
         },
         {
@@ -4007,6 +4112,25 @@
         {
           "position": 18,
           "team": {
+            "id": 71,
+            "name": "Sunderland AFC",
+            "shortName": "Sunderland",
+            "tla": "SUN",
+            "crest": "https://crests.football-data.org/71.png"
+          },
+          "playedGames": 14,
+          "form": null,
+          "won": 3,
+          "draw": 3,
+          "lost": 8,
+          "points": 12,
+          "goalsFor": 10,
+          "goalsAgainst": 21,
+          "goalDifference": -11
+        },
+        {
+          "position": 19,
+          "team": {
             "id": 66,
             "name": "Manchester United FC",
             "shortName": "Man United",
@@ -4021,25 +4145,6 @@
           "points": 11,
           "goalsFor": 18,
           "goalsAgainst": 30,
-          "goalDifference": -12
-        },
-        {
-          "position": 19,
-          "team": {
-            "id": 71,
-            "name": "Sunderland AFC",
-            "shortName": "Sunderland",
-            "tla": "SUN",
-            "crest": "https://crests.football-data.org/71.png"
-          },
-          "playedGames": 13,
-          "form": null,
-          "won": 2,
-          "draw": 3,
-          "lost": 8,
-          "points": 9,
-          "goalsFor": 9,
-          "goalsAgainst": 21,
           "goalDifference": -12
         },
         {
@@ -4107,14 +4212,14 @@
             "tla": "RMA",
             "crest": "https://crests.football-data.org/86.png"
           },
-          "playedGames": 15,
+          "playedGames": 16,
           "form": null,
           "won": 12,
-          "draw": 0,
+          "draw": 1,
           "lost": 3,
-          "points": 36,
-          "goalsFor": 38,
-          "goalsAgainst": 13,
+          "points": 37,
+          "goalsFor": 39,
+          "goalsAgainst": 14,
           "goalDifference": 25
         },
         {
@@ -4215,6 +4320,25 @@
         {
           "position": 8,
           "team": {
+            "id": 77,
+            "name": "Athletic Club",
+            "shortName": "Athletic",
+            "tla": "ATH",
+            "crest": "https://crests.football-data.org/77.png"
+          },
+          "playedGames": 14,
+          "form": null,
+          "won": 5,
+          "draw": 5,
+          "lost": 4,
+          "points": 20,
+          "goalsFor": 20,
+          "goalsAgainst": 16,
+          "goalDifference": 4
+        },
+        {
+          "position": 9,
+          "team": {
             "id": 263,
             "name": "Deportivo Alavés",
             "shortName": "Alavés",
@@ -4232,7 +4356,7 @@
           "goalDifference": 1
         },
         {
-          "position": 9,
+          "position": 10,
           "team": {
             "id": 5335,
             "name": "Real Racing Club de Santander",
@@ -4251,26 +4375,26 @@
           "goalDifference": -11
         },
         {
-          "position": 10,
+          "position": 11,
           "team": {
-            "id": 77,
-            "name": "Athletic Club",
-            "shortName": "Athletic",
-            "tla": "ATH",
-            "crest": "https://crests.football-data.org/77.png"
+            "id": 79,
+            "name": "CA Osasuna",
+            "shortName": "Osasuna",
+            "tla": "OSA",
+            "crest": "https://crests.football-data.org/79.png"
           },
-          "playedGames": 13,
+          "playedGames": 15,
           "form": null,
           "won": 5,
           "draw": 4,
-          "lost": 4,
+          "lost": 6,
           "points": 19,
-          "goalsFor": 19,
-          "goalsAgainst": 15,
-          "goalDifference": 4
+          "goalsFor": 16,
+          "goalsAgainst": 24,
+          "goalDifference": -8
         },
         {
-          "position": 11,
+          "position": 12,
           "team": {
             "id": 560,
             "name": "RC Deportivo La Coruña",
@@ -4289,7 +4413,7 @@
           "goalDifference": -4
         },
         {
-          "position": 12,
+          "position": 13,
           "team": {
             "id": 87,
             "name": "Rayo Vallecano de Madrid",
@@ -4308,7 +4432,7 @@
           "goalDifference": -5
         },
         {
-          "position": 13,
+          "position": 14,
           "team": {
             "id": 80,
             "name": "RCD Espanyol de Barcelona",
@@ -4327,26 +4451,45 @@
           "goalDifference": 0
         },
         {
-          "position": 14,
+          "position": 15,
           "team": {
-            "id": 79,
-            "name": "CA Osasuna",
-            "shortName": "Osasuna",
-            "tla": "OSA",
-            "crest": "https://crests.football-data.org/79.png"
+            "id": 95,
+            "name": "Valencia CF",
+            "shortName": "Valencia",
+            "tla": "VAL",
+            "crest": "https://crests.football-data.org/95.png"
           },
-          "playedGames": 14,
+          "playedGames": 15,
           "form": null,
-          "won": 4,
-          "draw": 4,
-          "lost": 6,
-          "points": 16,
-          "goalsFor": 14,
-          "goalsAgainst": 24,
-          "goalDifference": -10
+          "won": 3,
+          "draw": 5,
+          "lost": 7,
+          "points": 14,
+          "goalsFor": 10,
+          "goalsAgainst": 21,
+          "goalDifference": -11
         },
         {
-          "position": 15,
+          "position": 16,
+          "team": {
+            "id": 82,
+            "name": "Getafe CF",
+            "shortName": "Getafe",
+            "tla": "GET",
+            "crest": "https://crests.football-data.org/82.png"
+          },
+          "playedGames": 15,
+          "form": null,
+          "won": 3,
+          "draw": 5,
+          "lost": 7,
+          "points": 14,
+          "goalsFor": 8,
+          "goalsAgainst": 21,
+          "goalDifference": -13
+        },
+        {
+          "position": 17,
           "team": {
             "id": 558,
             "name": "RC Celta de Vigo",
@@ -4363,44 +4506,6 @@
           "goalsFor": 13,
           "goalsAgainst": 18,
           "goalDifference": -5
-        },
-        {
-          "position": 16,
-          "team": {
-            "id": 95,
-            "name": "Valencia CF",
-            "shortName": "Valencia",
-            "tla": "VAL",
-            "crest": "https://crests.football-data.org/95.png"
-          },
-          "playedGames": 14,
-          "form": null,
-          "won": 3,
-          "draw": 4,
-          "lost": 7,
-          "points": 13,
-          "goalsFor": 10,
-          "goalsAgainst": 21,
-          "goalDifference": -11
-        },
-        {
-          "position": 17,
-          "team": {
-            "id": 82,
-            "name": "Getafe CF",
-            "shortName": "Getafe",
-            "tla": "GET",
-            "crest": "https://crests.football-data.org/82.png"
-          },
-          "playedGames": 14,
-          "form": null,
-          "won": 3,
-          "draw": 4,
-          "lost": 7,
-          "points": 13,
-          "goalsFor": 8,
-          "goalsAgainst": 21,
-          "goalDifference": -13
         },
         {
           "position": 18,
@@ -4430,15 +4535,15 @@
             "tla": "ELC",
             "crest": "https://crests.football-data.org/285.png"
           },
-          "playedGames": 14,
+          "playedGames": 15,
           "form": null,
           "won": 2,
           "draw": 5,
-          "lost": 7,
+          "lost": 8,
           "points": 11,
           "goalsFor": 17,
-          "goalsAgainst": 24,
-          "goalDifference": -7
+          "goalsAgainst": 26,
+          "goalDifference": -9
         },
         {
           "position": 20,
@@ -4486,14 +4591,14 @@
             "tla": "LAZ",
             "crest": "https://crests.football-data.org/110.png"
           },
-          "playedGames": 13,
+          "playedGames": 14,
           "form": null,
           "won": 11,
-          "draw": 2,
+          "draw": 3,
           "lost": 0,
-          "points": 35,
-          "goalsFor": 30,
-          "goalsAgainst": 10,
+          "points": 36,
+          "goalsFor": 32,
+          "goalsAgainst": 12,
           "goalDifference": 20
         },
         {
@@ -4594,6 +4699,25 @@
         {
           "position": 7,
           "team": {
+            "id": 109,
+            "name": "Juventus FC",
+            "shortName": "Juventus",
+            "tla": "JUV",
+            "crest": "https://crests.football-data.org/109.png"
+          },
+          "playedGames": 14,
+          "form": null,
+          "won": 7,
+          "draw": 3,
+          "lost": 4,
+          "points": 24,
+          "goalsFor": 23,
+          "goalsAgainst": 15,
+          "goalDifference": 8
+        },
+        {
+          "position": 8,
+          "team": {
             "id": 103,
             "name": "Bologna FC 1909",
             "shortName": "Bologna",
@@ -4609,25 +4733,6 @@
           "goalsFor": 18,
           "goalsAgainst": 15,
           "goalDifference": 3
-        },
-        {
-          "position": 8,
-          "team": {
-            "id": 109,
-            "name": "Juventus FC",
-            "shortName": "Juventus",
-            "tla": "JUV",
-            "crest": "https://crests.football-data.org/109.png"
-          },
-          "playedGames": 13,
-          "form": null,
-          "won": 6,
-          "draw": 3,
-          "lost": 4,
-          "points": 21,
-          "goalsFor": 19,
-          "goalsAgainst": 15,
-          "goalDifference": 4
         },
         {
           "position": 9,
@@ -4657,14 +4762,14 @@
             "tla": "ATA",
             "crest": "https://crests.football-data.org/102.png"
           },
-          "playedGames": 13,
+          "playedGames": 14,
           "form": null,
           "won": 5,
-          "draw": 3,
+          "draw": 4,
           "lost": 5,
-          "points": 18,
-          "goalsFor": 23,
-          "goalsAgainst": 25,
+          "points": 19,
+          "goalsFor": 25,
+          "goalsAgainst": 27,
           "goalDifference": -2
         },
         {
@@ -4676,14 +4781,14 @@
             "tla": "GEN",
             "crest": "https://crests.football-data.org/107.png"
           },
-          "playedGames": 13,
+          "playedGames": 14,
           "form": null,
           "won": 5,
-          "draw": 1,
+          "draw": 2,
           "lost": 7,
-          "points": 16,
-          "goalsFor": 13,
-          "goalsAgainst": 20,
+          "points": 17,
+          "goalsFor": 15,
+          "goalsAgainst": 22,
           "goalDifference": -7
         },
         {
@@ -4714,14 +4819,14 @@
             "tla": "TOR",
             "crest": "https://crests.football-data.org/586.png"
           },
-          "playedGames": 13,
+          "playedGames": 14,
           "form": null,
           "won": 4,
-          "draw": 2,
+          "draw": 3,
           "lost": 7,
-          "points": 14,
-          "goalsFor": 16,
-          "goalsAgainst": 20,
+          "points": 15,
+          "goalsFor": 18,
+          "goalsAgainst": 22,
           "goalDifference": -4
         },
         {
@@ -4784,25 +4889,6 @@
         {
           "position": 17,
           "team": {
-            "id": 115,
-            "name": "Udinese Calcio",
-            "shortName": "Udinese",
-            "tla": "UDI",
-            "crest": "https://crests.football-data.org/115.png"
-          },
-          "playedGames": 13,
-          "form": null,
-          "won": 2,
-          "draw": 3,
-          "lost": 8,
-          "points": 9,
-          "goalsFor": 14,
-          "goalsAgainst": 26,
-          "goalDifference": -12
-        },
-        {
-          "position": 18,
-          "team": {
             "id": 471,
             "name": "US Sassuolo Calcio",
             "shortName": "Sassuolo",
@@ -4818,6 +4904,25 @@
           "goalsFor": 16,
           "goalsAgainst": 31,
           "goalDifference": -15
+        },
+        {
+          "position": 18,
+          "team": {
+            "id": 115,
+            "name": "Udinese Calcio",
+            "shortName": "Udinese",
+            "tla": "UDI",
+            "crest": "https://crests.football-data.org/115.png"
+          },
+          "playedGames": 14,
+          "form": null,
+          "won": 2,
+          "draw": 3,
+          "lost": 9,
+          "points": 9,
+          "goalsFor": 14,
+          "goalsAgainst": 30,
+          "goalDifference": -16
         },
         {
           "position": 19,
@@ -4878,6 +4983,25 @@
         {
           "position": 1,
           "team": {
+            "id": 4,
+            "name": "Borussia Dortmund",
+            "shortName": "Dortmund",
+            "tla": "BVB",
+            "crest": "https://crests.football-data.org/4.png"
+          },
+          "playedGames": 12,
+          "form": null,
+          "won": 8,
+          "draw": 3,
+          "lost": 1,
+          "points": 27,
+          "goalsFor": 19,
+          "goalsAgainst": 9,
+          "goalDifference": 10
+        },
+        {
+          "position": 2,
+          "team": {
             "id": 5,
             "name": "FC Bayern München",
             "shortName": "Bayern",
@@ -4895,7 +5019,7 @@
           "goalDifference": 21
         },
         {
-          "position": 2,
+          "position": 3,
           "team": {
             "id": 3,
             "name": "Bayer 04 Leverkusen",
@@ -4914,7 +5038,7 @@
           "goalDifference": 10
         },
         {
-          "position": 3,
+          "position": 4,
           "team": {
             "id": 17,
             "name": "SC Freiburg",
@@ -4931,25 +5055,6 @@
           "goalsFor": 24,
           "goalsAgainst": 13,
           "goalDifference": 11
-        },
-        {
-          "position": 4,
-          "team": {
-            "id": 4,
-            "name": "Borussia Dortmund",
-            "shortName": "Dortmund",
-            "tla": "BVB",
-            "crest": "https://crests.football-data.org/4.png"
-          },
-          "playedGames": 11,
-          "form": null,
-          "won": 7,
-          "draw": 3,
-          "lost": 1,
-          "points": 24,
-          "goalsFor": 18,
-          "goalsAgainst": 9,
-          "goalDifference": 9
         },
         {
           "position": 5,
@@ -5049,6 +5154,25 @@
         {
           "position": 10,
           "team": {
+            "id": 719,
+            "name": "SV 07 Elversberg",
+            "shortName": "Elversberg",
+            "tla": "ELV",
+            "crest": "https://crests.football-data.org/719.png"
+          },
+          "playedGames": 12,
+          "form": null,
+          "won": 5,
+          "draw": 1,
+          "lost": 6,
+          "points": 16,
+          "goalsFor": 22,
+          "goalsAgainst": 26,
+          "goalDifference": -4
+        },
+        {
+          "position": 11,
+          "team": {
             "id": 7,
             "name": "Hamburger SV",
             "shortName": "HSV",
@@ -5066,7 +5190,7 @@
           "goalDifference": -13
         },
         {
-          "position": 11,
+          "position": 12,
           "team": {
             "id": 10,
             "name": "VfB Stuttgart",
@@ -5074,18 +5198,18 @@
             "tla": "VFB",
             "crest": "https://crests.football-data.org/10.png"
           },
-          "playedGames": 11,
+          "playedGames": 12,
           "form": null,
           "won": 4,
           "draw": 2,
-          "lost": 5,
+          "lost": 6,
           "points": 14,
-          "goalsFor": 17,
-          "goalsAgainst": 17,
-          "goalDifference": 0
+          "goalsFor": 19,
+          "goalsAgainst": 22,
+          "goalDifference": -3
         },
         {
-          "position": 12,
+          "position": 13,
           "team": {
             "id": 1,
             "name": "1. FC Köln",
@@ -5104,7 +5228,7 @@
           "goalDifference": -1
         },
         {
-          "position": 12,
+          "position": 13,
           "team": {
             "id": 29,
             "name": "SC Paderborn 07",
@@ -5123,7 +5247,7 @@
           "goalDifference": -1
         },
         {
-          "position": 14,
+          "position": 15,
           "team": {
             "id": 2,
             "name": "TSG 1899 Hoffenheim",
@@ -5142,25 +5266,6 @@
           "goalDifference": -6
         },
         {
-          "position": 15,
-          "team": {
-            "id": 719,
-            "name": "SV 07 Elversberg",
-            "shortName": "Elversberg",
-            "tla": "ELV",
-            "crest": "https://crests.football-data.org/719.png"
-          },
-          "playedGames": 11,
-          "form": null,
-          "won": 4,
-          "draw": 1,
-          "lost": 6,
-          "points": 13,
-          "goalsFor": 17,
-          "goalsAgainst": 24,
-          "goalDifference": -7
-        },
-        {
           "position": 16,
           "team": {
             "id": 6,
@@ -5169,15 +5274,15 @@
             "tla": "S04",
             "crest": "https://crests.football-data.org/6.png"
           },
-          "playedGames": 11,
+          "playedGames": 12,
           "form": null,
           "won": 1,
           "draw": 4,
-          "lost": 6,
+          "lost": 7,
           "points": 7,
           "goalsFor": 6,
-          "goalsAgainst": 19,
-          "goalDifference": -13
+          "goalsAgainst": 20,
+          "goalDifference": -14
         },
         {
           "position": 17,
@@ -5276,6 +5381,25 @@
         {
           "position": 3,
           "team": {
+            "id": 523,
+            "name": "Olympique Lyonnais",
+            "shortName": "Olympique Lyon",
+            "tla": "LYO",
+            "crest": "https://crests.football-data.org/523.png"
+          },
+          "playedGames": 13,
+          "form": null,
+          "won": 7,
+          "draw": 2,
+          "lost": 4,
+          "points": 23,
+          "goalsFor": 19,
+          "goalsAgainst": 13,
+          "goalDifference": 6
+        },
+        {
+          "position": 4,
+          "team": {
             "id": 548,
             "name": "AS Monaco FC",
             "shortName": "Monaco",
@@ -5293,7 +5417,7 @@
           "goalDifference": 5
         },
         {
-          "position": 4,
+          "position": 5,
           "team": {
             "id": 521,
             "name": "Lille OSC",
@@ -5312,7 +5436,7 @@
           "goalDifference": 5
         },
         {
-          "position": 5,
+          "position": 6,
           "team": {
             "id": 516,
             "name": "Olympique de Marseille",
@@ -5331,7 +5455,7 @@
           "goalDifference": 9
         },
         {
-          "position": 6,
+          "position": 7,
           "team": {
             "id": 512,
             "name": "Stade Brestois 29",
@@ -5339,18 +5463,18 @@
             "tla": "BRE",
             "crest": "https://crests.football-data.org/512.png"
           },
-          "playedGames": 12,
+          "playedGames": 13,
           "form": null,
           "won": 6,
           "draw": 3,
-          "lost": 3,
+          "lost": 4,
           "points": 21,
-          "goalsFor": 20,
-          "goalsAgainst": 12,
-          "goalDifference": 8
+          "goalsFor": 23,
+          "goalsAgainst": 16,
+          "goalDifference": 7
         },
         {
-          "position": 7,
+          "position": 8,
           "team": {
             "id": 522,
             "name": "OGC Nice",
@@ -5369,26 +5493,26 @@
           "goalDifference": 5
         },
         {
-          "position": 8,
+          "position": 9,
           "team": {
-            "id": 523,
-            "name": "Olympique Lyonnais",
-            "shortName": "Olympique Lyon",
-            "tla": "LYO",
-            "crest": "https://crests.football-data.org/523.png"
+            "id": 529,
+            "name": "Stade Rennais FC 1901",
+            "shortName": "Stade Rennais",
+            "tla": "REN",
+            "crest": "https://crests.football-data.org/529.png"
           },
-          "playedGames": 12,
+          "playedGames": 13,
           "form": null,
           "won": 6,
           "draw": 2,
-          "lost": 4,
+          "lost": 5,
           "points": 20,
-          "goalsFor": 17,
-          "goalsAgainst": 12,
-          "goalDifference": 5
+          "goalsFor": 28,
+          "goalsAgainst": 28,
+          "goalDifference": 0
         },
         {
-          "position": 9,
+          "position": 10,
           "team": {
             "id": 525,
             "name": "FC Lorient",
@@ -5407,7 +5531,7 @@
           "goalDifference": 1
         },
         {
-          "position": 10,
+          "position": 11,
           "team": {
             "id": 546,
             "name": "Racing Club de Lens",
@@ -5426,7 +5550,7 @@
           "goalDifference": 4
         },
         {
-          "position": 11,
+          "position": 12,
           "team": {
             "id": 511,
             "name": "Toulouse FC",
@@ -5443,25 +5567,6 @@
           "goalsFor": 19,
           "goalsAgainst": 19,
           "goalDifference": 0
-        },
-        {
-          "position": 12,
-          "team": {
-            "id": 529,
-            "name": "Stade Rennais FC 1901",
-            "shortName": "Stade Rennais",
-            "tla": "REN",
-            "crest": "https://crests.football-data.org/529.png"
-          },
-          "playedGames": 12,
-          "form": null,
-          "won": 5,
-          "draw": 2,
-          "lost": 5,
-          "points": 17,
-          "goalsFor": 24,
-          "goalsAgainst": 25,
-          "goalDifference": -1
         },
         {
           "position": 13,
@@ -5529,15 +5634,15 @@
             "tla": "ETR",
             "crest": "https://crests.football-data.org/531.png"
           },
-          "playedGames": 12,
+          "playedGames": 13,
           "form": null,
           "won": 3,
           "draw": 2,
-          "lost": 7,
+          "lost": 8,
           "points": 11,
-          "goalsFor": 11,
-          "goalsAgainst": 22,
-          "goalDifference": -11
+          "goalsFor": 12,
+          "goalsAgainst": 24,
+          "goalDifference": -12
         },
         {
           "position": 17,
