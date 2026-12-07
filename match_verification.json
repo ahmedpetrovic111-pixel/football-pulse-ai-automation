@@ -2,8 +2,8 @@
   "verification": "7.SPORT Match Verification",
   "primary_source": "Football-Data.org",
   "automated_secondary_source": null,
-  "generated_at": "2026-12-07T01:13:41.713081+00:00",
-  "fixtures_updated_at": "2026-12-07T00:58:52.053328+00:00",
+  "generated_at": "2026-12-07T09:52:46.406557+00:00",
+  "fixtures_updated_at": "2026-12-07T09:30:23.482456+00:00",
   "checked_matches": 67,
   "finished_matches": 45,
   "counts": {
@@ -798,19 +798,6 @@
       "issues": []
     },
     {
-      "football_data_match_id": 575418,
-      "date_utc": "2026-12-08T20:00:00Z",
-      "competition": "UEFA Champions League",
-      "competition_code": "CL",
-      "home": "Napoli",
-      "away": "Club Brugge",
-      "status_from_primary_source": "TIMED",
-      "full_time_score": null,
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
-      "issues": []
-    },
-    {
       "football_data_match_id": 575420,
       "date_utc": "2026-12-08T20:00:00Z",
       "competition": "UEFA Champions League",
@@ -830,6 +817,19 @@
       "competition_code": "CL",
       "home": "Aston Villa",
       "away": "PSG",
+      "status_from_primary_source": "TIMED",
+      "full_time_score": null,
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "NOT_APPLICABLE",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 575418,
+      "date_utc": "2026-12-08T20:00:00Z",
+      "competition": "UEFA Champions League",
+      "competition_code": "CL",
+      "home": "Napoli",
+      "away": "Club Brugge",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
