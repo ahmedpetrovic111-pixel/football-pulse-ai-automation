@@ -1,7 +1,7 @@
 {
   "provider": "football-data.org",
   "attribution": "Football data provided by the Football-Data.org API",
-  "updatedAt": "2026-12-09T05:13:28.827598+00:00",
+  "updatedAt": "2026-12-09T19:12:53.046594+00:00",
   "dateFrom": "2026-12-06",
   "dateTo": "2026-12-12",
   "competitions": {
@@ -1431,6 +1431,72 @@
         "currentMatchday": 6,
         "winner": null
       },
+      "id": 575419,
+      "utcDate": "2026-12-08T20:00:00Z",
+      "status": "FINISHED",
+      "matchday": 6,
+      "stage": "LEAGUE_STAGE",
+      "group": null,
+      "lastUpdated": "2026-12-09T00:20:32Z",
+      "homeTeam": {
+        "id": 100,
+        "name": "AS Roma",
+        "shortName": "Roma",
+        "tla": "ROM",
+        "crest": "https://crests.football-data.org/100.png"
+      },
+      "awayTeam": {
+        "id": 498,
+        "name": "Sporting Clube de Portugal",
+        "shortName": "Sporting CP",
+        "tla": "SPO",
+        "crest": "https://crests.football-data.org/498.png"
+      },
+      "score": {
+        "winner": "DRAW",
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": 0,
+          "away": 0
+        },
+        "halfTime": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      "odds": {
+        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+      },
+      "referees": [
+        {
+          "id": 37278,
+          "name": "István Kovács",
+          "type": "REFEREE",
+          "nationality": "Romania"
+        }
+      ]
+    },
+    {
+      "area": {
+        "id": 2077,
+        "name": "Europe",
+        "code": "EUR",
+        "flag": "https://crests.football-data.org/EUR.svg"
+      },
+      "competition": {
+        "id": 2001,
+        "name": "UEFA Champions League",
+        "code": "CL",
+        "type": "CUP",
+        "emblem": "https://crests.football-data.org/CL.png"
+      },
+      "season": {
+        "id": 2557,
+        "startDate": "2026-09-08",
+        "endDate": "2027-01-27",
+        "currentMatchday": 6,
+        "winner": null
+      },
       "id": 575415,
       "utcDate": "2026-12-08T20:00:00Z",
       "status": "FINISHED",
@@ -1605,72 +1671,6 @@
           "name": "Goga Kikacheishvili",
           "type": "REFEREE",
           "nationality": "Georgia"
-        }
-      ]
-    },
-    {
-      "area": {
-        "id": 2077,
-        "name": "Europe",
-        "code": "EUR",
-        "flag": "https://crests.football-data.org/EUR.svg"
-      },
-      "competition": {
-        "id": 2001,
-        "name": "UEFA Champions League",
-        "code": "CL",
-        "type": "CUP",
-        "emblem": "https://crests.football-data.org/CL.png"
-      },
-      "season": {
-        "id": 2557,
-        "startDate": "2026-09-08",
-        "endDate": "2027-01-27",
-        "currentMatchday": 6,
-        "winner": null
-      },
-      "id": 575419,
-      "utcDate": "2026-12-08T20:00:00Z",
-      "status": "FINISHED",
-      "matchday": 6,
-      "stage": "LEAGUE_STAGE",
-      "group": null,
-      "lastUpdated": "2026-12-09T00:20:32Z",
-      "homeTeam": {
-        "id": 100,
-        "name": "AS Roma",
-        "shortName": "Roma",
-        "tla": "ROM",
-        "crest": "https://crests.football-data.org/100.png"
-      },
-      "awayTeam": {
-        "id": 498,
-        "name": "Sporting Clube de Portugal",
-        "shortName": "Sporting CP",
-        "tla": "SPO",
-        "crest": "https://crests.football-data.org/498.png"
-      },
-      "score": {
-        "winner": "DRAW",
-        "duration": "REGULAR",
-        "fullTime": {
-          "home": 0,
-          "away": 0
-        },
-        "halfTime": {
-          "home": 0,
-          "away": 0
-        }
-      },
-      "odds": {
-        "msg": "Activate Odds-Package in User-Panel to retrieve odds."
-      },
-      "referees": [
-        {
-          "id": 37278,
-          "name": "István Kovács",
-          "type": "REFEREE",
-          "nationality": "Romania"
         }
       ]
     },
@@ -1895,11 +1895,11 @@
       },
       "id": 575423,
       "utcDate": "2026-12-09T17:45:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-09T01:32:00Z",
+      "lastUpdated": "2026-12-09T19:12:42Z",
       "homeTeam": {
         "id": 7509,
         "name": "ŠK Slovan Bratislava",
@@ -1915,21 +1915,28 @@
         "crest": "https://crests.football-data.org/1887.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 3
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 1
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 43943,
+          "name": "Tobias Stieler",
+          "type": "REFEREE",
+          "nationality": "Germany"
+        }
+      ]
     },
     {
       "area": {
@@ -1954,11 +1961,11 @@
       },
       "id": 575422,
       "utcDate": "2026-12-09T17:45:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 6,
       "stage": "LEAGUE_STAGE",
       "group": null,
-      "lastUpdated": "2026-12-09T01:32:00Z",
+      "lastUpdated": "2026-12-09T19:12:42Z",
       "homeTeam": {
         "id": 90,
         "name": "Real Betis Balompié",
@@ -1974,21 +1981,28 @@
         "crest": "https://crests.football-data.org/7397.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 43918,
+          "name": "François Letexier",
+          "type": "REFEREE",
+          "nationality": "France"
+        }
+      ]
     },
     {
       "area": {
@@ -2013,11 +2027,11 @@
       },
       "id": 564698,
       "utcDate": "2026-12-09T19:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 8,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-09T00:20:33Z",
+      "lastUpdated": "2026-12-09T19:12:11Z",
       "homeTeam": {
         "id": 87,
         "name": "Rayo Vallecano de Madrid",
@@ -2113,7 +2127,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 38806,
+          "name": "João Pinheiro",
+          "type": "REFEREE",
+          "nationality": "Portugal"
+        }
+      ]
     },
     {
       "area": {
@@ -2172,7 +2193,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11605,
+          "name": "Michael Oliver",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -2231,7 +2259,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 43858,
+          "name": "Serdar Gözübüyük",
+          "type": "REFEREE",
+          "nationality": "Netherlands"
+        }
+      ]
     },
     {
       "area": {
@@ -2290,7 +2325,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 43899,
+          "name": "Danny Makkelie",
+          "type": "REFEREE",
+          "nationality": "Netherlands"
+        }
+      ]
     },
     {
       "area": {
@@ -2349,7 +2391,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 15824,
+          "name": "Sven Jablonski",
+          "type": "REFEREE",
+          "nationality": "Germany"
+        }
+      ]
     },
     {
       "area": {
@@ -2408,7 +2457,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 43952,
+          "name": "Donatas Rumšas",
+          "type": "REFEREE",
+          "nationality": "Lithuania"
+        }
+      ]
     },
     {
       "area": {
@@ -2467,7 +2523,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 214424,
+          "name": "Halil Meler",
+          "type": "REFEREE",
+          "nationality": "Turkey"
+        }
+      ]
     },
     {
       "area": {
@@ -3263,12 +3326,12 @@
             "tla": "ATH",
             "crest": "https://crests.football-data.org/77.png"
           },
-          "playedGames": 14,
+          "playedGames": 15,
           "form": null,
           "won": 5,
-          "draw": 5,
+          "draw": 6,
           "lost": 4,
-          "points": 20,
+          "points": 21,
           "goalsFor": 20,
           "goalsAgainst": 16,
           "goalDifference": 4
@@ -3314,6 +3377,25 @@
         {
           "position": 11,
           "team": {
+            "id": 87,
+            "name": "Rayo Vallecano de Madrid",
+            "shortName": "Rayo Vallecano",
+            "tla": "RAY",
+            "crest": "https://crests.football-data.org/87.png"
+          },
+          "playedGames": 15,
+          "form": null,
+          "won": 5,
+          "draw": 4,
+          "lost": 6,
+          "points": 19,
+          "goalsFor": 18,
+          "goalsAgainst": 23,
+          "goalDifference": -5
+        },
+        {
+          "position": 12,
+          "team": {
             "id": 79,
             "name": "CA Osasuna",
             "shortName": "Osasuna",
@@ -3331,7 +3413,7 @@
           "goalDifference": -8
         },
         {
-          "position": 12,
+          "position": 13,
           "team": {
             "id": 560,
             "name": "RC Deportivo La Coruña",
@@ -3348,25 +3430,6 @@
           "goalsFor": 19,
           "goalsAgainst": 23,
           "goalDifference": -4
-        },
-        {
-          "position": 13,
-          "team": {
-            "id": 87,
-            "name": "Rayo Vallecano de Madrid",
-            "shortName": "Rayo Vallecano",
-            "tla": "RAY",
-            "crest": "https://crests.football-data.org/87.png"
-          },
-          "playedGames": 14,
-          "form": null,
-          "won": 5,
-          "draw": 3,
-          "lost": 6,
-          "points": 18,
-          "goalsFor": 18,
-          "goalsAgainst": 23,
-          "goalDifference": -5
         },
         {
           "position": 14,
@@ -4273,7 +4336,7 @@
         "id": 2497,
         "startDate": "2026-08-22",
         "endDate": "2027-05-29",
-        "currentMatchday": 13,
+        "currentMatchday": 14,
         "winner": null
       },
       "table": [
