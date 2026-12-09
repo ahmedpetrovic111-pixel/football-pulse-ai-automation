@@ -1,7 +1,7 @@
 {
   "site": "7.SPORT",
-  "updated_at": "2026-12-05T21:07:55.274992+00:00",
-  "total": 9,
+  "updated_at": "2026-12-09T19:13:41.076025+00:00",
+  "total": 11,
   "articles": [
     {
       "id": "community-liverpool-sunderland-20261202",
@@ -378,6 +378,92 @@
         "lead": "Augsburg mengalahkan 1. FC Köln dengan skor akhir 2-0.",
         "paragraphs": [
           "Hasil akhir 2-0 memastikan kemenangan Augsburg."
+        ]
+      },
+      "attribution": {
+        "brand": "Football-Data.org · OpenLigaDB",
+        "text": "Fakta hasil pertandingan berasal dari Football-Data.org dan dicocokkan dengan data OpenLigaDB (ODbL 1.0). Naskah disusun mandiri oleh redaksi 7.SPORT; tidak menyalin artikel atau menggunakan foto pihak lain.",
+        "url": "https://www.openligadb.de/"
+      },
+      "attribution_required": true,
+      "license_source": "Independently written match-result summary; no third-party article text, image or logo used."
+    },
+    {
+      "id": "football-data-560675",
+      "fixture_match_id": "560675",
+      "title": "Sunderland Menang 0-1 atas Newcastle",
+      "source_title": "Hasil Newcastle vs Sunderland",
+      "summary": "Sunderland mengalahkan Newcastle dengan skor akhir 0-1.",
+      "related_clubs": [
+        {
+          "name": "Newcastle",
+          "slug": "newcastle"
+        },
+        {
+          "name": "Sunderland",
+          "slug": "sunderland"
+        }
+      ],
+      "category": "Premier League",
+      "source": "Football-Data.org · OpenLigaDB",
+      "source_url": "https://www.football-data.org/",
+      "published_at": "2026-12-09T19:13:31.049348+00:00",
+      "match_date": "2026-12-06T14:00:00Z",
+      "image_url": "",
+      "image_credit": "",
+      "image_page_url": "",
+      "language": "id",
+      "source_language": "id",
+      "status": "published",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Sunderland Menang 0-1 atas Newcastle",
+        "lead": "Sunderland mengalahkan Newcastle dengan skor akhir 0-1.",
+        "paragraphs": [
+          "Hasil akhir 0-1 memastikan kemenangan Sunderland."
+        ]
+      },
+      "attribution": {
+        "brand": "Football-Data.org · OpenLigaDB",
+        "text": "Fakta hasil pertandingan berasal dari Football-Data.org dan dicocokkan dengan data OpenLigaDB (ODbL 1.0). Naskah disusun mandiri oleh redaksi 7.SPORT; tidak menyalin artikel atau menggunakan foto pihak lain.",
+        "url": "https://www.openligadb.de/"
+      },
+      "attribution_required": true,
+      "license_source": "Independently written match-result summary; no third-party article text, image or logo used."
+    },
+    {
+      "id": "football-data-560681",
+      "fixture_match_id": "560681",
+      "title": "Everton vs Fulham Berakhir Imbang 2-2",
+      "source_title": "Hasil Everton vs Fulham",
+      "summary": "Pertandingan Premier League antara Everton dan Fulham berakhir dengan skor akhir 2-2.",
+      "related_clubs": [
+        {
+          "name": "Everton",
+          "slug": "everton"
+        },
+        {
+          "name": "Fulham",
+          "slug": "fulham"
+        }
+      ],
+      "category": "Premier League",
+      "source": "Football-Data.org · OpenLigaDB",
+      "source_url": "https://www.football-data.org/",
+      "published_at": "2026-12-09T19:13:33.075373+00:00",
+      "match_date": "2026-12-06T14:00:00Z",
+      "image_url": "",
+      "image_credit": "",
+      "image_page_url": "",
+      "language": "id",
+      "source_language": "id",
+      "status": "published",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Everton vs Fulham Berakhir Imbang 2-2",
+        "lead": "Pertandingan Premier League antara Everton dan Fulham berakhir dengan skor akhir 2-2.",
+        "paragraphs": [
+          "Kedua tim berbagi poin setelah hasil imbang."
         ]
       },
       "attribution": {
