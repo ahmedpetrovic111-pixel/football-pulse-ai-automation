@@ -2,416 +2,16 @@
   "verification": "7.SPORT Match Verification",
   "primary_source": "Football-Data.org",
   "automated_secondary_source": null,
-  "generated_at": "2026-12-08T22:25:25.509456+00:00",
-  "fixtures_updated_at": "2026-12-08T20:40:37.287429+00:00",
-  "checked_matches": 63,
-  "finished_matches": 46,
+  "generated_at": "2026-12-09T07:11:09.574509+00:00",
+  "fixtures_updated_at": "2026-12-09T05:13:28.827598+00:00",
+  "checked_matches": 42,
+  "finished_matches": 28,
   "counts": {
-    "DATA_INTEGRITY_OK": 63,
+    "DATA_INTEGRITY_OK": 42,
     "DATA_INTEGRITY_ISSUE": 0,
-    "PENDING_MANUAL_CHECK": 46
+    "PENDING_MANUAL_CHECK": 28
   },
   "matches": [
-    {
-      "football_data_match_id": 560676,
-      "date_utc": "2026-12-05T12:30:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Chelsea",
-      "away": "Liverpool",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 3,
-        "away": 0
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 564772,
-      "date_utc": "2026-12-05T13:00:00Z",
-      "competition": "Primera Division",
-      "competition_code": "PD",
-      "home": "Santander",
-      "away": "Deportivo",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 1,
-        "away": 2
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 558507,
-      "date_utc": "2026-12-05T14:00:00Z",
-      "competition": "Serie A",
-      "competition_code": "SA",
-      "home": "Monza",
-      "away": "Como 1907",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 2,
-        "away": 0
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 565881,
-      "date_utc": "2026-12-05T14:30:00Z",
-      "competition": "Bundesliga",
-      "competition_code": "BL1",
-      "home": "Freiburg",
-      "away": "Hoffenheim",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 1,
-        "away": 1
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 565877,
-      "date_utc": "2026-12-05T14:30:00Z",
-      "competition": "Bundesliga",
-      "competition_code": "BL1",
-      "home": "Leverkusen",
-      "away": "M'gladbach",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 3,
-        "away": 1
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 565879,
-      "date_utc": "2026-12-05T14:30:00Z",
-      "competition": "Bundesliga",
-      "competition_code": "BL1",
-      "home": "RB Leipzig",
-      "away": "Mainz",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 1,
-        "away": 3
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 565875,
-      "date_utc": "2026-12-05T14:30:00Z",
-      "competition": "Bundesliga",
-      "competition_code": "BL1",
-      "home": "Union Berlin",
-      "away": "HSV",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 1,
-        "away": 2
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 565883,
-      "date_utc": "2026-12-05T14:30:00Z",
-      "competition": "Bundesliga",
-      "competition_code": "BL1",
-      "home": "Augsburg",
-      "away": "1. FC Köln",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 2,
-        "away": 0
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 560679,
-      "date_utc": "2026-12-05T15:00:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Aston Villa",
-      "away": "Crystal Palace",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 3,
-        "away": 3
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 560678,
-      "date_utc": "2026-12-05T15:00:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Bournemouth",
-      "away": "Hull City",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 0,
-        "away": 2
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 560674,
-      "date_utc": "2026-12-05T15:00:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Leeds United",
-      "away": "Ipswich Town",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 2,
-        "away": 1
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 564777,
-      "date_utc": "2026-12-05T15:15:00Z",
-      "competition": "Primera Division",
-      "competition_code": "PD",
-      "home": "Rayo Vallecano",
-      "away": "Levante",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 2,
-        "away": 1
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 559606,
-      "date_utc": "2026-12-05T16:15:00Z",
-      "competition": "Ligue 1",
-      "competition_code": "FL1",
-      "home": "Lille",
-      "away": "Auxerre",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 1,
-        "away": 1
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 560673,
-      "date_utc": "2026-12-05T16:35:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Man United",
-      "away": "Coventry City",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 3,
-        "away": 1
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 558501,
-      "date_utc": "2026-12-05T17:00:00Z",
-      "competition": "Serie A",
-      "competition_code": "SA",
-      "home": "Frosinone",
-      "away": "Inter",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 4,
-        "away": 4
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 564776,
-      "date_utc": "2026-12-05T17:30:00Z",
-      "competition": "Primera Division",
-      "competition_code": "PD",
-      "home": "Villarreal",
-      "away": "Real Sociedad",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 3,
-        "away": 1
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 565878,
-      "date_utc": "2026-12-05T17:30:00Z",
-      "competition": "Bundesliga",
-      "competition_code": "BL1",
-      "home": "Frankfurt",
-      "away": "Bremen",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 2,
-        "away": 1
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 560680,
-      "date_utc": "2026-12-05T17:30:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Nottingham",
-      "away": "Brighton Hove",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 0,
-        "away": 0
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 559610,
-      "date_utc": "2026-12-05T19:45:00Z",
-      "competition": "Ligue 1",
-      "competition_code": "FL1",
-      "home": "Strasbourg",
-      "away": "Lorient",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 0,
-        "away": 2
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 559605,
-      "date_utc": "2026-12-05T19:45:00Z",
-      "competition": "Ligue 1",
-      "competition_code": "FL1",
-      "home": "RC Lens",
-      "away": "Le Havre",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 0,
-        "away": 1
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 559604,
-      "date_utc": "2026-12-05T19:45:00Z",
-      "competition": "Ligue 1",
-      "competition_code": "FL1",
-      "home": "Monaco",
-      "away": "Angers SCO",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 2,
-        "away": 1
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 559611,
-      "date_utc": "2026-12-05T19:45:00Z",
-      "competition": "Ligue 1",
-      "competition_code": "FL1",
-      "home": "Paris FC",
-      "away": "Le Mans",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 0,
-        "away": 0
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 558508,
-      "date_utc": "2026-12-05T19:45:00Z",
-      "competition": "Serie A",
-      "competition_code": "SA",
-      "home": "Napoli",
-      "away": "Lecce",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 0,
-        "away": 1
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 560677,
-      "date_utc": "2026-12-05T20:00:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Brentford",
-      "away": "Man City",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 1,
-        "away": 1
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 564773,
-      "date_utc": "2026-12-05T20:00:00Z",
-      "competition": "Primera Division",
-      "competition_code": "PD",
-      "home": "Barça",
-      "away": "Celta",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 4,
-        "away": 1
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
     {
       "football_data_match_id": 558499,
       "date_utc": "2026-12-06T11:30:00Z",
@@ -445,15 +45,15 @@
       "issues": []
     },
     {
-      "football_data_match_id": 559603,
+      "football_data_match_id": 558504,
       "date_utc": "2026-12-06T14:00:00Z",
-      "competition": "Ligue 1",
-      "competition_code": "FL1",
-      "home": "Troyes",
-      "away": "Olympique Lyon",
+      "competition": "Serie A",
+      "competition_code": "SA",
+      "home": "Lazio",
+      "away": "Atalanta",
       "status_from_primary_source": "FINISHED",
       "full_time_score": {
-        "home": 1,
+        "home": 2,
         "away": 2
       },
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -493,15 +93,15 @@
       "issues": []
     },
     {
-      "football_data_match_id": 558504,
+      "football_data_match_id": 559603,
       "date_utc": "2026-12-06T14:00:00Z",
-      "competition": "Serie A",
-      "competition_code": "SA",
-      "home": "Lazio",
-      "away": "Atalanta",
+      "competition": "Ligue 1",
+      "competition_code": "FL1",
+      "home": "Troyes",
+      "away": "Olympique Lyon",
       "status_from_primary_source": "FINISHED",
       "full_time_score": {
-        "home": 2,
+        "home": 1,
         "away": 2
       },
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -621,12 +221,12 @@
       "issues": []
     },
     {
-      "football_data_match_id": 558505,
+      "football_data_match_id": 559607,
       "date_utc": "2026-12-06T19:45:00Z",
-      "competition": "Serie A",
-      "competition_code": "SA",
-      "home": "Milan",
-      "away": "Parma",
+      "competition": "Ligue 1",
+      "competition_code": "FL1",
+      "home": "Marseille",
+      "away": "Nice",
       "status_from_primary_source": "FINISHED",
       "full_time_score": {
         "home": 1,
@@ -637,12 +237,12 @@
       "issues": []
     },
     {
-      "football_data_match_id": 559607,
+      "football_data_match_id": 558505,
       "date_utc": "2026-12-06T19:45:00Z",
-      "competition": "Ligue 1",
-      "competition_code": "FL1",
-      "home": "Marseille",
-      "away": "Nice",
+      "competition": "Serie A",
+      "competition_code": "SA",
+      "home": "Milan",
+      "away": "Parma",
       "status_from_primary_source": "FINISHED",
       "full_time_score": {
         "home": 1,
@@ -717,22 +317,6 @@
       "issues": []
     },
     {
-      "football_data_match_id": 575414,
-      "date_utc": "2026-12-08T17:45:00Z",
-      "competition": "UEFA Champions League",
-      "competition_code": "CL",
-      "home": "Viking",
-      "away": "Feyenoord",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 3,
-        "away": 2
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
       "football_data_match_id": 575413,
       "date_utc": "2026-12-08T17:45:00Z",
       "competition": "UEFA Champions League",
@@ -749,81 +333,19 @@
       "issues": []
     },
     {
-      "football_data_match_id": 575416,
-      "date_utc": "2026-12-08T20:00:00Z",
+      "football_data_match_id": 575414,
+      "date_utc": "2026-12-08T17:45:00Z",
       "competition": "UEFA Champions League",
       "competition_code": "CL",
-      "home": "Aston Villa",
-      "away": "PSG",
-      "status_from_primary_source": "IN_PLAY",
-      "full_time_score": null,
+      "home": "Viking",
+      "away": "Feyenoord",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 3,
+        "away": 2
+      },
       "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 575418,
-      "date_utc": "2026-12-08T20:00:00Z",
-      "competition": "UEFA Champions League",
-      "competition_code": "CL",
-      "home": "Napoli",
-      "away": "Club Brugge",
-      "status_from_primary_source": "IN_PLAY",
-      "full_time_score": null,
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 575420,
-      "date_utc": "2026-12-08T20:00:00Z",
-      "competition": "UEFA Champions League",
-      "competition_code": "CL",
-      "home": "Man United",
-      "away": "RB Leipzig",
-      "status_from_primary_source": "IN_PLAY",
-      "full_time_score": null,
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 575421,
-      "date_utc": "2026-12-08T20:00:00Z",
-      "competition": "UEFA Champions League",
-      "competition_code": "CL",
-      "home": "PAE AEK",
-      "away": "Galatasaray",
-      "status_from_primary_source": "IN_PLAY",
-      "full_time_score": null,
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 575417,
-      "date_utc": "2026-12-08T20:00:00Z",
-      "competition": "UEFA Champions League",
-      "competition_code": "CL",
-      "home": "Bayern",
-      "away": "Slavia Praha",
-      "status_from_primary_source": "IN_PLAY",
-      "full_time_score": null,
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 575419,
-      "date_utc": "2026-12-08T20:00:00Z",
-      "competition": "UEFA Champions League",
-      "competition_code": "CL",
-      "home": "Roma",
-      "away": "Sporting CP",
-      "status_from_primary_source": "IN_PLAY",
-      "full_time_score": null,
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
       "issues": []
     },
     {
@@ -833,7 +355,119 @@
       "competition_code": "CL",
       "home": "Barça",
       "away": "Man City",
-      "status_from_primary_source": "IN_PLAY",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 2,
+        "away": 1
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 575421,
+      "date_utc": "2026-12-08T20:00:00Z",
+      "competition": "UEFA Champions League",
+      "competition_code": "CL",
+      "home": "PAE AEK",
+      "away": "Galatasaray",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 3,
+        "away": 3
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 575417,
+      "date_utc": "2026-12-08T20:00:00Z",
+      "competition": "UEFA Champions League",
+      "competition_code": "CL",
+      "home": "Bayern",
+      "away": "Slavia Praha",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 3,
+        "away": 5
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 575419,
+      "date_utc": "2026-12-08T20:00:00Z",
+      "competition": "UEFA Champions League",
+      "competition_code": "CL",
+      "home": "Roma",
+      "away": "Sporting CP",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 0,
+        "away": 0
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 575420,
+      "date_utc": "2026-12-08T20:00:00Z",
+      "competition": "UEFA Champions League",
+      "competition_code": "CL",
+      "home": "Man United",
+      "away": "RB Leipzig",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 1,
+        "away": 1
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 575416,
+      "date_utc": "2026-12-08T20:00:00Z",
+      "competition": "UEFA Champions League",
+      "competition_code": "CL",
+      "home": "Aston Villa",
+      "away": "PSG",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 1,
+        "away": 1
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 575418,
+      "date_utc": "2026-12-08T20:00:00Z",
+      "competition": "UEFA Champions League",
+      "competition_code": "CL",
+      "home": "Napoli",
+      "away": "Club Brugge",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 2,
+        "away": 1
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 575423,
+      "date_utc": "2026-12-09T17:45:00Z",
+      "competition": "UEFA Champions League",
+      "competition_code": "CL",
+      "home": "Sl. Bratislava",
+      "away": "Shaktar",
+      "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
       "external_confirmation": "NOT_APPLICABLE",
@@ -853,12 +487,12 @@
       "issues": []
     },
     {
-      "football_data_match_id": 575423,
-      "date_utc": "2026-12-09T17:45:00Z",
-      "competition": "UEFA Champions League",
-      "competition_code": "CL",
-      "home": "Sl. Bratislava",
-      "away": "Shaktar",
+      "football_data_match_id": 564698,
+      "date_utc": "2026-12-09T19:00:00Z",
+      "competition": "Primera Division",
+      "competition_code": "PD",
+      "home": "Rayo Vallecano",
+      "away": "Athletic",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -866,12 +500,51 @@
       "issues": []
     },
     {
-      "football_data_match_id": 564698,
-      "date_utc": "2026-12-09T19:00:00Z",
-      "competition": "Primera Division",
-      "competition_code": "PD",
-      "home": "Rayo Vallecano",
-      "away": "Athletic",
+      "football_data_match_id": 575317,
+      "date_utc": "2026-12-09T20:00:00Z",
+      "competition": "UEFA Champions League",
+      "competition_code": "CL",
+      "home": "LASK",
+      "away": "Fenerbahçe",
+      "status_from_primary_source": "TIMED",
+      "full_time_score": null,
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "NOT_APPLICABLE",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 575286,
+      "date_utc": "2026-12-09T20:00:00Z",
+      "competition": "UEFA Champions League",
+      "competition_code": "CL",
+      "home": "Dortmund",
+      "away": "Inter",
+      "status_from_primary_source": "TIMED",
+      "full_time_score": null,
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "NOT_APPLICABLE",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 575295,
+      "date_utc": "2026-12-09T20:00:00Z",
+      "competition": "UEFA Champions League",
+      "competition_code": "CL",
+      "home": "Liverpool",
+      "away": "Porto",
+      "status_from_primary_source": "TIMED",
+      "full_time_score": null,
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "NOT_APPLICABLE",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 575315,
+      "date_utc": "2026-12-09T20:00:00Z",
+      "competition": "UEFA Champions League",
+      "competition_code": "CL",
+      "home": "RC Lens",
+      "away": "Bodø/Glimt",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -918,12 +591,12 @@
       "issues": []
     },
     {
-      "football_data_match_id": 575315,
-      "date_utc": "2026-12-09T20:00:00Z",
-      "competition": "UEFA Champions League",
-      "competition_code": "CL",
-      "home": "RC Lens",
-      "away": "Bodø/Glimt",
+      "football_data_match_id": 565888,
+      "date_utc": "2026-12-11T19:30:00Z",
+      "competition": "Bundesliga",
+      "competition_code": "BL1",
+      "home": "HSV",
+      "away": "Schalke",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -931,12 +604,12 @@
       "issues": []
     },
     {
-      "football_data_match_id": 575317,
-      "date_utc": "2026-12-09T20:00:00Z",
-      "competition": "UEFA Champions League",
-      "competition_code": "CL",
-      "home": "LASK",
-      "away": "Fenerbahçe",
+      "football_data_match_id": 558491,
+      "date_utc": "2026-12-11T19:45:00Z",
+      "competition": "Serie A",
+      "competition_code": "SA",
+      "home": "Udinese",
+      "away": "Frosinone",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -944,12 +617,12 @@
       "issues": []
     },
     {
-      "football_data_match_id": 575286,
-      "date_utc": "2026-12-09T20:00:00Z",
-      "competition": "UEFA Champions League",
-      "competition_code": "CL",
-      "home": "Dortmund",
-      "away": "Inter",
+      "football_data_match_id": 559602,
+      "date_utc": "2026-12-11T19:45:00Z",
+      "competition": "Ligue 1",
+      "competition_code": "FL1",
+      "home": "Auxerre",
+      "away": "Toulouse",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -957,12 +630,12 @@
       "issues": []
     },
     {
-      "football_data_match_id": 575295,
-      "date_utc": "2026-12-09T20:00:00Z",
-      "competition": "UEFA Champions League",
-      "competition_code": "CL",
-      "home": "Liverpool",
-      "away": "Porto",
+      "football_data_match_id": 564783,
+      "date_utc": "2026-12-11T20:00:00Z",
+      "competition": "Primera Division",
+      "competition_code": "PD",
+      "home": "Elche",
+      "away": "Sevilla FC",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
