@@ -1,7 +1,7 @@
 {
   "site": "7.SPORT",
-  "updated_at": "2026-12-09T19:13:41.076025+00:00",
-  "total": 11,
+  "updated_at": "2026-12-13T00:45:16.530977+00:00",
+  "total": 14,
   "articles": [
     {
       "id": "community-liverpool-sunderland-20261202",
@@ -464,6 +464,135 @@
         "lead": "Pertandingan Premier League antara Everton dan Fulham berakhir dengan skor akhir 2-2.",
         "paragraphs": [
           "Kedua tim berbagi poin setelah hasil imbang."
+        ]
+      },
+      "attribution": {
+        "brand": "Football-Data.org · OpenLigaDB",
+        "text": "Fakta hasil pertandingan berasal dari Football-Data.org dan dicocokkan dengan data OpenLigaDB (ODbL 1.0). Naskah disusun mandiri oleh redaksi 7.SPORT; tidak menyalin artikel atau menggunakan foto pihak lain.",
+        "url": "https://www.openligadb.de/"
+      },
+      "attribution_required": true,
+      "license_source": "Independently written match-result summary; no third-party article text, image or logo used."
+    },
+    {
+      "id": "football-data-565890",
+      "fixture_match_id": "565890",
+      "title": "1. FC Köln Menang 4-1 atas RB Leipzig",
+      "source_title": "Hasil 1. FC Köln vs RB Leipzig",
+      "summary": "1. FC Köln mengalahkan RB Leipzig dengan skor akhir 4-1.",
+      "related_clubs": [
+        {
+          "name": "1. FC Köln",
+          "slug": "1-fc-koln"
+        },
+        {
+          "name": "RB Leipzig",
+          "slug": "rb-leipzig"
+        }
+      ],
+      "category": "Bundesliga",
+      "source": "Football-Data.org · OpenLigaDB",
+      "source_url": "https://www.football-data.org/",
+      "published_at": "2026-12-13T00:44:57.520634+00:00",
+      "match_date": "2026-12-12T14:30:00Z",
+      "image_url": "",
+      "image_credit": "",
+      "image_page_url": "",
+      "language": "id",
+      "source_language": "id",
+      "status": "published",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "1. FC Köln Menang 4-1 atas RB Leipzig",
+        "lead": "1. FC Köln mengalahkan RB Leipzig dengan skor akhir 4-1.",
+        "paragraphs": [
+          "Hasil akhir 4-1 memastikan kemenangan 1. FC Köln."
+        ]
+      },
+      "attribution": {
+        "brand": "Football-Data.org · OpenLigaDB",
+        "text": "Fakta hasil pertandingan berasal dari Football-Data.org dan dicocokkan dengan data OpenLigaDB (ODbL 1.0). Naskah disusun mandiri oleh redaksi 7.SPORT; tidak menyalin artikel atau menggunakan foto pihak lain.",
+        "url": "https://www.openligadb.de/"
+      },
+      "attribution_required": true,
+      "license_source": "Independently written match-result summary; no third-party article text, image or logo used."
+    },
+    {
+      "id": "football-data-560690",
+      "fixture_match_id": "560690",
+      "title": "Liverpool vs Leeds United berakhir 0-0",
+      "source_title": "Hasil Liverpool vs Leeds United",
+      "summary": "Pertandingan Premier League antara Liverpool dan Leeds United berakhir imbang 0-0.",
+      "related_clubs": [
+        {
+          "name": "Liverpool",
+          "slug": "liverpool"
+        },
+        {
+          "name": "Leeds United",
+          "slug": "leeds-united"
+        }
+      ],
+      "category": "Premier League",
+      "source": "Football-Data.org · OpenLigaDB",
+      "source_url": "https://www.football-data.org/",
+      "published_at": "2026-12-13T00:44:59.409071+00:00",
+      "match_date": "2026-12-12T15:00:00Z",
+      "image_url": "",
+      "image_credit": "",
+      "image_page_url": "",
+      "language": "id",
+      "source_language": "id",
+      "status": "published",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Liverpool vs Leeds United berakhir 0-0",
+        "lead": "Pertandingan Premier League antara Liverpool dan Leeds United berakhir imbang 0-0.",
+        "paragraphs": [
+          "Kedua tim berbagi poin setelah hasil akhir 0-0."
+        ]
+      },
+      "attribution": {
+        "brand": "Football-Data.org · OpenLigaDB",
+        "text": "Fakta hasil pertandingan berasal dari Football-Data.org dan dicocokkan dengan data OpenLigaDB (ODbL 1.0). Naskah disusun mandiri oleh redaksi 7.SPORT; tidak menyalin artikel atau menggunakan foto pihak lain.",
+        "url": "https://www.openligadb.de/"
+      },
+      "attribution_required": true,
+      "license_source": "Independently written match-result summary; no third-party article text, image or logo used."
+    },
+    {
+      "id": "football-data-560686",
+      "fixture_match_id": "560686",
+      "title": "Newcastle Menang 0-3 di Ipswich Town",
+      "source_title": "Hasil Ipswich Town vs Newcastle",
+      "summary": "Newcastle mengalahkan Ipswich Town dengan skor 0-3.",
+      "related_clubs": [
+        {
+          "name": "Ipswich Town",
+          "slug": "ipswich-town"
+        },
+        {
+          "name": "Newcastle",
+          "slug": "newcastle"
+        }
+      ],
+      "category": "Premier League",
+      "source": "Football-Data.org · OpenLigaDB",
+      "source_url": "https://www.football-data.org/",
+      "published_at": "2026-12-13T00:45:08.530376+00:00",
+      "match_date": "2026-12-12T15:00:00Z",
+      "image_url": "",
+      "image_credit": "",
+      "image_page_url": "",
+      "language": "id",
+      "source_language": "id",
+      "status": "published",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Newcastle Menang 0-3 di Ipswich Town",
+        "lead": "Newcastle mengalahkan Ipswich Town dengan skor 0-3.",
+        "paragraphs": [
+          "Kemenangan Newcastle menambah poin dalam kompetisi Premier League."
         ]
       },
       "attribution": {
