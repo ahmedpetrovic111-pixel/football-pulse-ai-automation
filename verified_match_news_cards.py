@@ -60,12 +60,12 @@ def season_for(iso_date: str) -> int:
     return parsed.year if parsed.month >= 7 else parsed.year - 1
 
 
-def api_json(url: str) -> object:
+def api_json(url: str, timeout: int = 30) -> object:
     request = urllib.request.Request(
         url,
         headers={"User-Agent": USER_AGENT, "Accept": "application/json"},
     )
-    with urllib.request.urlopen(request, timeout=30) as response:
+    with urllib.request.urlopen(request, timeout=timeout) as response:
         if response.status != 200:
             raise RuntimeError(f"HTTP_{response.status}")
         return json.loads(response.read().decode("utf-8"))
@@ -421,7 +421,7 @@ def find_licensed_image(match: dict) -> dict | None:
     home_obj, away_obj = match.get("homeTeam") or {}, match.get("awayTeam") or {}
     home = str(home_obj.get("shortName") or home_obj.get("name") or "").strip()
     away = str(away_obj.get("shortName") or away_obj.get("name") or "").strip()
-    queries = [f"{home} {away} football", "association football match"]
+    queries = [f"{home} {away} football"]
     for query in queries:
         params = {
             "action": "query", "format": "json", "generator": "search",
@@ -429,7 +429,7 @@ def find_licensed_image(match: dict) -> dict | None:
             "prop": "imageinfo", "iiprop": "url|mime|size|extmetadata", "iiurlwidth": 1600,
         }
         try:
-            payload = api_json(COMMONS_API + "?" + urllib.parse.urlencode(params))
+            payload = api_json(COMMONS_API + "?" + urllib.parse.urlencode(params), timeout=8)
         except Exception as exc:
             print(f"Commons image search unavailable: {type(exc).__name__}")
             return None
