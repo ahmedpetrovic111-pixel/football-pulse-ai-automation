@@ -241,7 +241,7 @@ def validate_article(article: dict, match: dict) -> dict:
         if half_score_text not in paragraph_text or not re.search(r"jeda|babak pertama|turun minum", paragraph_text):
             raise ValueError("Available half-time score must be used with clear context.")
     forbidden = re.compile(
-        r"\b(menit|pencetak gol|babak|penalti|kartu merah|kartu kuning|cedera|"
+        r"\b(menit|pencetak gol|penalti|kartu merah|kartu kuning|cedera|"
         r"stadion|pelatih|suporter|penonton|tembakan|peluang|assist|umpan|"
         r"dominasi|penguasaan bola|offside|gol)\b",
         re.IGNORECASE,
