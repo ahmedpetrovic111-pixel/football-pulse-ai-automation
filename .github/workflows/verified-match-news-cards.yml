@@ -1,4 +1,5 @@
 name: 7.SPORT Verified Match News Cards
+# Reprocess existing cards with verified half-time facts and licensed illustrative photos.
 
 on:
   workflow_run:
