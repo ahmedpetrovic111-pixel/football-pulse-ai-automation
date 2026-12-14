@@ -5,21 +5,23 @@ import unittest
 from verified_match_news_cards import (
     already_covered,
     fallback_article,
+    verified_goal_events,
     make_card,
     validate_article,
     verify_match,
 )
 
 
-def fixture(home=2, away=1, half_time=None):
+def fixture(home=2, away=1, half_time=None, goals=None):
     return {
         "id": 12345,
         "utcDate": "2026-12-02T19:30:00Z",
         "status": "FINISHED",
         "competition": {"code": "PL", "name": "Premier League"},
-        "homeTeam": {"name": "Liverpool FC", "shortName": "Liverpool"},
-        "awayTeam": {"name": "Sunderland AFC", "shortName": "Sunderland"},
+        "homeTeam": {"id": 1, "name": "Liverpool FC", "shortName": "Liverpool"},
+        "awayTeam": {"id": 2, "name": "Sunderland AFC", "shortName": "Sunderland"},
         "score": {"fullTime": {"home": home, "away": away}, **({"halfTime": half_time} if half_time is not None else {})},
+        "goals": goals or [],
     }
 
 
@@ -90,6 +92,32 @@ class EditorialTests(unittest.TestCase):
         self.assertEqual(len(article["paragraphs"]), 2)
         self.assertIn("Sunderland unggul 0-1", article["paragraphs"][0])
         self.assertIn("2-1", article["paragraphs"][1])
+
+    def test_verified_goal_events_enrich_fallback_article(self):
+        goals = [
+            {"minute": 12, "injuryTime": None, "type": "REGULAR",
+             "team": {"id": 1, "name": "Liverpool FC"}, "scorer": {"name": "Luis Diaz"}},
+            {"minute": 39, "injuryTime": 2, "type": "REGULAR",
+             "team": {"id": 1, "name": "Liverpool FC"}, "scorer": {"name": "Mohamed Salah"}},
+            {"minute": 70, "injuryTime": None, "type": "PENALTY",
+             "team": {"id": 2, "name": "Sunderland AFC"}, "scorer": {"name": "Player Three"}},
+        ]
+        match = fixture(2, 1, {"home": 1, "away": 0}, goals)
+        self.assertEqual(len(verified_goal_events(match)), 3)
+        article = fallback_article(match)
+        self.assertEqual(len(article["paragraphs"]), 3)
+        self.assertIn("Mohamed Salah", article["paragraphs"][1])
+        self.assertIn("menit ke-39+2", article["paragraphs"][1])
+
+    def test_unmatched_goal_data_is_not_used(self):
+        goals = [
+            {"minute": 12, "type": "REGULAR",
+             "team": {"id": 1, "name": "Liverpool FC"}, "scorer": {"name": "Luis Diaz"}},
+        ]
+        match = fixture(2, 1, goals=goals)
+        self.assertEqual(verified_goal_events(match), [])
+        article = fallback_article(match)
+        self.assertFalse(any("Luis Diaz" in p for p in article["paragraphs"]))
 
     def test_half_time_score_requires_context(self):
         match = fixture(2, 1, {"home": 0, "away": 1})
