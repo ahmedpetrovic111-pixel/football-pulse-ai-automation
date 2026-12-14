@@ -1,5 +1,7 @@
 import unittest
 
+# Regression coverage for half-time score enrichment and image-license metadata.
+
 from verified_match_news_cards import (
     already_covered,
     fallback_article,
