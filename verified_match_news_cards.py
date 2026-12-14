@@ -115,6 +115,67 @@ def verify_match(match: dict, events: list | None) -> tuple[str, str]:
     return ("MATCH", "SCORE_AGREES") if expected == other else ("MISMATCH", "SCORE_CONFLICT")
 
 
+def verified_goal_events(match: dict) -> list[dict]:
+    """Use goal events only when their credited teams and total agree with the final score."""
+    home_obj, away_obj = match.get("homeTeam") or {}, match.get("awayTeam") or {}
+    home_id, away_id = home_obj.get("id"), away_obj.get("id")
+    home_name = str(home_obj.get("shortName") or home_obj.get("name") or "").strip()
+    away_name = str(away_obj.get("shortName") or away_obj.get("name") or "").strip()
+    score = (match.get("score") or {}).get("fullTime") or {}
+    try:
+        expected_home, expected_away = int(score["home"]), int(score["away"])
+    except (KeyError, TypeError, ValueError):
+        return []
+    raw_goals = match.get("goals")
+    if not isinstance(raw_goals, list) or not raw_goals:
+        return []
+    events = []
+    counts = {"home": 0, "away": 0}
+    for goal in raw_goals:
+        if not isinstance(goal, dict) or str(goal.get("type") or "").upper() == "OWN":
+            return []
+        team = goal.get("team") or {}
+        team_id = team.get("id")
+        team_name_raw = str(team.get("name") or "").strip()
+        if home_id is not None and team_id == home_id:
+            side, team_name = "home", home_name
+        elif away_id is not None and team_id == away_id:
+            side, team_name = "away", away_name
+        elif team_key(team_name_raw) == team_key(home_name):
+            side, team_name = "home", home_name
+        elif team_key(team_name_raw) == team_key(away_name):
+            side, team_name = "away", away_name
+        else:
+            return []
+        scorer = str((goal.get("scorer") or {}).get("name") or "").strip()
+        try:
+            minute = int(goal["minute"])
+            injury_time = goal.get("injuryTime")
+            injury_time = int(injury_time) if injury_time is not None else None
+        except (KeyError, TypeError, ValueError):
+            return []
+        if not scorer or minute < 1 or minute > 130 or (injury_time is not None and injury_time < 1):
+            return []
+        counts[side] += 1
+        events.append({
+            "scorer": scorer,
+            "team": team_name,
+            "minute": minute,
+            "injury_time": injury_time,
+            "type": str(goal.get("type") or "REGULAR").upper(),
+        })
+    if len(events) != expected_home + expected_away:
+        return []
+    if counts["home"] != expected_home or counts["away"] != expected_away:
+        return []
+    return sorted(events, key=lambda item: (item["minute"], item["injury_time"] or 0))
+
+
+def goal_minute_label(event: dict) -> str:
+    minute = str(event["minute"])
+    return minute + "+" + str(event["injury_time"]) if event.get("injury_time") else minute
+
+
 def call_groq(match: dict) -> dict:
     if not GROQ_KEY:
         raise RuntimeError("GROQ_API_KEY is not configured.")
@@ -132,6 +193,11 @@ def call_groq(match: dict) -> dict:
     except (KeyError, TypeError, ValueError):
         pass
     home_goals, away_goals = int(score["home"]), int(score["away"])
+    goal_events = verified_goal_events(match)
+    goal_facts = [
+        {"player": event["scorer"], "team": event["team"], "minute": goal_minute_label(event)}
+        for event in goal_events
+    ]
     if home_goals == away_goals:
         outcome = "hasil imbang; kedua tim berbagi poin"
     elif home_goals > away_goals:
@@ -147,21 +213,24 @@ Tuan rumah: {home}
 Tim tamu: {away}
 Skor saat jeda: {half_text or "tidak tersedia"}
 Skor akhir: {score_text}
+Peristiwa gol terverifikasi dari Football-Data.org: {json.dumps(goal_facts, ensure_ascii=False)}
 Kesimpulan yang boleh disebut: {outcome}.
 
 Keluaran JSON saja dengan bentuk:
 {{"title":"...","lead":"...","paragraphs":["..."]}}
 Aturan ketat:
-- Tulis judul ringkas, lead 1-2 kalimat, lalu dua paragraf informatif.
-- Jika skor saat jeda tersedia, paragraf pertama wajib menyebut skor babak pertama secara persis dan menjelaskan siapa unggul/imbang saat jeda. Paragraf kedua menyebut hasil akhir dan pemenang/hasil imbang.
+- Tulis judul ringkas, lead 1-2 kalimat, lalu dua atau tiga paragraf informatif.
+- Jika skor saat jeda tersedia, sebutkan secara persis dan jelaskan siapa unggul/imbang saat jeda.
+- Jika peristiwa gol tersedia, sebutkan nama pencetak gol, tim, dan menit persis sesuai daftar fakta. Jangan menambah pemain atau menit lain.
+- Akhiri dengan hasil akhir dan pemenang/hasil imbang.
 - Sebut kedua nama tim dan skor akhir persis {score_text}.
-- Hanya nyatakan hasil akhir dan siapa menang/berbagi poin. Jangan mengarang jalannya laga.
+- Hanya nyatakan fakta dalam paket, termasuk skor jeda dan peristiwa gol yang disediakan. Jangan mengarang jalannya laga.
 - DILARANG menyebut pencetak gol, menit gol, stadion, pelatih, pemain, statistik,
   peluang, penalti, kartu, cedera, kutipan, suasana, atau detail lain. Istilah
   "saat jeda" atau "babak pertama" hanya boleh dipakai untuk menyampaikan skor jeda.
 - Tanggal hanya metadata. Angka yang boleh ditulis hanya skor akhir {score_text} dan skor jeda {half_text or "yang tidak tersedia"} bila ada.
 - Gunakan format skor persis {score_text} untuk hasil akhir dan {half_text} untuk skor jeda bila tersedia.
-- Hindari kata "gol" dan semua istilah jalannya pertandingan; cukup hasil akhir.
+- Jangan menambahkan detail jalannya pertandingan selain peristiwa gol yang tercantum dalam paket fakta.
 - Jangan menambahkan angka lain atau fakta di luar paket.
 - Jangan menulis klaim "dominan", "dramatis", "mengejutkan", atau penilaian performa.
 - Jangan menyebut OpenLigaDB atau sumber pembanding di naskah.
@@ -211,10 +280,10 @@ def validate_article(article: dict, match: dict) -> dict:
     paragraphs = article.get("paragraphs")
     if not title or len(title) > 140 or not lead or len(lead) > 260:
         raise ValueError("Headline or lead is missing/too long.")
-    if not isinstance(paragraphs, list) or not 1 <= len(paragraphs) <= 2:
-        raise ValueError("Expected one or two short paragraphs.")
+    if not isinstance(paragraphs, list) or not 1 <= len(paragraphs) <= 3:
+        raise ValueError("Expected one to three short paragraphs.")
     paragraphs = [str(p).strip() for p in paragraphs]
-    if any(not p or len(p) > 360 for p in paragraphs):
+    if any(not p or len(p) > 700 for p in paragraphs):
         raise ValueError("A paragraph is empty or too long.")
 
     home_obj, away_obj = match.get("homeTeam") or {}, match.get("awayTeam") or {}
@@ -241,18 +310,38 @@ def validate_article(article: dict, match: dict) -> dict:
         paragraph_text = " ".join(paragraphs).casefold()
         if half_score_text not in paragraph_text or not re.search(r"jeda|babak pertama|turun minum", paragraph_text):
             raise ValueError("Available half-time score must be used with clear context.")
-    forbidden = re.compile(
-        r"\b(menit|pencetak gol|penalti|kartu merah|kartu kuning|cedera|"
-        r"stadion|pelatih|suporter|penonton|tembakan|peluang|assist|umpan|"
-        r"dominasi|penguasaan bola|offside|gol)\b",
-        re.IGNORECASE,
-    )
+    goal_events = verified_goal_events(match)
+    if goal_events:
+        for event in goal_events:
+            minute_phrase = "menit ke-" + goal_minute_label(event)
+            if event["scorer"].casefold() not in all_text.casefold():
+                raise ValueError("A verified scorer is missing from the article.")
+            if event["team"].casefold() not in all_text.casefold():
+                raise ValueError("A verified scoring team is missing from the article.")
+            if minute_phrase.casefold() not in all_text.casefold():
+                raise ValueError("A verified goal minute is missing from the article.")
+        forbidden_pattern = (
+            r"\b(pencetak gol|penalti|kartu merah|kartu kuning|cedera|stadion|pelatih|"
+            r"suporter|penonton|tembakan|peluang|assist|umpan|dominasi|penguasaan bola|offside)\b"
+        )
+    else:
+        forbidden_pattern = (
+            r"\b(menit|pencetak gol|penalti|kartu merah|kartu kuning|cedera|stadion|"
+            r"pelatih|suporter|penonton|tembakan|peluang|assist|umpan|dominasi|"
+            r"penguasaan bola|offside|gol)\b"
+        )
+    forbidden = re.compile(forbidden_pattern, re.IGNORECASE)
     if forbidden.search(all_text):
         raise ValueError("Generated text contains unsupported match-detail language.")
     scrubbed = all_text.casefold().replace(home.casefold(), "").replace(away.casefold(), "")
     scrubbed = re.sub(score_pattern, "", scrubbed)
     if half_score_text:
         scrubbed = re.sub(rf"(?<!\d){re.escape(half_score_text)}(?!\d)", "", scrubbed)
+    for event in goal_events:
+        minute_phrase = "menit ke-" + goal_minute_label(event)
+        scrubbed = scrubbed.replace(event["scorer"].casefold(), "")
+        scrubbed = scrubbed.replace(event["team"].casefold(), "")
+        scrubbed = re.sub(re.escape(minute_phrase), "", scrubbed, flags=re.I)
     if re.search(r"\d", scrubbed):
         raise ValueError("Generated text contains unsupported numbers.")
     home_goals, away_goals = home_score, away_score
@@ -304,13 +393,22 @@ def fallback_article(match: dict) -> dict:
             "lead": f"{away} mengalahkan {home} dengan skor akhir {score_text}.",
             "paragraphs": [f"Hasil akhir {score_text} memastikan kemenangan {away}."],
         }
+    paragraphs = []
     if half_text:
         if half_home == half_away:
-            half_sentence = f"Saat jeda, kedudukan kedua tim masih imbang {half_text}."
+            paragraphs.append(f"Saat jeda, kedudukan kedua tim masih imbang {half_text}.")
         else:
             half_leader = home if half_home > half_away else away
-            half_sentence = f"Saat jeda, {half_leader} unggul {half_text}."
-        article["paragraphs"] = [half_sentence, article["paragraphs"][0]]
+            paragraphs.append(f"Saat jeda, {half_leader} unggul {half_text}.")
+    events = verified_goal_events(match)
+    if events:
+        goal_details = "; ".join(
+            f"{event['scorer']} ({event['team']}, menit ke-{goal_minute_label(event)})"
+            for event in events
+        )
+        paragraphs.append("Rangkaian gol tercatat sebagai berikut: " + goal_details + ".")
+    paragraphs.append(article["paragraphs"][0])
+    article["paragraphs"] = paragraphs
     return validate_article(article, match)
 
 def commons_text(value: object) -> str:
@@ -515,7 +613,10 @@ def main() -> int:
             )
             image_license = str(existing.get("image_license") or "")
             has_approved_image = bool(existing.get("image_url")) and image_license in ALLOWED_IMAGE_LICENSES
-            needs_article_refresh = has_half_time and not old_has_half_time
+            goal_events = verified_goal_events(match)
+            old_text = json.dumps(old_editorial, ensure_ascii=False).casefold()
+            old_has_goals = all(event["scorer"].casefold() in old_text for event in goal_events)
+            needs_article_refresh = (has_half_time and not old_has_half_time) or (bool(goal_events) and not old_has_goals)
             needs_image_refresh = not has_approved_image
             if needs_article_refresh or needs_image_refresh:
                 refreshed_article = fallback_article(match) if needs_article_refresh else old_editorial
