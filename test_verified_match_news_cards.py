@@ -9,7 +9,7 @@ from verified_match_news_cards import (
 )
 
 
-def fixture(home=2, away=1):
+def fixture(home=2, away=1, half_time=None):
     return {
         "id": 12345,
         "utcDate": "2026-12-02T19:30:00Z",
@@ -17,7 +17,7 @@ def fixture(home=2, away=1):
         "competition": {"code": "PL", "name": "Premier League"},
         "homeTeam": {"name": "Liverpool FC", "shortName": "Liverpool"},
         "awayTeam": {"name": "Sunderland AFC", "shortName": "Sunderland"},
-        "score": {"fullTime": {"home": home, "away": away}},
+        "score": {"fullTime": {"home": home, "away": away}, **({"halfTime": half_time} if half_time is not None else {})},
     }
 
 
@@ -82,6 +82,23 @@ class EditorialTests(unittest.TestCase):
         self.assertIn("Berbagi Poin 1-1", article["title"])
         self.assertIn("imbang", article["lead"])
 
+    def test_half_time_score_adds_verified_context(self):
+        match = fixture(2, 1, {"home": 0, "away": 1})
+        article = fallback_article(match)
+        self.assertEqual(len(article["paragraphs"]), 2)
+        self.assertIn("Sunderland unggul 0-1", article["paragraphs"][0])
+        self.assertIn("2-1", article["paragraphs"][1])
+
+    def test_half_time_score_requires_context(self):
+        match = fixture(2, 1, {"home": 0, "away": 1})
+        article = {
+            "title": "Liverpool Menang 2-1 atas Sunderland",
+            "lead": "Liverpool mengalahkan Sunderland dengan skor akhir 2-1.",
+            "paragraphs": ["Hasil akhir 2-1 memastikan kemenangan Liverpool."],
+        }
+        with self.assertRaises(ValueError):
+            validate_article(article, match)
+
     def test_unverified_goal_detail_is_rejected(self):
         article = {
             "title": "Liverpool Menang 2-1 atas Sunderland",
@@ -129,6 +146,26 @@ class EditorialTests(unittest.TestCase):
         self.assertEqual(card["editorial_status"], "published")
         self.assertEqual(card["image_url"], "")
         self.assertIn("OpenLigaDB", card["attribution"]["text"])
+
+    def test_card_preserves_approved_image_license_metadata(self):
+        article = {
+            "title": "Liverpool Menang 2-1 atas Sunderland",
+            "lead": "Liverpool mengalahkan Sunderland dengan skor akhir 2-1.",
+            "paragraphs": ["Hasil 2-1 memastikan kemenangan Liverpool atas Sunderland."],
+        }
+        image = {
+            "image_url": "https://upload.wikimedia.org/example.jpg",
+            "image_credit": "Foto ilustrasi: Photographer · CC BY 4.0",
+            "image_page_url": "https://commons.wikimedia.org/wiki/File:Example.jpg",
+            "image_license": "CC BY 4.0",
+            "image_license_url": "https://creativecommons.org/licenses/by/4.0/",
+            "image_alt": "Foto ilustrasi sepak bola",
+            "image_is_illustrative": True,
+        }
+        card = make_card(fixture(), article, "2026-12-05T00:00:00+00:00", image)
+        self.assertEqual(card["image_license"], "CC BY 4.0")
+        self.assertTrue(card["image_is_illustrative"])
+        self.assertIn("Foto ilustrasi", card["image_credit"])
 
     def test_existing_article_prevents_duplicate_by_fixture_id(self):
         old = [{"fixture_match_id": "12345"}]
