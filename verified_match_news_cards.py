@@ -494,7 +494,7 @@ def main() -> int:
     data = load_existing()
     articles = data["articles"]
     published_ids = {str(item.get("id")) for item in articles}
-    counts = {"MATCH": 0, "MISMATCH": 0, "UNCONFIRMED": 0, "PUBLISHED": 0, "FALLBACK_PUBLISHED": 0, "DUPLICATE": 0, "GROQ_FAILED": 0}
+    counts = {"MATCH": 0, "MISMATCH": 0, "UNCONFIRMED": 0, "PUBLISHED": 0, "FALLBACK_PUBLISHED": 0, "DUPLICATE": 0, "REFRESHED": 0, "GROQ_FAILED": 0}
     for match in finished:
         code = str((match.get("competition") or {}).get("code") or "")
         status, reason = verify_match(match, event_cache.get(code))
@@ -504,6 +504,45 @@ def main() -> int:
             print(f"HOLD {match_id}: {status}/{reason}")
             continue
         card_id = f"football-data-{match_id}"
+        existing = next((item for item in articles if str(item.get("fixture_match_id") or "") == match_id), None)
+        if existing:
+            old_editorial = existing.get("editorial_content") or {}
+            old_paragraphs = old_editorial.get("paragraphs") or []
+            has_half_time = bool((match.get("score") or {}).get("halfTime"))
+            old_has_half_time = any(
+                isinstance(p, str) and re.search(r"jeda|babak pertama|turun minum", p, re.I)
+                for p in old_paragraphs
+            )
+            image_license = str(existing.get("image_license") or "")
+            has_approved_image = bool(existing.get("image_url")) and image_license in ALLOWED_IMAGE_LICENSES
+            needs_article_refresh = has_half_time and not old_has_half_time
+            needs_image_refresh = not has_approved_image
+            if needs_article_refresh or needs_image_refresh:
+                refreshed_article = fallback_article(match) if needs_article_refresh else old_editorial
+                image = None
+                if needs_image_refresh:
+                    image = find_licensed_image(match)
+                elif has_approved_image:
+                    image = {
+                        "image_url": existing.get("image_url", ""),
+                        "image_credit": existing.get("image_credit", ""),
+                        "image_page_url": existing.get("image_page_url", ""),
+                        "image_license": existing.get("image_license", ""),
+                        "image_license_url": existing.get("image_license_url", ""),
+                        "image_alt": existing.get("image_alt", ""),
+                        "image_is_illustrative": existing.get("image_is_illustrative", True),
+                    }
+                refreshed = make_card(
+                    match, refreshed_article,
+                    existing.get("published_at") or datetime.now(timezone.utc).isoformat(),
+                    image,
+                )
+                existing.update(refreshed)
+                counts["REFRESHED"] += 1
+                print("REFRESHED " + match_id + ": half-time=" + str(needs_article_refresh) + ", licensed-image=" + str(bool(image)))
+            else:
+                counts["DUPLICATE"] += 1
+            continue
         if card_id in published_ids or already_covered(articles, match):
             counts["DUPLICATE"] += 1
             print(f"SKIP {match_id}: already represented by a published card")
@@ -532,14 +571,14 @@ def main() -> int:
                 counts["GROQ_FAILED"] += 1
                 print(f"HOLD {match_id}: AI_AND_FALLBACK_FAILED/{type(fallback_exc).__name__}: {fallback_exc}")
 
-    if counts["PUBLISHED"] or counts["FALLBACK_PUBLISHED"]:
+    if counts["PUBLISHED"] or counts["FALLBACK_PUBLISHED"] or counts["REFRESHED"]:
         data["site"] = "7.SPORT"
         data["updated_at"] = datetime.now(timezone.utc).isoformat()
         data["total"] = len(articles)
         data["articles"] = articles
         OUTPUT.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print("Summary: " + json.dumps(counts, ensure_ascii=False, sort_keys=True))
-    print("Public file changed: " + ("yes" if counts["PUBLISHED"] else "no"))
+    print("Public file changed: " + ("yes" if counts["PUBLISHED"] or counts["FALLBACK_PUBLISHED"] or counts["REFRESHED"] else "no"))
     return 0
 
 
