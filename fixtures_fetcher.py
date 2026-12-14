@@ -30,7 +30,7 @@ COMPETITIONS = {
 LEAGUE_TABLES = ("PL", "PD", "SA", "BL1", "FL1")
 
 
-def api_get(path: str, params: dict[str, str] | None = None) -> dict:
+def api_get(path: str, params: dict[str, str] | None = None, extra_headers: dict[str, str] | None = None) -> dict:
     token = os.environ.get("FOOTBALL_DATA_TOKEN", "").strip()
     if not token:
         raise RuntimeError("FOOTBALL_DATA_TOKEN secret is missing.")
@@ -43,6 +43,7 @@ def api_get(path: str, params: dict[str, str] | None = None) -> dict:
             "X-Auth-Token": token,
             "User-Agent": "7SPORT-fixtures-updater/1.0",
             "Accept": "application/json",
+            **(extra_headers or {}),
         },
     )
     try:
@@ -71,6 +72,7 @@ def main() -> int:
             "dateTo": date_to,
             "limit": "500",
         },
+        extra_headers={"X-Unfold-Goals": "true"},
     )
     matches = match_payload.get("matches")
     if not isinstance(matches, list):
