@@ -9,6 +9,8 @@ from __future__ import annotations
 
 import json
 import os
+import html
+import urllib.parse
 import re
 import sys
 import time
@@ -25,7 +27,9 @@ OPENLIGA_BASE = "https://api.openligadb.de"
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 GROQ_KEY = os.getenv("GROQ_API_KEY", "").strip()
 GROQ_MODEL = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b").strip()
-USER_AGENT = "7SPORT-Verified-Match-News/1.0 (+https://petrovic111-football-pulse-ai.static.hf.space/)"
+USER_AGENT = "7SPORT-Verified-Match-News/1.1 (+https://petrovic111-football-pulse-ai.static.hf.space/)"
+COMMONS_API = "https://commons.wikimedia.org/w/api.php"
+ALLOWED_IMAGE_LICENSES = {"CC BY 4.0", "CC0 1.0", "Public domain", "Public domain mark"}
 LEAGUES = {"PL": "pl", "BL1": "bl1"}
 
 
@@ -121,6 +125,12 @@ def call_groq(match: dict) -> dict:
     score_text = f'{score["home"]}-{score["away"]}'
     competition = (match.get("competition") or {}).get("name") or "Sepak Bola"
     match_date = str(match.get("utcDate") or "")[:10]
+    half = (match.get("score") or {}).get("halfTime") or {}
+    half_text = ""
+    try:
+        half_text = f"{int(half['home'])}-{int(half['away'])}"
+    except (KeyError, TypeError, ValueError):
+        pass
     home_goals, away_goals = int(score["home"]), int(score["away"])
     if home_goals == away_goals:
         outcome = "hasil imbang; kedua tim berbagi poin"
@@ -135,19 +145,21 @@ Tanggal pertandingan: {match_date} (METADATA SAJA, JANGAN DITULIS DALAM NASKAH)
 Kompetisi: {competition}
 Tuan rumah: {home}
 Tim tamu: {away}
+Skor saat jeda: {half_text or "tidak tersedia"}
 Skor akhir: {score_text}
 Kesimpulan yang boleh disebut: {outcome}.
 
 Keluaran JSON saja dengan bentuk:
 {{"title":"...","lead":"...","paragraphs":["..."]}}
 Aturan ketat:
-- Tulis judul ringkas dan lead 1-2 kalimat, lalu satu paragraf pendek.
+- Tulis judul ringkas, lead 1-2 kalimat, lalu dua paragraf informatif.
+- Jika skor saat jeda tersedia, paragraf pertama wajib menyebut skor babak pertama secara persis dan menjelaskan siapa unggul/imbang saat jeda. Paragraf kedua menyebut hasil akhir dan pemenang/hasil imbang.
 - Sebut kedua nama tim dan skor akhir persis {score_text}.
 - Hanya nyatakan hasil akhir dan siapa menang/berbagi poin. Jangan mengarang jalannya laga.
 - DILARANG menyebut pencetak gol, menit gol, stadion, pelatih, pemain, statistik,
   peluang, babak, penalti, kartu, cedera, kutipan, suasana, atau detail lain.
-- Tanggal hanya metadata. Jangan menulis tanggal, tahun, atau angka apa pun dalam judul/lead/paragraf selain skor akhir {score_text}.
-- Jangan menuliskan skor sebagai angka terpisah; gunakan format persis {score_text}.
+- Tanggal hanya metadata. Angka yang boleh ditulis hanya skor akhir {score_text} dan skor jeda {half_text or "yang tidak tersedia"} bila ada.
+- Gunakan format skor persis {score_text} untuk hasil akhir dan {half_text} untuk skor jeda bila tersedia.
 - Hindari kata "gol" dan semua istilah jalannya pertandingan; cukup hasil akhir.
 - Jangan menambahkan angka lain atau fakta di luar paket.
 - Jangan menulis klaim "dominan", "dramatis", "mengejutkan", atau penilaian performa.
@@ -218,6 +230,16 @@ def validate_article(article: dict, match: dict) -> dict:
         raise ValueError("Headline/lead must include the exact final score.")
 
     all_text = " ".join([title, lead, *paragraphs])
+    half = (match.get("score") or {}).get("halfTime") or {}
+    half_score_text = ""
+    try:
+        half_score_text = f"{int(half['home'])}-{int(half['away'])}"
+    except (KeyError, TypeError, ValueError):
+        pass
+    if half_score_text:
+        paragraph_text = " ".join(paragraphs).casefold()
+        if half_score_text not in paragraph_text or not re.search(r"jeda|babak pertama|turun minum", paragraph_text):
+            raise ValueError("Available half-time score must be used with clear context.")
     forbidden = re.compile(
         r"\b(menit|pencetak gol|babak|penalti|kartu merah|kartu kuning|cedera|"
         r"stadion|pelatih|suporter|penonton|tembakan|peluang|assist|umpan|"
@@ -228,6 +250,8 @@ def validate_article(article: dict, match: dict) -> dict:
         raise ValueError("Generated text contains unsupported match-detail language.")
     scrubbed = all_text.casefold().replace(home.casefold(), "").replace(away.casefold(), "")
     scrubbed = re.sub(score_pattern, "", scrubbed)
+    if half_score_text:
+        scrubbed = re.sub(rf"(?<!\d){re.escape(half_score_text)}(?!\d)", "", scrubbed)
     if re.search(r"\d", scrubbed):
         raise ValueError("Generated text contains unsupported numbers.")
     home_goals, away_goals = home_score, away_score
@@ -254,6 +278,13 @@ def fallback_article(match: dict) -> dict:
     score = (match.get("score") or {}).get("fullTime") or {}
     home_score, away_score = int(score["home"]), int(score["away"])
     score_text = f"{home_score}-{away_score}"
+    half = (match.get("score") or {}).get("halfTime") or {}
+    try:
+        half_home, half_away = int(half["home"]), int(half["away"])
+        half_text = f"{half_home}-{half_away}"
+    except (KeyError, TypeError, ValueError):
+        half_home = half_away = None
+        half_text = ""
     if home_score == away_score:
         article = {
             "title": f"{home} dan {away} Berbagi Poin {score_text}",
@@ -272,7 +303,76 @@ def fallback_article(match: dict) -> dict:
             "lead": f"{away} mengalahkan {home} dengan skor akhir {score_text}.",
             "paragraphs": [f"Hasil akhir {score_text} memastikan kemenangan {away}."],
         }
+    if half_text:
+        if half_home == half_away:
+            half_sentence = f"Saat jeda, kedudukan kedua tim masih imbang {half_text}."
+        else:
+            half_leader = home if half_home > half_away else away
+            half_sentence = f"Saat jeda, {half_leader} unggul {half_text}."
+        article["paragraphs"] = [half_sentence, article["paragraphs"][0]]
     return validate_article(article, match)
+
+def commons_text(value: object) -> str:
+    value = html.unescape(re.sub(r"<[^>]+>", " ", str(value or "")))
+    return re.sub(r"\s+", " ", value).strip()
+
+
+def find_licensed_image(match: dict) -> dict | None:
+    """Find a clearly labeled illustrative Commons photo under an approved license."""
+    home_obj, away_obj = match.get("homeTeam") or {}, match.get("awayTeam") or {}
+    home = str(home_obj.get("shortName") or home_obj.get("name") or "").strip()
+    away = str(away_obj.get("shortName") or away_obj.get("name") or "").strip()
+    queries = [f"{home} {away} football", "association football match"]
+    for query in queries:
+        params = {
+            "action": "query", "format": "json", "generator": "search",
+            "gsrsearch": query, "gsrnamespace": 6, "gsrlimit": 12,
+            "prop": "imageinfo", "iiprop": "url|mime|size|extmetadata", "iiurlwidth": 1600,
+        }
+        try:
+            payload = api_json(COMMONS_API + "?" + urllib.parse.urlencode(params))
+        except Exception as exc:
+            print(f"Commons image search unavailable: {type(exc).__name__}")
+            return None
+        pages = ((payload or {}).get("query") or {}).get("pages") or {}
+        for page in pages.values():
+            title = str(page.get("title") or "")
+            if re.search(r"logo|crest|emblem|badge|flag|icon|coat.of.arms", title, re.I):
+                continue
+            info_list = page.get("imageinfo") or []
+            if not info_list:
+                continue
+            info = info_list[0]
+            if info.get("mime") not in {"image/jpeg", "image/png", "image/webp"} or int(info.get("width") or 0) < 800:
+                continue
+            meta = info.get("extmetadata") or {}
+            def meta_value(key: str) -> str:
+                item = meta.get(key) or {}
+                return commons_text(item.get("value") if isinstance(item, dict) else item)
+            license_name = meta_value("LicenseShortName")
+            license_url = meta_value("LicenseUrl")
+            creator = meta_value("Artist") or meta_value("Credit")
+            image_url = str(info.get("thumburl") or info.get("url") or "")
+            page_url = str(info.get("descriptionurl") or "")
+            if license_name not in ALLOWED_IMAGE_LICENSES or not license_url.startswith("https://"):
+                continue
+            if not image_url.startswith("https://") or not page_url.startswith("https://"):
+                continue
+            if license_name == "CC BY 4.0" and not creator:
+                continue
+            credit = f"Foto ilustrasi: {creator} · {license_name}" if creator else f"Foto ilustrasi · {license_name}"
+            return {
+                "image_url": image_url,
+                "image_credit": credit,
+                "image_page_url": page_url,
+                "image_license": license_name,
+                "image_license_url": license_url,
+                "image_alt": f"Foto ilustrasi sepak bola untuk artikel {home} vs {away}",
+                "image_is_illustrative": True,
+            }
+        time.sleep(0.4)
+    return None
+
 
 def slugify(value: str) -> str:
     value = unicodedata.normalize("NFKD", value)
@@ -306,7 +406,7 @@ def already_covered(articles: list[dict], match: dict) -> bool:
     return False
 
 
-def make_card(match: dict, article: dict, published_at: str) -> dict:
+def make_card(match: dict, article: dict, published_at: str, image: dict | None = None) -> dict:
     home_obj, away_obj = match.get("homeTeam") or {}, match.get("awayTeam") or {}
     home = str(home_obj.get("shortName") or home_obj.get("name") or "Tuan rumah")
     away = str(away_obj.get("shortName") or away_obj.get("name") or "Tim tamu")
@@ -333,9 +433,13 @@ def make_card(match: dict, article: dict, published_at: str) -> dict:
         "source_url": "https://www.football-data.org/",
         "published_at": published_at,
         "match_date": match_date,
-        "image_url": "",
-        "image_credit": "",
-        "image_page_url": "",
+        "image_url": (image or {}).get("image_url", ""),
+        "image_credit": (image or {}).get("image_credit", ""),
+        "image_page_url": (image or {}).get("image_page_url", ""),
+        "image_license": (image or {}).get("image_license", ""),
+        "image_license_url": (image or {}).get("image_license_url", ""),
+        "image_alt": (image or {}).get("image_alt", ""),
+        "image_is_illustrative": bool((image or {}).get("image_is_illustrative", False)),
         "language": "id",
         "source_language": "id",
         "status": "published",
@@ -405,7 +509,8 @@ def main() -> int:
             continue
         try:
             drafted = call_groq(match)
-            card = make_card(match, drafted, datetime.now(timezone.utc).isoformat())
+            image = find_licensed_image(match)
+            card = make_card(match, drafted, datetime.now(timezone.utc).isoformat(), image)
             articles.append(card)
             published_ids.add(card_id)
             counts["PUBLISHED"] += 1
@@ -415,7 +520,8 @@ def main() -> int:
             print(f"AI draft rejected/unavailable for {match_id}: {type(exc).__name__}; using verified-facts template.")
             try:
                 drafted = fallback_article(match)
-                card = make_card(match, drafted, datetime.now(timezone.utc).isoformat())
+                image = find_licensed_image(match)
+                card = make_card(match, drafted, datetime.now(timezone.utc).isoformat(), image)
                 articles.append(card)
                 published_ids.add(card_id)
                 counts["FALLBACK_PUBLISHED"] += 1
