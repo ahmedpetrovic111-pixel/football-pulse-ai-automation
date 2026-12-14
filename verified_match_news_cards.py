@@ -157,7 +157,8 @@ Aturan ketat:
 - Sebut kedua nama tim dan skor akhir persis {score_text}.
 - Hanya nyatakan hasil akhir dan siapa menang/berbagi poin. Jangan mengarang jalannya laga.
 - DILARANG menyebut pencetak gol, menit gol, stadion, pelatih, pemain, statistik,
-  peluang, babak, penalti, kartu, cedera, kutipan, suasana, atau detail lain.
+  peluang, penalti, kartu, cedera, kutipan, suasana, atau detail lain. Istilah
+  "saat jeda" atau "babak pertama" hanya boleh dipakai untuk menyampaikan skor jeda.
 - Tanggal hanya metadata. Angka yang boleh ditulis hanya skor akhir {score_text} dan skor jeda {half_text or "yang tidak tersedia"} bila ada.
 - Gunakan format skor persis {score_text} untuk hasil akhir dan {half_text} untuk skor jeda bila tersedia.
 - Hindari kata "gol" dan semua istilah jalannya pertandingan; cukup hasil akhir.
