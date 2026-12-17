@@ -2,8 +2,8 @@
   "verification": "7.SPORT Match Verification",
   "primary_source": "Football-Data.org",
   "automated_secondary_source": null,
-  "generated_at": "2026-12-17T15:23:55.639179+00:00",
-  "fixtures_updated_at": "2026-12-17T13:53:26.500991+00:00",
+  "generated_at": "2026-12-17T19:59:27.442488+00:00",
+  "fixtures_updated_at": "2026-12-17T18:45:17.371731+00:00",
   "checked_matches": 24,
   "finished_matches": 4,
   "counts": {
@@ -45,22 +45,6 @@
       "issues": []
     },
     {
-      "football_data_match_id": 560684,
-      "date_utc": "2026-12-14T20:00:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Hull City",
-      "away": "Tottenham",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 2,
-        "away": 0
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
       "football_data_match_id": 564778,
       "date_utc": "2026-12-14T20:00:00Z",
       "competition": "Primera Division",
@@ -71,6 +55,22 @@
       "full_time_score": {
         "home": 1,
         "away": 1
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 560684,
+      "date_utc": "2026-12-14T20:00:00Z",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Hull City",
+      "away": "Tottenham",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 2,
+        "away": 0
       },
       "integrity_status": "DATA_INTEGRITY_OK",
       "external_confirmation": "PENDING_MANUAL_CHECK",
@@ -155,32 +155,6 @@
       "issues": []
     },
     {
-      "football_data_match_id": 565899,
-      "date_utc": "2026-12-19T14:30:00Z",
-      "competition": "Bundesliga",
-      "competition_code": "BL1",
-      "home": "Mainz",
-      "away": "1. FC Köln",
-      "status_from_primary_source": "TIMED",
-      "full_time_score": null,
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 565896,
-      "date_utc": "2026-12-19T14:30:00Z",
-      "competition": "Bundesliga",
-      "competition_code": "BL1",
-      "home": "Leverkusen",
-      "away": "Frankfurt",
-      "status_from_primary_source": "TIMED",
-      "full_time_score": null,
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
-      "issues": []
-    },
-    {
       "football_data_match_id": 565901,
       "date_utc": "2026-12-19T14:30:00Z",
       "competition": "Bundesliga",
@@ -207,12 +181,25 @@
       "issues": []
     },
     {
-      "football_data_match_id": 560698,
-      "date_utc": "2026-12-19T15:00:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Bournemouth",
-      "away": "Coventry City",
+      "football_data_match_id": 565896,
+      "date_utc": "2026-12-19T14:30:00Z",
+      "competition": "Bundesliga",
+      "competition_code": "BL1",
+      "home": "Leverkusen",
+      "away": "Frankfurt",
+      "status_from_primary_source": "TIMED",
+      "full_time_score": null,
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "NOT_APPLICABLE",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 565899,
+      "date_utc": "2026-12-19T14:30:00Z",
+      "competition": "Bundesliga",
+      "competition_code": "BL1",
+      "home": "Mainz",
+      "away": "1. FC Köln",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -246,6 +233,19 @@
       "issues": []
     },
     {
+      "football_data_match_id": 560698,
+      "date_utc": "2026-12-19T15:00:00Z",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Bournemouth",
+      "away": "Coventry City",
+      "status_from_primary_source": "TIMED",
+      "full_time_score": null,
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "NOT_APPLICABLE",
+      "issues": []
+    },
+    {
       "football_data_match_id": 564791,
       "date_utc": "2026-12-19T15:15:00Z",
       "competition": "Primera Division",
@@ -272,6 +272,19 @@
       "issues": []
     },
     {
+      "football_data_match_id": 565898,
+      "date_utc": "2026-12-19T17:30:00Z",
+      "competition": "Bundesliga",
+      "competition_code": "BL1",
+      "home": "RB Leipzig",
+      "away": "Dortmund",
+      "status_from_primary_source": "TIMED",
+      "full_time_score": null,
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "NOT_APPLICABLE",
+      "issues": []
+    },
+    {
       "football_data_match_id": 564792,
       "date_utc": "2026-12-19T17:30:00Z",
       "competition": "Primera Division",
@@ -291,19 +304,6 @@
       "competition_code": "PL",
       "home": "Liverpool",
       "away": "Tottenham",
-      "status_from_primary_source": "TIMED",
-      "full_time_score": null,
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 565898,
-      "date_utc": "2026-12-19T17:30:00Z",
-      "competition": "Bundesliga",
-      "competition_code": "BL1",
-      "home": "RB Leipzig",
-      "away": "Dortmund",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
