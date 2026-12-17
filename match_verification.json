@@ -2,8 +2,8 @@
   "verification": "7.SPORT Match Verification",
   "primary_source": "Football-Data.org",
   "automated_secondary_source": null,
-  "generated_at": "2026-12-17T19:59:27.442488+00:00",
-  "fixtures_updated_at": "2026-12-17T18:45:17.371731+00:00",
+  "generated_at": "2026-12-17T23:38:51.021936+00:00",
+  "fixtures_updated_at": "2026-12-17T22:37:10.057301+00:00",
   "checked_matches": 24,
   "finished_matches": 4,
   "counts": {
@@ -45,22 +45,6 @@
       "issues": []
     },
     {
-      "football_data_match_id": 564778,
-      "date_utc": "2026-12-14T20:00:00Z",
-      "competition": "Primera Division",
-      "competition_code": "PD",
-      "home": "Espanyol",
-      "away": "Celta",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 1,
-        "away": 1
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
       "football_data_match_id": 560684,
       "date_utc": "2026-12-14T20:00:00Z",
       "competition": "Premier League",
@@ -71,6 +55,22 @@
       "full_time_score": {
         "home": 2,
         "away": 0
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 564778,
+      "date_utc": "2026-12-14T20:00:00Z",
+      "competition": "Primera Division",
+      "competition_code": "PD",
+      "home": "Espanyol",
+      "away": "Celta",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 1,
+        "away": 1
       },
       "integrity_status": "DATA_INTEGRITY_OK",
       "external_confirmation": "PENDING_MANUAL_CHECK",
@@ -155,32 +155,6 @@
       "issues": []
     },
     {
-      "football_data_match_id": 565901,
-      "date_utc": "2026-12-19T14:30:00Z",
-      "competition": "Bundesliga",
-      "competition_code": "BL1",
-      "home": "Augsburg",
-      "away": "SC Paderborn",
-      "status_from_primary_source": "TIMED",
-      "full_time_score": null,
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 565895,
-      "date_utc": "2026-12-19T14:30:00Z",
-      "competition": "Bundesliga",
-      "competition_code": "BL1",
-      "home": "Elversberg",
-      "away": "HSV",
-      "status_from_primary_source": "TIMED",
-      "full_time_score": null,
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
-      "issues": []
-    },
-    {
       "football_data_match_id": 565896,
       "date_utc": "2026-12-19T14:30:00Z",
       "competition": "Bundesliga",
@@ -207,12 +181,38 @@
       "issues": []
     },
     {
-      "football_data_match_id": 560696,
+      "football_data_match_id": 565895,
+      "date_utc": "2026-12-19T14:30:00Z",
+      "competition": "Bundesliga",
+      "competition_code": "BL1",
+      "home": "Elversberg",
+      "away": "HSV",
+      "status_from_primary_source": "TIMED",
+      "full_time_score": null,
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "NOT_APPLICABLE",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 565901,
+      "date_utc": "2026-12-19T14:30:00Z",
+      "competition": "Bundesliga",
+      "competition_code": "BL1",
+      "home": "Augsburg",
+      "away": "SC Paderborn",
+      "status_from_primary_source": "TIMED",
+      "full_time_score": null,
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "NOT_APPLICABLE",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 560698,
       "date_utc": "2026-12-19T15:00:00Z",
       "competition": "Premier League",
       "competition_code": "PL",
-      "home": "Man City",
-      "away": "Hull City",
+      "home": "Bournemouth",
+      "away": "Coventry City",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -233,12 +233,12 @@
       "issues": []
     },
     {
-      "football_data_match_id": 560698,
+      "football_data_match_id": 560696,
       "date_utc": "2026-12-19T15:00:00Z",
       "competition": "Premier League",
       "competition_code": "PL",
-      "home": "Bournemouth",
-      "away": "Coventry City",
+      "home": "Man City",
+      "away": "Hull City",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
