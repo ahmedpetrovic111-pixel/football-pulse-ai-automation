@@ -2,14 +2,14 @@
   "verification": "7.SPORT Match Verification",
   "primary_source": "Football-Data.org",
   "automated_secondary_source": null,
-  "generated_at": "2026-12-20T17:46:57.669482+00:00",
-  "fixtures_updated_at": "2026-12-20T14:57:38.006236+00:00",
+  "generated_at": "2026-12-20T20:48:18.304098+00:00",
+  "fixtures_updated_at": "2026-12-20T19:00:26.979218+00:00",
   "checked_matches": 39,
-  "finished_matches": 21,
+  "finished_matches": 32,
   "counts": {
     "DATA_INTEGRITY_OK": 39,
     "DATA_INTEGRITY_ISSUE": 0,
-    "PENDING_MANUAL_CHECK": 21
+    "PENDING_MANUAL_CHECK": 32
   },
   "matches": [
     {
@@ -109,22 +109,6 @@
       "issues": []
     },
     {
-      "football_data_match_id": 565899,
-      "date_utc": "2026-12-19T14:30:00Z",
-      "competition": "Bundesliga",
-      "competition_code": "BL1",
-      "home": "Mainz",
-      "away": "1. FC Köln",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 2,
-        "away": 2
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
       "football_data_match_id": 565895,
       "date_utc": "2026-12-19T14:30:00Z",
       "competition": "Bundesliga",
@@ -157,6 +141,22 @@
       "issues": []
     },
     {
+      "football_data_match_id": 565899,
+      "date_utc": "2026-12-19T14:30:00Z",
+      "competition": "Bundesliga",
+      "competition_code": "BL1",
+      "home": "Mainz",
+      "away": "1. FC Köln",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 2,
+        "away": 2
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
       "football_data_match_id": 565896,
       "date_utc": "2026-12-19T14:30:00Z",
       "competition": "Bundesliga",
@@ -166,6 +166,22 @@
       "status_from_primary_source": "FINISHED",
       "full_time_score": {
         "home": 4,
+        "away": 1
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 560698,
+      "date_utc": "2026-12-19T15:00:00Z",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Bournemouth",
+      "away": "Coventry City",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 1,
         "away": 1
       },
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -199,22 +215,6 @@
       "full_time_score": {
         "home": 3,
         "away": 0
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 560698,
-      "date_utc": "2026-12-19T15:00:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Bournemouth",
-      "away": "Coventry City",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 1,
-        "away": 1
       },
       "integrity_status": "DATA_INTEGRITY_OK",
       "external_confirmation": "PENDING_MANUAL_CHECK",
@@ -269,22 +269,6 @@
       "issues": []
     },
     {
-      "football_data_match_id": 565898,
-      "date_utc": "2026-12-19T17:30:00Z",
-      "competition": "Bundesliga",
-      "competition_code": "BL1",
-      "home": "RB Leipzig",
-      "away": "Dortmund",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 2,
-        "away": 0
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
       "football_data_match_id": 560700,
       "date_utc": "2026-12-19T17:30:00Z",
       "competition": "Premier League",
@@ -295,6 +279,22 @@
       "full_time_score": {
         "home": 2,
         "away": 1
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 565898,
+      "date_utc": "2026-12-19T17:30:00Z",
+      "competition": "Bundesliga",
+      "competition_code": "BL1",
+      "home": "RB Leipzig",
+      "away": "Dortmund",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 2,
+        "away": 0
       },
       "integrity_status": "DATA_INTEGRITY_OK",
       "external_confirmation": "PENDING_MANUAL_CHECK",
@@ -355,23 +355,13 @@
       "competition_code": "PD",
       "home": "Rayo Vallecano",
       "away": "Málaga",
-      "status_from_primary_source": "IN_PLAY",
-      "full_time_score": null,
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 3,
+        "away": 2
+      },
       "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 560697,
-      "date_utc": "2026-12-20T14:00:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Sunderland",
-      "away": "Crystal Palace",
-      "status_from_primary_source": "IN_PLAY",
-      "full_time_score": null,
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
       "issues": []
     },
     {
@@ -381,10 +371,13 @@
       "competition_code": "PL",
       "home": "Brighton Hove",
       "away": "Ipswich Town",
-      "status_from_primary_source": "IN_PLAY",
-      "full_time_score": null,
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 4,
+        "away": 0
+      },
       "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
       "issues": []
     },
     {
@@ -394,10 +387,29 @@
       "competition_code": "SA",
       "home": "Venezia FC",
       "away": "Monza",
-      "status_from_primary_source": "IN_PLAY",
-      "full_time_score": null,
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 1,
+        "away": 2
+      },
       "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 560697,
+      "date_utc": "2026-12-20T14:00:00Z",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Sunderland",
+      "away": "Crystal Palace",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 2,
+        "away": 2
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
       "issues": []
     },
     {
@@ -407,10 +419,13 @@
       "competition_code": "PL",
       "home": "Nottingham",
       "away": "Everton",
-      "status_from_primary_source": "IN_PLAY",
-      "full_time_score": null,
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 2,
+        "away": 1
+      },
       "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
       "issues": []
     },
     {
@@ -420,10 +435,13 @@
       "competition_code": "SA",
       "home": "Torino",
       "away": "Cagliari",
-      "status_from_primary_source": "IN_PLAY",
-      "full_time_score": null,
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 1,
+        "away": 0
+      },
       "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
       "issues": []
     },
     {
@@ -433,10 +451,13 @@
       "competition_code": "BL1",
       "home": "Freiburg",
       "away": "Stuttgart",
-      "status_from_primary_source": "IN_PLAY",
-      "full_time_score": null,
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 2,
+        "away": 1
+      },
       "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
       "issues": []
     },
     {
@@ -446,10 +467,13 @@
       "competition_code": "PD",
       "home": "Celta",
       "away": "Atleti",
-      "status_from_primary_source": "TIMED",
-      "full_time_score": null,
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 0,
+        "away": 2
+      },
       "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
       "issues": []
     },
     {
@@ -459,10 +483,13 @@
       "competition_code": "PL",
       "home": "Arsenal",
       "away": "Man United",
-      "status_from_primary_source": "TIMED",
-      "full_time_score": null,
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 3,
+        "away": 2
+      },
       "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
       "issues": []
     },
     {
@@ -472,10 +499,13 @@
       "competition_code": "BL1",
       "home": "Union Berlin",
       "away": "Hoffenheim",
-      "status_from_primary_source": "TIMED",
-      "full_time_score": null,
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 1,
+        "away": 5
+      },
       "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
       "issues": []
     },
     {
@@ -485,10 +515,13 @@
       "competition_code": "SA",
       "home": "Genoa",
       "away": "Udinese",
-      "status_from_primary_source": "TIMED",
-      "full_time_score": null,
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 0,
+        "away": 2
+      },
       "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
       "issues": []
     },
     {
@@ -498,7 +531,7 @@
       "competition_code": "PD",
       "home": "Alavés",
       "away": "Elche",
-      "status_from_primary_source": "TIMED",
+      "status_from_primary_source": "IN_PLAY",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
       "external_confirmation": "NOT_APPLICABLE",
@@ -511,7 +544,7 @@
       "competition_code": "PD",
       "home": "Getafe",
       "away": "Levante",
-      "status_from_primary_source": "TIMED",
+      "status_from_primary_source": "IN_PLAY",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
       "external_confirmation": "NOT_APPLICABLE",
@@ -524,7 +557,7 @@
       "competition_code": "BL1",
       "home": "Schalke",
       "away": "M'gladbach",
-      "status_from_primary_source": "TIMED",
+      "status_from_primary_source": "IN_PLAY",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
       "external_confirmation": "NOT_APPLICABLE",
@@ -557,12 +590,12 @@
       "issues": []
     },
     {
-      "football_data_match_id": 560701,
+      "football_data_match_id": 564788,
       "date_utc": "2026-12-21T20:00:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Chelsea",
-      "away": "Aston Villa",
+      "competition": "Primera Division",
+      "competition_code": "PD",
+      "home": "Athletic",
+      "away": "Real Betis",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -570,12 +603,12 @@
       "issues": []
     },
     {
-      "football_data_match_id": 564788,
+      "football_data_match_id": 560701,
       "date_utc": "2026-12-21T20:00:00Z",
-      "competition": "Primera Division",
-      "competition_code": "PD",
-      "home": "Athletic",
-      "away": "Real Betis",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Chelsea",
+      "away": "Aston Villa",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
