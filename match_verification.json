@@ -2,8 +2,8 @@
   "verification": "7.SPORT Match Verification",
   "primary_source": "Football-Data.org",
   "automated_secondary_source": null,
-  "generated_at": "2026-12-21T16:17:03.051862+00:00",
-  "fixtures_updated_at": "2026-12-21T08:04:36.312145+00:00",
+  "generated_at": "2026-12-21T23:07:09.309833+00:00",
+  "fixtures_updated_at": "2026-12-21T18:01:46.566488+00:00",
   "checked_matches": 39,
   "finished_matches": 37,
   "counts": {
@@ -269,22 +269,6 @@
       "issues": []
     },
     {
-      "football_data_match_id": 565898,
-      "date_utc": "2026-12-19T17:30:00Z",
-      "competition": "Bundesliga",
-      "competition_code": "BL1",
-      "home": "RB Leipzig",
-      "away": "Dortmund",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 2,
-        "away": 0
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
       "football_data_match_id": 560700,
       "date_utc": "2026-12-19T17:30:00Z",
       "competition": "Premier League",
@@ -295,6 +279,22 @@
       "full_time_score": {
         "home": 2,
         "away": 1
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 565898,
+      "date_utc": "2026-12-19T17:30:00Z",
+      "competition": "Bundesliga",
+      "competition_code": "BL1",
+      "home": "RB Leipzig",
+      "away": "Dortmund",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 2,
+        "away": 0
       },
       "integrity_status": "DATA_INTEGRITY_OK",
       "external_confirmation": "PENDING_MANUAL_CHECK",
@@ -413,22 +413,6 @@
       "issues": []
     },
     {
-      "football_data_match_id": 560694,
-      "date_utc": "2026-12-20T14:00:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Nottingham",
-      "away": "Everton",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 2,
-        "away": 1
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
       "football_data_match_id": 558487,
       "date_utc": "2026-12-20T14:00:00Z",
       "competition": "Serie A",
@@ -439,6 +423,22 @@
       "full_time_score": {
         "home": 1,
         "away": 0
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 560694,
+      "date_utc": "2026-12-20T14:00:00Z",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Nottingham",
+      "away": "Everton",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 2,
+        "away": 1
       },
       "integrity_status": "DATA_INTEGRITY_OK",
       "external_confirmation": "PENDING_MANUAL_CHECK",
@@ -605,12 +605,12 @@
       "issues": []
     },
     {
-      "football_data_match_id": 560701,
+      "football_data_match_id": 564788,
       "date_utc": "2026-12-21T20:00:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Chelsea",
-      "away": "Aston Villa",
+      "competition": "Primera Division",
+      "competition_code": "PD",
+      "home": "Athletic",
+      "away": "Real Betis",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -618,12 +618,12 @@
       "issues": []
     },
     {
-      "football_data_match_id": 564788,
+      "football_data_match_id": 560701,
       "date_utc": "2026-12-21T20:00:00Z",
-      "competition": "Primera Division",
-      "competition_code": "PD",
-      "home": "Athletic",
-      "away": "Real Betis",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Chelsea",
+      "away": "Aston Villa",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
