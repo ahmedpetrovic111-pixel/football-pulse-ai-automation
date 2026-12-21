@@ -2,8 +2,8 @@
   "verification": "7.SPORT Match Verification",
   "primary_source": "Football-Data.org",
   "automated_secondary_source": null,
-  "generated_at": "2026-12-21T00:24:14.255472+00:00",
-  "fixtures_updated_at": "2026-12-20T22:37:06.861544+00:00",
+  "generated_at": "2026-12-21T06:22:49.816437+00:00",
+  "fixtures_updated_at": "2026-12-21T01:42:33.441353+00:00",
   "checked_matches": 39,
   "finished_matches": 37,
   "counts": {
@@ -173,6 +173,22 @@
       "issues": []
     },
     {
+      "football_data_match_id": 560696,
+      "date_utc": "2026-12-19T15:00:00Z",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Man City",
+      "away": "Hull City",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 2,
+        "away": 1
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
       "football_data_match_id": 560692,
       "date_utc": "2026-12-19T15:00:00Z",
       "competition": "Premier League",
@@ -198,22 +214,6 @@
       "status_from_primary_source": "FINISHED",
       "full_time_score": {
         "home": 1,
-        "away": 1
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 560696,
-      "date_utc": "2026-12-19T15:00:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Man City",
-      "away": "Hull City",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 2,
         "away": 1
       },
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -397,6 +397,22 @@
       "issues": []
     },
     {
+      "football_data_match_id": 558488,
+      "date_utc": "2026-12-20T14:00:00Z",
+      "competition": "Serie A",
+      "competition_code": "SA",
+      "home": "Venezia FC",
+      "away": "Monza",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 1,
+        "away": 2
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
       "football_data_match_id": 560697,
       "date_utc": "2026-12-20T14:00:00Z",
       "competition": "Premier League",
@@ -423,22 +439,6 @@
       "full_time_score": {
         "home": 4,
         "away": 0
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 558488,
-      "date_utc": "2026-12-20T14:00:00Z",
-      "competition": "Serie A",
-      "competition_code": "SA",
-      "home": "Venezia FC",
-      "away": "Monza",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 1,
-        "away": 2
       },
       "integrity_status": "DATA_INTEGRITY_OK",
       "external_confirmation": "PENDING_MANUAL_CHECK",
@@ -605,12 +605,12 @@
       "issues": []
     },
     {
-      "football_data_match_id": 564788,
+      "football_data_match_id": 560701,
       "date_utc": "2026-12-21T20:00:00Z",
-      "competition": "Primera Division",
-      "competition_code": "PD",
-      "home": "Athletic",
-      "away": "Real Betis",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Chelsea",
+      "away": "Aston Villa",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -618,12 +618,12 @@
       "issues": []
     },
     {
-      "football_data_match_id": 560701,
+      "football_data_match_id": 564788,
       "date_utc": "2026-12-21T20:00:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Chelsea",
-      "away": "Aston Villa",
+      "competition": "Primera Division",
+      "competition_code": "PD",
+      "home": "Athletic",
+      "away": "Real Betis",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
