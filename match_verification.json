@@ -2,8 +2,8 @@
   "verification": "7.SPORT Match Verification",
   "primary_source": "Football-Data.org",
   "automated_secondary_source": null,
-  "generated_at": "2026-12-22T18:18:04.509013+00:00",
-  "fixtures_updated_at": "2026-12-22T15:09:43.786004+00:00",
+  "generated_at": "2026-12-22T23:34:29.340888+00:00",
+  "fixtures_updated_at": "2026-12-22T20:55:09.095360+00:00",
   "checked_matches": 36,
   "finished_matches": 36,
   "counts": {
@@ -61,6 +61,38 @@
       "issues": []
     },
     {
+      "football_data_match_id": 565896,
+      "date_utc": "2026-12-19T14:30:00Z",
+      "competition": "Bundesliga",
+      "competition_code": "BL1",
+      "home": "Leverkusen",
+      "away": "Frankfurt",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 4,
+        "away": 1
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 565899,
+      "date_utc": "2026-12-19T14:30:00Z",
+      "competition": "Bundesliga",
+      "competition_code": "BL1",
+      "home": "Mainz",
+      "away": "1. FC Köln",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 2,
+        "away": 2
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
       "football_data_match_id": 565895,
       "date_utc": "2026-12-19T14:30:00Z",
       "competition": "Bundesliga",
@@ -87,38 +119,6 @@
       "full_time_score": {
         "home": 3,
         "away": 2
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 565899,
-      "date_utc": "2026-12-19T14:30:00Z",
-      "competition": "Bundesliga",
-      "competition_code": "BL1",
-      "home": "Mainz",
-      "away": "1. FC Köln",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 2,
-        "away": 2
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 565896,
-      "date_utc": "2026-12-19T14:30:00Z",
-      "competition": "Bundesliga",
-      "competition_code": "BL1",
-      "home": "Leverkusen",
-      "away": "Frankfurt",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 4,
-        "away": 1
       },
       "integrity_status": "DATA_INTEGRITY_OK",
       "external_confirmation": "PENDING_MANUAL_CHECK",
@@ -317,6 +317,38 @@
       "issues": []
     },
     {
+      "football_data_match_id": 560694,
+      "date_utc": "2026-12-20T14:00:00Z",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Nottingham",
+      "away": "Everton",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 2,
+        "away": 1
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 558487,
+      "date_utc": "2026-12-20T14:00:00Z",
+      "competition": "Serie A",
+      "competition_code": "SA",
+      "home": "Torino",
+      "away": "Cagliari",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 1,
+        "away": 0
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
       "football_data_match_id": 558488,
       "date_utc": "2026-12-20T14:00:00Z",
       "competition": "Serie A",
@@ -365,38 +397,6 @@
       "issues": []
     },
     {
-      "football_data_match_id": 558487,
-      "date_utc": "2026-12-20T14:00:00Z",
-      "competition": "Serie A",
-      "competition_code": "SA",
-      "home": "Torino",
-      "away": "Cagliari",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 1,
-        "away": 0
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 560694,
-      "date_utc": "2026-12-20T14:00:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Nottingham",
-      "away": "Everton",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 2,
-        "away": 1
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
       "football_data_match_id": 565897,
       "date_utc": "2026-12-20T14:30:00Z",
       "competition": "Bundesliga",
@@ -429,22 +429,6 @@
       "issues": []
     },
     {
-      "football_data_match_id": 560699,
-      "date_utc": "2026-12-20T16:30:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Arsenal",
-      "away": "Man United",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 3,
-        "away": 2
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
       "football_data_match_id": 565900,
       "date_utc": "2026-12-20T16:30:00Z",
       "competition": "Bundesliga",
@@ -455,6 +439,22 @@
       "full_time_score": {
         "home": 1,
         "away": 5
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 560699,
+      "date_utc": "2026-12-20T16:30:00Z",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Arsenal",
+      "away": "Man United",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 3,
+        "away": 2
       },
       "integrity_status": "DATA_INTEGRITY_OK",
       "external_confirmation": "PENDING_MANUAL_CHECK",
@@ -477,22 +477,6 @@
       "issues": []
     },
     {
-      "football_data_match_id": 564789,
-      "date_utc": "2026-12-20T17:30:00Z",
-      "competition": "Primera Division",
-      "competition_code": "PD",
-      "home": "Getafe",
-      "away": "Levante",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 1,
-        "away": 0
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
       "football_data_match_id": 564790,
       "date_utc": "2026-12-20T17:30:00Z",
       "competition": "Primera Division",
@@ -502,6 +486,22 @@
       "status_from_primary_source": "FINISHED",
       "full_time_score": {
         "home": 2,
+        "away": 0
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 564789,
+      "date_utc": "2026-12-20T17:30:00Z",
+      "competition": "Primera Division",
+      "competition_code": "PD",
+      "home": "Getafe",
+      "away": "Levante",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 1,
         "away": 0
       },
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -557,22 +557,6 @@
       "issues": []
     },
     {
-      "football_data_match_id": 560701,
-      "date_utc": "2026-12-21T20:00:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Chelsea",
-      "away": "Aston Villa",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 0,
-        "away": 2
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
       "football_data_match_id": 564788,
       "date_utc": "2026-12-21T20:00:00Z",
       "competition": "Primera Division",
@@ -583,6 +567,22 @@
       "full_time_score": {
         "home": 2,
         "away": 1
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 560701,
+      "date_utc": "2026-12-21T20:00:00Z",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 0,
+        "away": 2
       },
       "integrity_status": "DATA_INTEGRITY_OK",
       "external_confirmation": "PENDING_MANUAL_CHECK",
