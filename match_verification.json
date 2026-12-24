@@ -2,8 +2,8 @@
   "verification": "7.SPORT Match Verification",
   "primary_source": "Football-Data.org",
   "automated_secondary_source": null,
-  "generated_at": "2026-12-24T03:16:10.082899+00:00",
-  "fixtures_updated_at": "2026-12-24T00:34:00.153146+00:00",
+  "generated_at": "2026-12-24T10:38:44.585405+00:00",
+  "fixtures_updated_at": "2026-12-24T06:54:14.987053+00:00",
   "checked_matches": 9,
   "finished_matches": 2,
   "counts": {
@@ -12,22 +12,6 @@
     "PENDING_MANUAL_CHECK": 2
   },
   "matches": [
-    {
-      "football_data_match_id": 564788,
-      "date_utc": "2026-12-21T20:00:00Z",
-      "competition": "Primera Division",
-      "competition_code": "PD",
-      "home": "Athletic",
-      "away": "Real Betis",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 2,
-        "away": 1
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
     {
       "football_data_match_id": 560701,
       "date_utc": "2026-12-21T20:00:00Z",
@@ -45,38 +29,28 @@
       "issues": []
     },
     {
+      "football_data_match_id": 564788,
+      "date_utc": "2026-12-21T20:00:00Z",
+      "competition": "Primera Division",
+      "competition_code": "PD",
+      "home": "Athletic",
+      "away": "Real Betis",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 2,
+        "away": 1
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
       "football_data_match_id": 560702,
       "date_utc": "2026-12-26T12:30:00Z",
       "competition": "Premier League",
       "competition_code": "PL",
       "home": "Aston Villa",
       "away": "Leeds United",
-      "status_from_primary_source": "TIMED",
-      "full_time_score": null,
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 560709,
-      "date_utc": "2026-12-26T15:00:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Tottenham",
-      "away": "Bournemouth",
-      "status_from_primary_source": "TIMED",
-      "full_time_score": null,
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 560711,
-      "date_utc": "2026-12-26T15:00:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Ipswich Town",
-      "away": "Brentford",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -103,6 +77,32 @@
       "competition_code": "PL",
       "home": "Everton",
       "away": "Sunderland",
+      "status_from_primary_source": "TIMED",
+      "full_time_score": null,
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "NOT_APPLICABLE",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 560709,
+      "date_utc": "2026-12-26T15:00:00Z",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Tottenham",
+      "away": "Bournemouth",
+      "status_from_primary_source": "TIMED",
+      "full_time_score": null,
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "NOT_APPLICABLE",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 560711,
+      "date_utc": "2026-12-26T15:00:00Z",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Ipswich Town",
+      "away": "Brentford",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
