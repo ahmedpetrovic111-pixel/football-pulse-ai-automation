@@ -1,7 +1,7 @@
 {
   "site": "7.SPORT",
-  "updated_at": "2026-12-23T20:19:37.553140+00:00",
-  "total": 27,
+  "updated_at": "2026-12-26T16:43:59.929555+00:00",
+  "total": 28,
   "articles": [
     {
       "id": "community-liverpool-sunderland-20261202",
@@ -1232,6 +1232,54 @@
         "paragraphs": [
           "Saat jeda, Arsenal unggul 2-1.",
           "Hasil akhir 3-2 memastikan kemenangan Arsenal."
+        ]
+      },
+      "attribution": {
+        "brand": "Football-Data.org · OpenLigaDB",
+        "text": "Fakta hasil pertandingan berasal dari Football-Data.org dan dicocokkan dengan data OpenLigaDB (ODbL 1.0). Naskah disusun mandiri oleh redaksi 7.SPORT; tidak menyalin artikel atau menggunakan foto pihak lain.",
+        "url": "https://www.openligadb.de/"
+      },
+      "attribution_required": true,
+      "license_source": "Independently written match-result summary; no third-party article text, image or logo used."
+    },
+    {
+      "id": "football-data-560702",
+      "fixture_match_id": "560702",
+      "title": "Aston Villa Menang 2-0 atas Leeds United",
+      "source_title": "Hasil Aston Villa vs Leeds United",
+      "summary": "Aston Villa mengalahkan Leeds United dengan skor akhir 2-0.",
+      "related_clubs": [
+        {
+          "name": "Aston Villa",
+          "slug": "aston-villa"
+        },
+        {
+          "name": "Leeds United",
+          "slug": "leeds-united"
+        }
+      ],
+      "category": "Premier League",
+      "source": "Football-Data.org · OpenLigaDB",
+      "source_url": "https://www.football-data.org/",
+      "published_at": "2026-12-26T16:43:58.928556+00:00",
+      "match_date": "2026-12-26T12:30:00Z",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Southport_seaside_rock.jpg/1920px-Southport_seaside_rock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_credit": "Foto ilustrasi: Marnanel · CC BY 4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Southport_seaside_rock.jpg",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_alt": "Foto ilustrasi sepak bola untuk artikel Aston Villa vs Leeds United",
+      "image_is_illustrative": true,
+      "language": "id",
+      "source_language": "id",
+      "status": "published",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Aston Villa Menang 2-0 atas Leeds United",
+        "lead": "Aston Villa mengalahkan Leeds United dengan skor akhir 2-0.",
+        "paragraphs": [
+          "Saat jeda, Aston Villa unggul 2-0.",
+          "Hasil akhir 2-0 memastikan kemenangan Aston Villa."
         ]
       },
       "attribution": {
