@@ -2,14 +2,14 @@
   "verification": "7.SPORT Match Verification",
   "primary_source": "Football-Data.org",
   "automated_secondary_source": null,
-  "generated_at": "2026-12-27T16:38:52.892688+00:00",
-  "fixtures_updated_at": "2026-12-27T13:45:36.659453+00:00",
+  "generated_at": "2026-12-27T21:03:12.974096+00:00",
+  "fixtures_updated_at": "2026-12-27T18:38:46.939009+00:00",
   "checked_matches": 13,
-  "finished_matches": 7,
+  "finished_matches": 9,
   "counts": {
     "DATA_INTEGRITY_OK": 13,
     "DATA_INTEGRITY_ISSUE": 0,
-    "PENDING_MANUAL_CHECK": 7
+    "PENDING_MANUAL_CHECK": 9
   },
   "matches": [
     {
@@ -45,22 +45,6 @@
       "issues": []
     },
     {
-      "football_data_match_id": 560711,
-      "date_utc": "2026-12-26T15:00:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Ipswich Town",
-      "away": "Brentford",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 0,
-        "away": 0
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
       "football_data_match_id": 560709,
       "date_utc": "2026-12-26T15:00:00Z",
       "competition": "Premier League",
@@ -87,6 +71,22 @@
       "full_time_score": {
         "home": 0,
         "away": 2
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 560711,
+      "date_utc": "2026-12-26T15:00:00Z",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 0,
+        "away": 0
       },
       "integrity_status": "DATA_INTEGRITY_OK",
       "external_confirmation": "PENDING_MANUAL_CHECK",
@@ -131,10 +131,13 @@
       "competition_code": "PL",
       "home": "Coventry City",
       "away": "Chelsea",
-      "status_from_primary_source": "TIMED",
-      "full_time_score": null,
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 1,
+        "away": 3
+      },
       "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
       "issues": []
     },
     {
@@ -144,10 +147,13 @@
       "competition_code": "PL",
       "home": "Man United",
       "away": "Nottingham",
-      "status_from_primary_source": "TIMED",
-      "full_time_score": null,
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 2,
+        "away": 0
+      },
       "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
       "issues": []
     },
     {
