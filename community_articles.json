@@ -1,7 +1,7 @@
 {
   "site": "7.SPORT",
-  "updated_at": "2026-12-27T13:46:13.161268+00:00",
-  "total": 32,
+  "updated_at": "2026-12-27T18:39:25.489369+00:00",
+  "total": 34,
   "articles": [
     {
       "id": "community-liverpool-sunderland-20261202",
@@ -1472,6 +1472,102 @@
         "paragraphs": [
           "Pada pertandingan Premier League antara Newcastle (tuan rumah) dan Man City, skor pada jeda tercatat 1-2, dengan Man City memimpin.",
           "Pertandingan berakhir dengan hasil yang sama, 1-2, memastikan kemenangan Man City."
+        ]
+      },
+      "attribution": {
+        "brand": "Football-Data.org · OpenLigaDB",
+        "text": "Fakta hasil pertandingan berasal dari Football-Data.org dan dicocokkan dengan data OpenLigaDB (ODbL 1.0). Naskah disusun mandiri oleh redaksi 7.SPORT; tidak menyalin artikel atau menggunakan foto pihak lain.",
+        "url": "https://www.openligadb.de/"
+      },
+      "attribution_required": true,
+      "license_source": "Independently written match-result summary; no third-party article text, image or logo used."
+    },
+    {
+      "id": "football-data-560706",
+      "fixture_match_id": "560706",
+      "title": "Chelsea Menang 1-3 atas Coventry City",
+      "source_title": "Hasil Coventry City vs Chelsea",
+      "summary": "Chelsea mengalahkan Coventry City dengan skor akhir 1-3.",
+      "related_clubs": [
+        {
+          "name": "Coventry City",
+          "slug": "coventry-city"
+        },
+        {
+          "name": "Chelsea",
+          "slug": "chelsea"
+        }
+      ],
+      "category": "Premier League",
+      "source": "Football-Data.org · OpenLigaDB",
+      "source_url": "https://www.football-data.org/",
+      "published_at": "2026-12-27T18:39:21.713372+00:00",
+      "match_date": "2026-12-27T14:00:00Z",
+      "image_url": "",
+      "image_credit": "",
+      "image_page_url": "",
+      "image_license": "",
+      "image_license_url": "",
+      "image_alt": "",
+      "image_is_illustrative": false,
+      "language": "id",
+      "source_language": "id",
+      "status": "published",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Chelsea Menang 1-3 atas Coventry City",
+        "lead": "Chelsea mengalahkan Coventry City dengan skor akhir 1-3.",
+        "paragraphs": [
+          "Saat jeda, Chelsea unggul 0-1.",
+          "Hasil akhir 1-3 memastikan kemenangan Chelsea."
+        ]
+      },
+      "attribution": {
+        "brand": "Football-Data.org · OpenLigaDB",
+        "text": "Fakta hasil pertandingan berasal dari Football-Data.org dan dicocokkan dengan data OpenLigaDB (ODbL 1.0). Naskah disusun mandiri oleh redaksi 7.SPORT; tidak menyalin artikel atau menggunakan foto pihak lain.",
+        "url": "https://www.openligadb.de/"
+      },
+      "attribution_required": true,
+      "license_source": "Independently written match-result summary; no third-party article text, image or logo used."
+    },
+    {
+      "id": "football-data-560703",
+      "fixture_match_id": "560703",
+      "title": "Man United Menang 2-0 atas Nottingham",
+      "source_title": "Hasil Man United vs Nottingham",
+      "summary": "Man United mengalahkan Nottingham dengan skor akhir 2-0.",
+      "related_clubs": [
+        {
+          "name": "Man United",
+          "slug": "man-united"
+        },
+        {
+          "name": "Nottingham",
+          "slug": "nottingham"
+        }
+      ],
+      "category": "Premier League",
+      "source": "Football-Data.org · OpenLigaDB",
+      "source_url": "https://www.football-data.org/",
+      "published_at": "2026-12-27T18:39:24.489126+00:00",
+      "match_date": "2026-12-27T16:30:00Z",
+      "image_url": "",
+      "image_credit": "",
+      "image_page_url": "",
+      "image_license": "",
+      "image_license_url": "",
+      "image_alt": "",
+      "image_is_illustrative": false,
+      "language": "id",
+      "source_language": "id",
+      "status": "published",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Man United Menang 2-0 atas Nottingham",
+        "lead": "Man United mengalahkan Nottingham dengan skor akhir 2-0.",
+        "paragraphs": [
+          "Saat jeda, kedudukan kedua tim masih imbang 0-0.",
+          "Hasil akhir 2-0 memastikan kemenangan Man United."
         ]
       },
       "attribution": {
