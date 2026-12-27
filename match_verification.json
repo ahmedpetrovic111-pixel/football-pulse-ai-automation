@@ -2,8 +2,8 @@
   "verification": "7.SPORT Match Verification",
   "primary_source": "Football-Data.org",
   "automated_secondary_source": null,
-  "generated_at": "2026-12-27T02:35:17.574499+00:00",
-  "fixtures_updated_at": "2026-12-27T00:14:15.251907+00:00",
+  "generated_at": "2026-12-27T09:28:15.198388+00:00",
+  "fixtures_updated_at": "2026-12-27T06:11:14.233466+00:00",
   "checked_matches": 13,
   "finished_matches": 7,
   "counts": {
@@ -23,22 +23,6 @@
       "full_time_score": {
         "home": 2,
         "away": 0
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 560708,
-      "date_utc": "2026-12-26T15:00:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Fulham",
-      "away": "Brighton Hove",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 0,
-        "away": 4
       },
       "integrity_status": "DATA_INTEGRITY_OK",
       "external_confirmation": "PENDING_MANUAL_CHECK",
@@ -87,6 +71,22 @@
       "full_time_score": {
         "home": 0,
         "away": 0
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 560708,
+      "date_utc": "2026-12-26T15:00:00Z",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Fulham",
+      "away": "Brighton Hove",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 0,
+        "away": 4
       },
       "integrity_status": "DATA_INTEGRITY_OK",
       "external_confirmation": "PENDING_MANUAL_CHECK",
@@ -164,12 +164,12 @@
       "issues": []
     },
     {
-      "football_data_match_id": 560716,
+      "football_data_match_id": 560719,
       "date_utc": "2026-12-29T19:30:00Z",
       "competition": "Premier League",
       "competition_code": "PL",
-      "home": "Hull City",
-      "away": "Leeds United",
+      "home": "Tottenham",
+      "away": "Brighton Hove",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -177,12 +177,12 @@
       "issues": []
     },
     {
-      "football_data_match_id": 560719,
+      "football_data_match_id": 560716,
       "date_utc": "2026-12-29T19:30:00Z",
       "competition": "Premier League",
       "competition_code": "PL",
-      "home": "Tottenham",
-      "away": "Brighton Hove",
+      "home": "Hull City",
+      "away": "Leeds United",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
