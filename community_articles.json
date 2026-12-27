@@ -1,7 +1,7 @@
 {
   "site": "7.SPORT",
-  "updated_at": "2026-12-26T20:34:57.947535+00:00",
-  "total": 31,
+  "updated_at": "2026-12-27T00:14:57.473180+00:00",
+  "total": 32,
   "articles": [
     {
       "id": "community-liverpool-sunderland-20261202",
@@ -1424,6 +1424,54 @@
         "paragraphs": [
           "Hull City menjamu Liverpool di kandang pada laga pekan ini. Pada babak pertama, Liverpool memimpin dengan skor 0-1.",
           "Di babak kedua, Hull City berhasil menyamakan kedudukan, sehingga kedua tim berbagi poin dengan skor akhir 1-1."
+        ]
+      },
+      "attribution": {
+        "brand": "Football-Data.org · OpenLigaDB",
+        "text": "Fakta hasil pertandingan berasal dari Football-Data.org dan dicocokkan dengan data OpenLigaDB (ODbL 1.0). Naskah disusun mandiri oleh redaksi 7.SPORT; tidak menyalin artikel atau menggunakan foto pihak lain.",
+        "url": "https://www.openligadb.de/"
+      },
+      "attribution_required": true,
+      "license_source": "Independently written match-result summary; no third-party article text, image or logo used."
+    },
+    {
+      "id": "football-data-560707",
+      "fixture_match_id": "560707",
+      "title": "Man City Menang 1-2 atas Newcastle di Premier League",
+      "source_title": "Hasil Newcastle vs Man City",
+      "summary": "Man City mengalahkan Newcastle dengan skor akhir 1-2 dalam laga Premier League.",
+      "related_clubs": [
+        {
+          "name": "Newcastle",
+          "slug": "newcastle"
+        },
+        {
+          "name": "Man City",
+          "slug": "man-city"
+        }
+      ],
+      "category": "Premier League",
+      "source": "Football-Data.org · OpenLigaDB",
+      "source_url": "https://www.football-data.org/",
+      "published_at": "2026-12-27T00:14:49.473004+00:00",
+      "match_date": "2026-12-26T20:00:00Z",
+      "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Southport_seaside_rock.jpg/1920px-Southport_seaside_rock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "image_credit": "Foto ilustrasi: Marnanel · CC BY 4.0",
+      "image_page_url": "https://commons.wikimedia.org/wiki/File:Southport_seaside_rock.jpg",
+      "image_license": "CC BY 4.0",
+      "image_license_url": "https://creativecommons.org/licenses/by/4.0",
+      "image_alt": "Foto ilustrasi sepak bola untuk artikel Newcastle vs Man City",
+      "image_is_illustrative": true,
+      "language": "id",
+      "source_language": "id",
+      "status": "published",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Man City Menang 1-2 atas Newcastle di Premier League",
+        "lead": "Man City mengalahkan Newcastle dengan skor akhir 1-2 dalam laga Premier League.",
+        "paragraphs": [
+          "Pada pertandingan Premier League antara Newcastle (tuan rumah) dan Man City, skor pada jeda tercatat 1-2, dengan Man City memimpin.",
+          "Pertandingan berakhir dengan hasil yang sama, 1-2, memastikan kemenangan Man City."
         ]
       },
       "attribution": {
