@@ -2,14 +2,14 @@
   "verification": "7.SPORT Match Verification",
   "primary_source": "Football-Data.org",
   "automated_secondary_source": null,
-  "generated_at": "2026-12-28T08:08:02.040755+00:00",
-  "fixtures_updated_at": "2026-12-28T02:31:27.728237+00:00",
+  "generated_at": "2026-12-28T19:01:47.710589+00:00",
+  "fixtures_updated_at": "2026-12-28T10:37:13.452032+00:00",
   "checked_matches": 20,
-  "finished_matches": 10,
+  "finished_matches": 7,
   "counts": {
     "DATA_INTEGRITY_OK": 20,
     "DATA_INTEGRITY_ISSUE": 0,
-    "PENDING_MANUAL_CHECK": 10
+    "PENDING_MANUAL_CHECK": 7
   },
   "matches": [
     {
@@ -29,16 +29,16 @@
       "issues": []
     },
     {
-      "football_data_match_id": 560708,
+      "football_data_match_id": 560711,
       "date_utc": "2026-12-26T15:00:00Z",
       "competition": "Premier League",
       "competition_code": "PL",
-      "home": "Fulham",
-      "away": "Brighton Hove",
+      "home": "Ipswich Town",
+      "away": "Brentford",
       "status_from_primary_source": "FINISHED",
       "full_time_score": {
         "home": 0,
-        "away": 4
+        "away": 0
       },
       "integrity_status": "DATA_INTEGRITY_OK",
       "external_confirmation": "PENDING_MANUAL_CHECK",
@@ -77,16 +77,16 @@
       "issues": []
     },
     {
-      "football_data_match_id": 560711,
+      "football_data_match_id": 560708,
       "date_utc": "2026-12-26T15:00:00Z",
       "competition": "Premier League",
       "competition_code": "PL",
-      "home": "Ipswich Town",
-      "away": "Brentford",
+      "home": "Fulham",
+      "away": "Brighton Hove",
       "status_from_primary_source": "FINISHED",
       "full_time_score": {
         "home": 0,
-        "away": 0
+        "away": 4
       },
       "integrity_status": "DATA_INTEGRITY_OK",
       "external_confirmation": "PENDING_MANUAL_CHECK",
@@ -131,13 +131,10 @@
       "competition_code": "PL",
       "home": "Coventry City",
       "away": "Chelsea",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 1,
-        "away": 3
-      },
+      "status_from_primary_source": "TIMED",
+      "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "external_confirmation": "NOT_APPLICABLE",
       "issues": []
     },
     {
@@ -147,13 +144,10 @@
       "competition_code": "PL",
       "home": "Man United",
       "away": "Nottingham",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 2,
-        "away": 0
-      },
+      "status_from_primary_source": "TIMED",
+      "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "external_confirmation": "NOT_APPLICABLE",
       "issues": []
     },
     {
@@ -163,22 +157,6 @@
       "competition_code": "PL",
       "home": "Crystal Palace",
       "away": "Arsenal",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 1,
-        "away": 1
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 560716,
-      "date_utc": "2026-12-29T19:30:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Hull City",
-      "away": "Leeds United",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -199,6 +177,19 @@
       "issues": []
     },
     {
+      "football_data_match_id": 560716,
+      "date_utc": "2026-12-29T19:30:00Z",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Hull City",
+      "away": "Leeds United",
+      "status_from_primary_source": "TIMED",
+      "full_time_score": null,
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "NOT_APPLICABLE",
+      "issues": []
+    },
+    {
       "football_data_match_id": 560720,
       "date_utc": "2026-12-29T20:15:00Z",
       "competition": "Premier League",
@@ -212,12 +203,12 @@
       "issues": []
     },
     {
-      "football_data_match_id": 560712,
+      "football_data_match_id": 560715,
       "date_utc": "2026-12-30T19:30:00Z",
       "competition": "Premier League",
       "competition_code": "PL",
-      "home": "Fulham",
-      "away": "Arsenal",
+      "home": "Newcastle",
+      "away": "Nottingham",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -264,12 +255,12 @@
       "issues": []
     },
     {
-      "football_data_match_id": 560715,
+      "football_data_match_id": 560712,
       "date_utc": "2026-12-30T19:30:00Z",
       "competition": "Premier League",
       "competition_code": "PL",
-      "home": "Newcastle",
-      "away": "Nottingham",
+      "home": "Fulham",
+      "away": "Arsenal",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
