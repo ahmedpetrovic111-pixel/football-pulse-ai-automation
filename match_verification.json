@@ -2,8 +2,8 @@
   "verification": "7.SPORT Match Verification",
   "primary_source": "Football-Data.org",
   "automated_secondary_source": null,
-  "generated_at": "2026-12-29T18:02:07.596975+00:00",
-  "fixtures_updated_at": "2026-12-29T11:49:52.476098+00:00",
+  "generated_at": "2026-12-29T23:40:05.013438+00:00",
+  "fixtures_updated_at": "2026-12-29T19:23:20.024433+00:00",
   "checked_matches": 20,
   "finished_matches": 10,
   "counts": {
@@ -45,6 +45,22 @@
       "issues": []
     },
     {
+      "football_data_match_id": 560711,
+      "date_utc": "2026-12-26T15:00:00Z",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 0,
+        "away": 0
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
       "football_data_match_id": 560709,
       "date_utc": "2026-12-26T15:00:00Z",
       "competition": "Premier League",
@@ -71,22 +87,6 @@
       "full_time_score": {
         "home": 0,
         "away": 2
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 560711,
-      "date_utc": "2026-12-26T15:00:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Ipswich Town",
-      "away": "Brentford",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 0,
-        "away": 0
       },
       "integrity_status": "DATA_INTEGRITY_OK",
       "external_confirmation": "PENDING_MANUAL_CHECK",
@@ -225,19 +225,6 @@
       "issues": []
     },
     {
-      "football_data_match_id": 560713,
-      "date_utc": "2026-12-30T19:30:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Coventry City",
-      "away": "Brentford",
-      "status_from_primary_source": "TIMED",
-      "full_time_score": null,
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
-      "issues": []
-    },
-    {
       "football_data_match_id": 560715,
       "date_utc": "2026-12-30T19:30:00Z",
       "competition": "Premier League",
@@ -270,6 +257,19 @@
       "competition_code": "PL",
       "home": "Man United",
       "away": "Sunderland",
+      "status_from_primary_source": "TIMED",
+      "full_time_score": null,
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "NOT_APPLICABLE",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 560713,
+      "date_utc": "2026-12-30T19:30:00Z",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Coventry City",
+      "away": "Brentford",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
