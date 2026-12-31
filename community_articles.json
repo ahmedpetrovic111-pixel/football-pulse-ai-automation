@@ -1,7 +1,7 @@
 {
   "site": "7.SPORT",
-  "updated_at": "2026-12-30T21:33:20.875082+00:00",
-  "total": 40,
+  "updated_at": "2026-12-31T02:02:34.271728+00:00",
+  "total": 43,
   "articles": [
     {
       "id": "community-liverpool-sunderland-20261202",
@@ -1856,6 +1856,150 @@
         "paragraphs": [
           "Saat jeda, Arsenal unggul 1-2.",
           "Hasil akhir 1-2 memastikan kemenangan Arsenal."
+        ]
+      },
+      "attribution": {
+        "brand": "Football-Data.org · OpenLigaDB",
+        "text": "Fakta hasil pertandingan berasal dari Football-Data.org dan dicocokkan dengan data OpenLigaDB (ODbL 1.0). Naskah disusun mandiri oleh redaksi 7.SPORT; tidak menyalin artikel atau menggunakan foto pihak lain.",
+        "url": "https://www.openligadb.de/"
+      },
+      "attribution_required": true,
+      "license_source": "Independently written match-result summary; no third-party article text, image or logo used."
+    },
+    {
+      "id": "football-data-560721",
+      "fixture_match_id": "560721",
+      "title": "Bournemouth Menang 0-2 atas Crystal Palace",
+      "source_title": "Hasil Crystal Palace vs Bournemouth",
+      "summary": "Bournemouth mengalahkan Crystal Palace dengan skor akhir 0-2.",
+      "related_clubs": [
+        {
+          "name": "Crystal Palace",
+          "slug": "crystal-palace"
+        },
+        {
+          "name": "Bournemouth",
+          "slug": "bournemouth"
+        }
+      ],
+      "category": "Premier League",
+      "source": "Football-Data.org · OpenLigaDB",
+      "source_url": "https://www.football-data.org/",
+      "published_at": "2026-12-31T02:02:26.054668+00:00",
+      "match_date": "2026-12-30T19:30:00Z",
+      "image_url": "",
+      "image_credit": "",
+      "image_page_url": "",
+      "image_license": "",
+      "image_license_url": "",
+      "image_alt": "",
+      "image_is_illustrative": false,
+      "language": "id",
+      "source_language": "id",
+      "status": "published",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Bournemouth Menang 0-2 atas Crystal Palace",
+        "lead": "Bournemouth mengalahkan Crystal Palace dengan skor akhir 0-2.",
+        "paragraphs": [
+          "Saat jeda, kedudukan kedua tim masih imbang 0-0.",
+          "Hasil akhir 0-2 memastikan kemenangan Bournemouth."
+        ]
+      },
+      "attribution": {
+        "brand": "Football-Data.org · OpenLigaDB",
+        "text": "Fakta hasil pertandingan berasal dari Football-Data.org dan dicocokkan dengan data OpenLigaDB (ODbL 1.0). Naskah disusun mandiri oleh redaksi 7.SPORT; tidak menyalin artikel atau menggunakan foto pihak lain.",
+        "url": "https://www.openligadb.de/"
+      },
+      "attribution_required": true,
+      "license_source": "Independently written match-result summary; no third-party article text, image or logo used."
+    },
+    {
+      "id": "football-data-560718",
+      "fixture_match_id": "560718",
+      "title": "Chelsea Menang 0-4 atas Ipswich Town",
+      "source_title": "Hasil Ipswich Town vs Chelsea",
+      "summary": "Chelsea mengalahkan Ipswich Town dengan skor akhir 0-4.",
+      "related_clubs": [
+        {
+          "name": "Ipswich Town",
+          "slug": "ipswich-town"
+        },
+        {
+          "name": "Chelsea",
+          "slug": "chelsea"
+        }
+      ],
+      "category": "Premier League",
+      "source": "Football-Data.org · OpenLigaDB",
+      "source_url": "https://www.football-data.org/",
+      "published_at": "2026-12-31T02:02:30.489531+00:00",
+      "match_date": "2026-12-30T20:15:00Z",
+      "image_url": "",
+      "image_credit": "",
+      "image_page_url": "",
+      "image_license": "",
+      "image_license_url": "",
+      "image_alt": "",
+      "image_is_illustrative": false,
+      "language": "id",
+      "source_language": "id",
+      "status": "published",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Chelsea Menang 0-4 atas Ipswich Town",
+        "lead": "Chelsea mengalahkan Ipswich Town dengan skor akhir 0-4.",
+        "paragraphs": [
+          "Saat jeda, Chelsea unggul 0-1.",
+          "Hasil akhir 0-4 memastikan kemenangan Chelsea."
+        ]
+      },
+      "attribution": {
+        "brand": "Football-Data.org · OpenLigaDB",
+        "text": "Fakta hasil pertandingan berasal dari Football-Data.org dan dicocokkan dengan data OpenLigaDB (ODbL 1.0). Naskah disusun mandiri oleh redaksi 7.SPORT; tidak menyalin artikel atau menggunakan foto pihak lain.",
+        "url": "https://www.openligadb.de/"
+      },
+      "attribution_required": true,
+      "license_source": "Independently written match-result summary; no third-party article text, image or logo used."
+    },
+    {
+      "id": "football-data-560714",
+      "fixture_match_id": "560714",
+      "title": "Liverpool Menang 2-5 atas Aston Villa",
+      "source_title": "Hasil Aston Villa vs Liverpool",
+      "summary": "Liverpool mengalahkan Aston Villa dengan skor akhir 2-5.",
+      "related_clubs": [
+        {
+          "name": "Aston Villa",
+          "slug": "aston-villa"
+        },
+        {
+          "name": "Liverpool",
+          "slug": "liverpool"
+        }
+      ],
+      "category": "Premier League",
+      "source": "Football-Data.org · OpenLigaDB",
+      "source_url": "https://www.football-data.org/",
+      "published_at": "2026-12-31T02:02:33.271512+00:00",
+      "match_date": "2026-12-30T20:15:00Z",
+      "image_url": "",
+      "image_credit": "",
+      "image_page_url": "",
+      "image_license": "",
+      "image_license_url": "",
+      "image_alt": "",
+      "image_is_illustrative": false,
+      "language": "id",
+      "source_language": "id",
+      "status": "published",
+      "editorial_status": "published",
+      "editorial_content": {
+        "title": "Liverpool Menang 2-5 atas Aston Villa",
+        "lead": "Liverpool mengalahkan Aston Villa dengan skor akhir 2-5.",
+        "paragraphs": [
+          "Saat jeda, Aston Villa unggul 2-1.",
+          "Hasil akhir 2-5 memastikan kemenangan Liverpool."
         ]
       },
       "attribution": {
