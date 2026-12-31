@@ -2,14 +2,14 @@
   "verification": "7.SPORT Match Verification",
   "primary_source": "Football-Data.org",
   "automated_secondary_source": null,
-  "generated_at": "2026-12-30T18:43:17.374726+00:00",
-  "fixtures_updated_at": "2026-12-30T15:27:32.367074+00:00",
+  "generated_at": "2026-12-31T00:06:35.103320+00:00",
+  "fixtures_updated_at": "2026-12-30T21:32:39.977059+00:00",
   "checked_matches": 14,
-  "finished_matches": 6,
+  "finished_matches": 10,
   "counts": {
     "DATA_INTEGRITY_OK": 14,
     "DATA_INTEGRITY_ISSUE": 0,
-    "PENDING_MANUAL_CHECK": 6
+    "PENDING_MANUAL_CHECK": 10
   },
   "matches": [
     {
@@ -109,26 +109,13 @@
       "issues": []
     },
     {
-      "football_data_match_id": 560715,
-      "date_utc": "2026-12-30T19:30:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Newcastle",
-      "away": "Nottingham",
-      "status_from_primary_source": "TIMED",
-      "full_time_score": null,
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
-      "issues": []
-    },
-    {
       "football_data_match_id": 560721,
       "date_utc": "2026-12-30T19:30:00Z",
       "competition": "Premier League",
       "competition_code": "PL",
       "home": "Crystal Palace",
       "away": "Bournemouth",
-      "status_from_primary_source": "TIMED",
+      "status_from_primary_source": "IN_PLAY",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
       "external_confirmation": "NOT_APPLICABLE",
@@ -141,10 +128,13 @@
       "competition_code": "PL",
       "home": "Man United",
       "away": "Sunderland",
-      "status_from_primary_source": "TIMED",
-      "full_time_score": null,
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 2,
+        "away": 0
+      },
       "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
       "issues": []
     },
     {
@@ -154,10 +144,29 @@
       "competition_code": "PL",
       "home": "Coventry City",
       "away": "Brentford",
-      "status_from_primary_source": "TIMED",
-      "full_time_score": null,
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 1,
+        "away": 3
+      },
       "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 560715,
+      "date_utc": "2026-12-30T19:30:00Z",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Newcastle",
+      "away": "Nottingham",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 2,
+        "away": 2
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
       "issues": []
     },
     {
@@ -167,7 +176,23 @@
       "competition_code": "PL",
       "home": "Fulham",
       "away": "Arsenal",
-      "status_from_primary_source": "TIMED",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 1,
+        "away": 2
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 560718,
+      "date_utc": "2026-12-30T20:15:00Z",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
+      "status_from_primary_source": "IN_PLAY",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
       "external_confirmation": "NOT_APPLICABLE",
@@ -180,20 +205,7 @@
       "competition_code": "PL",
       "home": "Aston Villa",
       "away": "Liverpool",
-      "status_from_primary_source": "TIMED",
-      "full_time_score": null,
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 560718,
-      "date_utc": "2026-12-30T20:15:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Ipswich Town",
-      "away": "Chelsea",
-      "status_from_primary_source": "TIMED",
+      "status_from_primary_source": "IN_PLAY",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
       "external_confirmation": "NOT_APPLICABLE",
