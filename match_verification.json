@@ -2,16 +2,48 @@
   "verification": "7.SPORT Match Verification",
   "primary_source": "Football-Data.org",
   "automated_secondary_source": null,
-  "generated_at": "2027-01-02T03:43:20.798952+00:00",
-  "fixtures_updated_at": "2027-01-02T00:50:56.643221+00:00",
+  "generated_at": "2027-01-02T10:52:53.234279+00:00",
+  "fixtures_updated_at": "2027-01-02T07:22:04.931138+00:00",
   "checked_matches": 46,
-  "finished_matches": 7,
+  "finished_matches": 8,
   "counts": {
     "DATA_INTEGRITY_OK": 46,
     "DATA_INTEGRITY_ISSUE": 0,
-    "PENDING_MANUAL_CHECK": 7
+    "PENDING_MANUAL_CHECK": 8
   },
   "matches": [
+    {
+      "football_data_match_id": 560715,
+      "date_utc": "2026-12-30T19:30:00Z",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Newcastle",
+      "away": "Nottingham",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 2,
+        "away": 2
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
+    {
+      "football_data_match_id": 560713,
+      "date_utc": "2026-12-30T19:30:00Z",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Coventry City",
+      "away": "Brentford",
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 1,
+        "away": 3
+      },
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
+      "issues": []
+    },
     {
       "football_data_match_id": 560717,
       "date_utc": "2026-12-30T19:30:00Z",
@@ -61,32 +93,16 @@
       "issues": []
     },
     {
-      "football_data_match_id": 560715,
-      "date_utc": "2026-12-30T19:30:00Z",
+      "football_data_match_id": 560718,
+      "date_utc": "2026-12-30T20:15:00Z",
       "competition": "Premier League",
       "competition_code": "PL",
-      "home": "Newcastle",
-      "away": "Nottingham",
+      "home": "Ipswich Town",
+      "away": "Chelsea",
       "status_from_primary_source": "FINISHED",
       "full_time_score": {
-        "home": 2,
-        "away": 2
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 560713,
-      "date_utc": "2026-12-30T19:30:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Coventry City",
-      "away": "Brentford",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 1,
-        "away": 3
+        "home": 0,
+        "away": 4
       },
       "integrity_status": "DATA_INTEGRITY_OK",
       "external_confirmation": "PENDING_MANUAL_CHECK",
@@ -109,32 +125,19 @@
       "issues": []
     },
     {
-      "football_data_match_id": 560718,
-      "date_utc": "2026-12-30T20:15:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Ipswich Town",
-      "away": "Chelsea",
-      "status_from_primary_source": "FINISHED",
-      "full_time_score": {
-        "home": 0,
-        "away": 4
-      },
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "PENDING_MANUAL_CHECK",
-      "issues": []
-    },
-    {
       "football_data_match_id": 560724,
       "date_utc": "2027-01-01T20:00:00Z",
       "competition": "Premier League",
       "competition_code": "PL",
       "home": "Leeds United",
       "away": "Everton",
-      "status_from_primary_source": "TIMED",
-      "full_time_score": null,
+      "status_from_primary_source": "FINISHED",
+      "full_time_score": {
+        "home": 3,
+        "away": 1
+      },
       "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
+      "external_confirmation": "PENDING_MANUAL_CHECK",
       "issues": []
     },
     {
@@ -203,12 +206,12 @@
       "issues": []
     },
     {
-      "football_data_match_id": 560727,
+      "football_data_match_id": 560726,
       "date_utc": "2027-01-02T15:00:00Z",
       "competition": "Premier League",
       "competition_code": "PL",
-      "home": "Liverpool",
-      "away": "Coventry City",
+      "home": "Sunderland",
+      "away": "Hull City",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -255,12 +258,12 @@
       "issues": []
     },
     {
-      "football_data_match_id": 560726,
+      "football_data_match_id": 560727,
       "date_utc": "2027-01-02T15:00:00Z",
       "competition": "Premier League",
       "competition_code": "PL",
-      "home": "Sunderland",
-      "away": "Hull City",
+      "home": "Liverpool",
+      "away": "Coventry City",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -307,19 +310,6 @@
       "issues": []
     },
     {
-      "football_data_match_id": 560722,
-      "date_utc": "2027-01-02T17:30:00Z",
-      "competition": "Premier League",
-      "competition_code": "PL",
-      "home": "Bournemouth",
-      "away": "Aston Villa",
-      "status_from_primary_source": "TIMED",
-      "full_time_score": null,
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
-      "issues": []
-    },
-    {
       "football_data_match_id": 564799,
       "date_utc": "2027-01-02T17:30:00Z",
       "competition": "Primera Division",
@@ -333,12 +323,12 @@
       "issues": []
     },
     {
-      "football_data_match_id": 558475,
-      "date_utc": "2027-01-02T19:45:00Z",
-      "competition": "Serie A",
-      "competition_code": "SA",
-      "home": "Monza",
-      "away": "Milan",
+      "football_data_match_id": 560722,
+      "date_utc": "2027-01-02T17:30:00Z",
+      "competition": "Premier League",
+      "competition_code": "PL",
+      "home": "Bournemouth",
+      "away": "Aston Villa",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -346,12 +336,12 @@
       "issues": []
     },
     {
-      "football_data_match_id": 559589,
-      "date_utc": "2027-01-02T20:00:00Z",
-      "competition": "Ligue 1",
-      "competition_code": "FL1",
-      "home": "Toulouse",
-      "away": "Angers SCO",
+      "football_data_match_id": 558475,
+      "date_utc": "2027-01-02T19:45:00Z",
+      "competition": "Serie A",
+      "competition_code": "SA",
+      "home": "Monza",
+      "away": "Milan",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -411,6 +401,19 @@
       "issues": []
     },
     {
+      "football_data_match_id": 559589,
+      "date_utc": "2027-01-02T20:00:00Z",
+      "competition": "Ligue 1",
+      "competition_code": "FL1",
+      "home": "Toulouse",
+      "away": "Angers SCO",
+      "status_from_primary_source": "TIMED",
+      "full_time_score": null,
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "NOT_APPLICABLE",
+      "issues": []
+    },
+    {
       "football_data_match_id": 558476,
       "date_utc": "2027-01-03T11:30:00Z",
       "competition": "Serie A",
@@ -430,19 +433,6 @@
       "competition_code": "PD",
       "home": "Villarreal",
       "away": "Sevilla FC",
-      "status_from_primary_source": "TIMED",
-      "full_time_score": null,
-      "integrity_status": "DATA_INTEGRITY_OK",
-      "external_confirmation": "NOT_APPLICABLE",
-      "issues": []
-    },
-    {
-      "football_data_match_id": 558469,
-      "date_utc": "2027-01-03T14:00:00Z",
-      "competition": "Serie A",
-      "competition_code": "SA",
-      "home": "Udinese",
-      "away": "Atalanta",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -489,6 +479,19 @@
       "issues": []
     },
     {
+      "football_data_match_id": 558469,
+      "date_utc": "2027-01-03T14:00:00Z",
+      "competition": "Serie A",
+      "competition_code": "SA",
+      "home": "Udinese",
+      "away": "Atalanta",
+      "status_from_primary_source": "TIMED",
+      "full_time_score": null,
+      "integrity_status": "DATA_INTEGRITY_OK",
+      "external_confirmation": "NOT_APPLICABLE",
+      "issues": []
+    },
+    {
       "football_data_match_id": 564798,
       "date_utc": "2027-01-03T15:15:00Z",
       "competition": "Primera Division",
@@ -502,12 +505,12 @@
       "issues": []
     },
     {
-      "football_data_match_id": 559593,
+      "football_data_match_id": 559591,
       "date_utc": "2027-01-03T16:15:00Z",
       "competition": "Ligue 1",
       "competition_code": "FL1",
-      "home": "Lille",
-      "away": "Strasbourg",
+      "home": "Paris FC",
+      "away": "Le Havre",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -515,12 +518,12 @@
       "issues": []
     },
     {
-      "football_data_match_id": 559591,
+      "football_data_match_id": 559593,
       "date_utc": "2027-01-03T16:15:00Z",
       "competition": "Ligue 1",
       "competition_code": "FL1",
-      "home": "Paris FC",
-      "away": "Le Havre",
+      "home": "Lille",
+      "away": "Strasbourg",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -554,12 +557,12 @@
       "issues": []
     },
     {
-      "football_data_match_id": 564802,
+      "football_data_match_id": 564801,
       "date_utc": "2027-01-03T17:30:00Z",
       "competition": "Primera Division",
       "competition_code": "PD",
-      "home": "Málaga",
-      "away": "Elche",
+      "home": "Santander",
+      "away": "Athletic",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
@@ -567,12 +570,12 @@
       "issues": []
     },
     {
-      "football_data_match_id": 564801,
+      "football_data_match_id": 564802,
       "date_utc": "2027-01-03T17:30:00Z",
       "competition": "Primera Division",
       "competition_code": "PD",
-      "home": "Santander",
-      "away": "Athletic",
+      "home": "Málaga",
+      "away": "Elche",
       "status_from_primary_source": "TIMED",
       "full_time_score": null,
       "integrity_status": "DATA_INTEGRITY_OK",
